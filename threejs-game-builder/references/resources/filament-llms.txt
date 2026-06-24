@@ -1,0 +1,590 @@
+# Filament LLMs Resource
+
+- Generated: 2026-06-18T15:26:26+03:00
+- Source: live Filament docs from https://google.github.io/filament/dup/intro.html.
+- Source data: mdBook navigation from https://google.github.io/filament/toc.js and search index from https://google.github.io/filament/searchindex.json.
+- Discovered pages: 67 Filament docs pages.
+- Processed pages: 67; skipped first-attempt failures: 0.
+- Format: compact Markdown summaries for AI lookup; per-page URLs intentionally omitted.
+- Examples: code samples replaced by declaration and identifier notes.
+
+## Introduction / Introduction
+
+### Filament
+- Reference page for `Filament` in Introduction / Introduction.
+- mdBook chapter: 1.
+- Summary: Filament is a real-time physically based rendering engine for Android, iOS, Linux, macOS, Windows, and WASM.
+- Main sections: Filament, Download, Android, iOS, Documentation, Examples, Features, APIs, Backends, Rendering, Post processing, glTF 2.0, Rendering with Filament, Native Linux, macOS and Windows, Assets, How to make contributions, Directory structure, License, Disclaimer.
+- Tables/fields: The Filament rendering engine itself, Debug version of filament-android, A glTF 2.0 loader for Filament, depends on filament-android, KTX loading, Kotlin math, and camera utilities, depends on gltfio-android, A runtime material builder/compiler..
+- Inline identifiers: matc, com.google.android.filament, filament-android, gltfio-android, pod 'Filament', '~> 1.72.0', Engine, Renderer, SwapChain, NSView, HWND, View, Scene, Camera, samples/, libs/filamentapp/, android/samples, Filament.init(), Surface, createSwapChain, SurfaceTexture, TextureView, SurfaceView, UiHelper, com.google.android.filament.android, onNativeWindowChanged(), ios/samples, CAEAGLLayer, CAMetalLayer, third_party/textures, third_party/environments, URL.txt, cmgen; +16 more.
+- Usage note identifiers from examples: mavenCentral, Engine::create, create, createSwapChain, createRenderer, EntityManager::get, createCamera, get, createView, createScene, setCamera, setScene, RenderableManager::Builder, Builder, boundingBox, material, geometry, culling, build, addEntity, Material::Builder, package, createInstance, beginFrame; +2 more.
+- Related docs terms: Download Filament releases, build manual, Filament, Materials, Material Properties, materials documentation, BUILDING.md, cmgen, CONTRIBUTING.md, code style, Dear ImGui, LICENSE.
+- Lookup keywords: android, library, engine, macos, windows, linux, tools, materials, samples, matc, math, camera, assets, please.
+
+## Introduction / Build
+
+### Building Filament
+- Reference page for `Building Filament` in Introduction / Build.
+- mdBook chapter: 1.1.
+- Summary: To build Filament, you must first install the following tools:
+- Main sections: Building Filament, Prerequisites, Environment variables, IDE, Easy build, Filament-specific CMake Options, Linux, macOS, iOS, Windows, Building on Windows with Visual Studio 2019 or later, Android, Important: SDK location, Easy Android build, Android Studio, Manual builds, AAR, Using Filament's AAR, WebAssembly, Running the native samples, Generating C++ documentation, Software Rasterization, Swiftshader (Vulkan) [tested on macOS and Linux], Mesa's LLVMPipe (GL) and Lavapipe (Vulkan) [tested on Linux].
+- Inline identifiers: ANDROID_HOME, EMSDK, build.sh, out/, /build.sh debug, /build.sh release, /build.sh debug release, -c, out/debug/, out/release/, -i, build.sh -h, -d, matdbg, -t, fgviewer, -b, -y, FILAMENT_ENABLE_LTO, FILAMENT_BUILD_FILAMAT, FILAMENT_SUPPORTS_OPENGL, FILAMENT_SUPPORTS_METAL, FILAMENT_SUPPORTS_VULKAN, FILAMENT_INSTALL_BACKEND_TEST, FILAMENT_USE_EXTERNAL_GLES3, FILAMENT_SKIP_SAMPLES, FILAMENT_ENABLE_EXCEPTIONS, FILAMENT_ENABLE_RTTI, /build.sh -E, clang-17, libglu1-mesa-dev, libc++-17-dev; +16 more.
+- Related docs terms: ninja 1.10, matdbg, fgviewer, ASAN/UBSAN builds, ios/samples/README.md, Visual Studio 2019 or later, Windows SDK, Python 3.7, CMake 3.14 or later, android/Windows.md, live-server, Vulkan SDK, are not made available.
+- Lookup keywords: android, install, cmake, release, directory, clang, make, following, studio, sure, vulkan, samples, ninja, will.
+
+### Building Filament for Android on Windows
+- Reference page for `Building Filament for Android on Windows` in Introduction / Build.
+- mdBook chapter: 1.1.1.
+- Summary: In addition to the requirements for building Filament on Windows, you'll need the Android SDK and NDK.
+- Main sections: Building Filament for Android on Windows, Prerequisites, A Note About Python 3, Desktop Tools, Build, Generate AAR.
+- Inline identifiers: %ANDROID_HOME%, Could NOT find PythonInterp: Found unsuitable version "1.4", but required is at least "3", -DPYTHON_EXECUTABLE:FILEPATH=\path\to\python3, ninja matc resgen cmgen, ImportExecutables-Release.cmake, ninja install, <filament>\android, com.google.android.filament.abis, com.google.android.filament.skip-samples, filament-android-release.aar, <filament>\out\filament-android-release.aar.
+- Related docs terms: building Filament on Windows, Getting Started with the NDK, Ninja 1.8, Git for Windows, Using Filament's AAR.
+- Lookup keywords: cmake, android, ninja, android-release, google, tools, release, building, desktop, mkdir, dcmake_install_prefix, dcmake_build_type, pcom, windows.
+
+## Introduction / Contribute
+
+### How to become a contributor and submit your own code
+- Reference page for `How to become a contributor and submit your own code` in Introduction / Contribute.
+- mdBook chapter: 1.2.
+- Summary: Contributions to this project must be accompanied by a Contributor License Agreement.
+- Main sections: How to become a contributor and submit your own code, Contributor License Agreement, Contributing A Patch, Restricted Directories, Code Style, Code reviews, Community Guidelines, Dependencies.
+- Inline identifiers: github/, docs/, /docs, docs_src/, matc, cmgen.
+- Related docs terms: CodeStyle.md, CODE_STYLE.md, GitHub Help, Google's Open Source Community Guidelines.
+- Lookup keywords: project, dependencies, contributor, submit, pull, license, agreement, issue, proposed, repo, ensure, restricted, github, requests.
+
+## Introduction / Coding Style
+
+### Filament Code style and Formatting
+- Reference page for `Filament Code style and Formatting` in Introduction / Coding Style.
+- mdBook chapter: 1.3.
+- Summary: Filament largely uses Android's code style, which is significantly different from the Google code style and is derived from the Java code style, but not quite.
+- Main sections: Filament Code style and Formatting, Formatting, Naming Conventions, Files, Code, Code Style, Headers, Header Layering Hierarchy, Private / Local Includes Formatting (Layer 1), Automatic Header Formatting Tool, Strings, Misc.
+- Inline identifiers: cpp, h, for (int i = 0; i < max; i++) { } class Foo { public: protected: private: };, inc, #include, #include < >, #include " ", include, src, test, foo, constants, global, g, static, s, private, protected, m, public, #include "details/Bar.h", #include <utils/unwindows.h>, #include "PrivateStuff.h", src/, #include <filament/Box.h>, #include <private/filament/EngineEnums.h>, #include <filaflat/MaterialChunk.h>, #include <backend/Handle.h>, CMakeLists.txt, #include <tsl/robin_map.h>, #include <jni.h>, #include <algorithm>; +16 more.
+- Usage note identifiers from examples: Foo, FooBar, mAttributeName, sizeInBytes, reallyLongMethodNameWithLotsOfArguments, Copyright, headers.
+- Lookup keywords: include, headers, private, license, files, under, file, public, must, line, header, standard, formatting, library.
+
+## Core Concepts / Core Concepts
+
+### Core Concepts
+- Reference page for `Core Concepts` in Core Concepts / Core Concepts.
+- mdBook chapter: 2.
+- Summary: Filament - High-level designs; Filament's PBR/math assumptions; implementation details.
+- Main sections: Core Concepts.
+- Related docs terms: Filament, Materials.
+- Lookup keywords: core, concepts, high-level, designs, math, assumptions, implementation, details, materials, guide, definition.
+
+### Physically Based Rendering in Filament
+- Reference page for `Physically Based Rendering in Filament` in Core Concepts / Core Concepts.
+- mdBook chapter: 2.1.
+- Summary: Filament is a physically based rendering (PBR) engine for Android.
+- Main sections: Overview, Principles, Physically based rendering, Notation, Material system, Standard model, Dielectrics and conductors, Energy conservation, Specular BRDF, Normal distribution function (specular D), Geometric shadowing (specular G), Fresnel (specular F), Diffuse BRDF, Standard model summary, Improving the BRDFs, Energy gain in diffuse reflectance, Energy loss in specular reflectance, Parameterization, Standard parameters, Types and ranges, Remapping, Base color remapping, Reflectance remapping, Roughness remapping and clamping, Blending and layering, Crafting physically based materials, Clear coat model, Clear coat specular BRDF, Integration in the surface response, Clear coat parameterization, Base layer modification, Anisotropic model, Anisotropic specular BRDF, Anisotropic parameterization, Subsurface model, Subsurface specular BRDF, Subsurface parameterization, Cloth model, Cloth specular BRDF, Sheen color; +108 more.
+- Definitions: Real-time mobile performance: Our primary goal is to design and implement a rendering system able to perform efficiently on mobile platforms, Quality: Our rendering system will emphasize overall picture quality, Ease of use: Artists need to be able to iterate often and quickly on their assets and our rendering system must allow them to do so intuitively, Familiarity: Our system should use physical units everywhere possible: distances in meters or centimeters, color temperatures in Kelvin, light units in lumens or candelas, etc, Flexibility: A physically based approach must not preclude non-realistic rendering, Deployment size: While not directly related to the content of this document, it bears emphasizing our desire to keep the rendering library as small as possible so any application can bundle it without increasing the binary to undesirable sizes, All materials: Base color should be devoid of lighting information, except for micro-occlusion, Non-metallic materials: Base color represents the reflected color and should be an sRGB value in the range 50-240 (strict range) or 30-240 (tolerant range), Metallic materials: Base color represents both the specular color and reflectance, Photometric profile as a mask: The luminous intensity is defined by the artist by setting the luminous power of the light, as with any other punctual light, Photometric profile: The luminous intensity comes from the profile itself, Small scale, Medium scale, Large scale, Aperture: Noted \(N\) and expressed in f-stops ƒ, this setting controls how open or closed the camera system's aperture is, Shutter speed: Noted \(t\) and expressed in seconds \(s\), this setting controls how long the aperture remains opened (it also controls the timing of the sensor shutter(s), whether electronic or mechanical); +2 more.
+- Tables/fields: \(v\): View unit vector, \(l\): Incident light unit vector, \(n\): Surface normal unit vector, \(h\): Half unit vector between \(l\) and \(v\), \(f\): BRDF, \(\fDiffuse\): Diffuse component of a BRDF, \(\fSpecular\): Specular component of a BRDF, \(\alpha\): Roughness, remapped from using input perceptualRoughness, \(\sigma\): Diffuse reflectance, \(\Omega\): Spherical domain, \(\fNormal\): Reflectance at normal incidence, \(\fGrazing\): Reflectance at grazing angle, \(\chi^+(a)\): Heaviside function (1 if \(a > 0\) and 0 otherwise), \(n_{ior}\): Index of refraction (IOR) of an interface, \(\left< \NoL \right>\): Dot product clamped to [0..1], \(\left< a \right>\): Saturated value (clamped to [0..1]), BaseColor: Diffuse albedo for non-metallic surfaces, and specular color for metallic surfaces, Metallic: Whether a surface appears to be dielectric (0.0) or conductor (1.0), Roughness: Perceived smoothness (0.0) or roughness (1.0) of a surface, Reflectance: Fresnel reflectance at normal incidence for dielectric surfaces, Emissive: Additional diffuse albedo to simulate emissive surfaces (such as neons, etc.) This parameter is mostly useful in an HDR pipeline with a bloom pass, Ambient occlusion: Defines how much of the ambient light is accessible to a surface point, BaseColor: Linear RGB [0..1], Metallic: Scalar [0..1]; +20 more.
+- Inline identifiers: perceptualRoughness, roughness, sqrt, pow, float Fd_Lambert () { return 1.0 / PI; } vec3 Fd = diffuseColor * Fd_Lambert();, vec3 diffuseColor = ( 1.0 - metallic) * baseColor.rgb;, vec3 f0 = 0. 16 * reflectance * reflectance * ( 1. 0 - metallic) + baseColor * metallic ;, float V_Kelemen ( float LoH) { return 0.25 / (LoH * LoH); }, lightgen, RGB16F, fragColor = luminance * camera.exposure;, sphericalHarmonics[0], float Fc = pow ( 1 - VoH, 5.0f ); r.x += Gv * Fc; r.y += Gv;, anisotropy, r, t * dot(t, u) / t.z - u, smoothstep(), gl_FragCoord.z, log2, exp2, cmgen.
+- Usage note identifiers from examples: D_GGX, saturateMediump, min, cross, dot, vec3, V_SmithGGXCorrelated, sqrt, V_SmithGGXCorrelatedFast, F_Schlick, pow, Fd_Lambert, Fd_Burley, BRDF, normalize, abs, clamp, roughness, V_Kelemen, max, D_GGX_Anisotropic, V_SmithGGXCorrelated_Anisotropic, length, D_Ashikhmin; +12 more.
+- Related docs terms: Filament project, project's issue tracker, Romain Guy, @romainguy, Mathias Agopian, @darthmoosious, Materials documentation, useful chart/reference guide, used in coatings and varnishes, has an IOR of 1.5, maximum possible luminous efficacy, luminous efficacy, Sekonic L-478D, Sekonic 5° Viewfinder, inverse square law, an extensive array of IES files, IESviewer, provided by Pixar; +6 more.
+- Lookup keywords: equation, light, frac, float, left, right, alpha, begin, figure, color, theta, brdf, vec3, specular.
+
+### Filament Materials Guide
+- Reference page for `Filament Materials Guide` in Core Concepts / Core Concepts.
+- mdBook chapter: 2.2.
+- Summary: Filament is a physically based rendering (PBR) engine for Android.
+- Main sections: Overview, Core concepts, Material models, Lit model, Base color, Metallic, Roughness, Non-metals, Metals, Refraction, Reflectance, Specular factor, Specular color factor, Sheen color, Sheen roughness, Clear coat, Clear coat roughness, Anisotropy, Anisotropy direction, Ambient occlusion, Normal, Bent normal, Clear coat normal, Emissive, Post-lighting color, Index of refraction, Transmission, Absorption, Micro-thickness and thickness, Dispersion, Subsurface model, Thickness, Subsurface color, Subsurface power, Cloth model, Unlit model, Specular glossiness, Material definitions, Format, Differences with JSON; +76 more.
+- Definitions: Material: A material defines the visual appearance of a surface, Material model: Also called shading model or lighting model, the material model defines the intrinsic properties of a surface, Material definition: A text file that describes all the information required by a material, Material package: At runtime, materials are loaded from material packages compiled from material definitions using the matc tool, Material instance: A material instance is a reference to a material and a set of values for the different values of that material, Non-metals (dielectrics): Defines the diffuse color of the surface, Metals (conductors): Defines the specular color of the surface, Type, Value, Description, Description: Sets the feature level of the material, Bugs, Type: array of parameter objects.
+- Tables/fields: baseColor: Diffuse albedo for non-metallic surfaces, and specular color for metallic surfaces, roughness: Perceived smoothness (1.0) or roughness (0.0) of a surface, metallic: Whether a surface appears to be dielectric (0.0) or conductor (1.0), reflectance: Fresnel reflectance at normal incidence for dielectric surfaces, specularFactor: Scales the amount of specular reflection for non-metallic surfaces, specularColorFactor: Color of the specular reflection for non-metallic surfaces, ambientOcclusion: Defines how much of the ambient light is accessible to a surface point, clearCoat: Strength of the clear coat layer, clearCoatRoughness: Perceived smoothness or roughness of the clear coat layer, clearCoatNormal: A detail normal used to perturb the clear coat layer using bump mapping ( normal mapping ), anisotropy: Amount of anisotropy in either the tangent or bitangent direction, anisotropyDirection: Local surface direction in tangent space, thickness: Thickness of the solid volume of refractive objects, sheenColor: Strength of the sheen layer, sheenRoughness: Perceived smoothness or roughness of the sheen layer, emissive: Additional diffuse albedo to simulate emissive surfaces (such as neons, etc.) This property is mostly useful in an HDR pipeline with a bloom pass, normal: A detail normal used to perturb the surface using bump mapping ( normal mapping ), postLightingColor: Additional color that can be blended with the result of the lighting computations, baseColor: Pre-multiplied linear RGB, metallic: Should be 0 or 1, roughness: [0..1], reflectance: Prefer values > 0.35, specularFactor: Optional, defaults to 1.0, specularColorFactor: Linear RGB, defaults to 1.0; +36 more.
+- Inline identifiers: matc, postLightingBlending, absorption, thickness, ior, reflectance, microThickness, dispersion, refractionType, thin, baseColor, metallic, roughness, roughness = 1 - glossiness, refractonType, solid, specularFactor, KHR_materials_specular, specularColorFactor, sheenColor, sheenRoughness, clearCoat, clearCoatRoughness, anisotropy, anisotropyDirection, ambientOcclusion, normal, bentNormal, specularAmbientOcclusion, clearCoatNormal, emissive, float4; +16 more.
+- Usage note identifiers from examples: material, prepareMaterial, texture, getUV0, materialVertex, getCustom0, vec4, getPosition, mulMat4x4Float3, getViewFromClipMatrix, mulMat3x3Float3, getWorldFromViewMatrix, sin, getUserTime, available, MaterialVertexInputs, vec2, getVertexIndex, Builder, vertexCount, bufferCount, build, get, create; +12 more.
+- Related docs terms: Filament project, project's issue tracker, Romain Guy, @romainguy, Mathias Agopian, @pixelflinger, JSON, Bottle of Water, T-Art, Game Pirate Adventure Map, noyou, ESSL 3.0, Exposure value at ISO 100, Bitmap, Markdeep 1.13.
+- Lookup keywords: color, type, used, figure, float, model, materials, fragment, vertex, float3, space, float4, name, light.
+
+## Tutorials and Samples / Samples
+
+### Tutorials and Samples
+- Reference page for `Tutorials and Samples` in Tutorials and Samples / Samples.
+- mdBook chapter: 3.
+- Summary: New users of Filament are encouraged to peruse through the samples to get a better understanding of basic API usage.
+- Main sections: Tutorials and Samples.
+- Related docs terms: iOS, web.
+- Lookup keywords: tutorials, samples, users, encouraged, peruse, through, better, understanding, basic, usage, additionally, will, find, detailed.
+
+### CocoaPods Hello Triangle
+- Reference page for `CocoaPods Hello Triangle` in Tutorials and Samples / Samples.
+- mdBook chapter: 3.1.
+- Summary: As of release 1.8.0, you can install Filament in your iOS application using CocoaPods.
+- Main sections: CocoaPods Hello Triangle, Creating a Boilerplate App with Filament, Instantiating the Filament Engine, Creating a SwapChain, Clearing The Screen, Drawing a Triangle, Compiling a Custom Material, Animating the Triangle, Next Steps.
+- Inline identifiers: pod install, platform :ios, '11.0' target 'HelloCocoaPods' do pod 'Filament' end, #include <filament/Engine.h> using namespace filament;, Engine, @implementation Viewcontroller { Engine* _engine; }, viewDidLoad, Engine::Backend::METAL, dealloc, - (void)dealloc { _engine->destroy(&_engine); }, SwapChain, CAMetalLayer, MTKView, ViewController, MTKViewDelegate, SwapChain* _swapChain;, view.layer, View, void*, _engine->destroy(_swapChain); _engine->destroy(&_engine);, Renderer, Viewport, Scene, Camera, Renderer* _renderer; View* _view; Scene* _scene; Camera* _camera; Entity _cameraEntity;, Entity, _renderer->setClearOptions({.clearColor = {0.25f, 0.5f, 1.0f, 1.0f},.clear = true });, _view->setScene(_scene); _view->setCamera(_camera);, resize:, mtkView:drawableSizeWillChange:, drawInMTKView:, beginFrame, true; +16 more.
+- Usage note identifiers from examples: Engine::create, create, destroy, FEngine, ViewController, createSwapChain, createRenderer, createView, createScene, EntityManager::get, get, createCamera, setClearOptions, setScene, setCamera, destroyCameraComponent, setViewport, setProjection, mtkView, double, beginFrame, render, endFrame, Vertex; +12 more.
+- Related docs terms: here, 1. Creating a Boilerplate App, this Route 85 video, CAMetalLayer, releases, Filament Materials Guide, complete sample code, iOS samples, issue.
+- Lookup keywords: triangle, view, engine, include, create, mtkview, swapchain, engine-, destroy, camera, void, size, need, scene.
+
+## Tutorials and Samples / Web Tutorials
+
+### Web Tutorials
+- Reference page for `Web Tutorials` in Tutorials and Samples / Web Tutorials.
+- mdBook chapter: 3.2.
+- Summary: Here are the step-by-step tutorials to get you started with Filament on the Web.
+- Main sections: Web Tutorials.
+- Related docs terms: triangle, redball, suzanne.
+- Lookup keywords: tutorials, here, step-by-step, started, triangle, redball, suzanne.
+
+### triangle
+- Reference page for `triangle` in Tutorials and Samples / Web Tutorials.
+- mdBook chapter: 3.2.1.
+- Summary: First, create a text file called triangle.html and fill it with the following HTML.
+- Main sections: Start your project, Spawn a local server, Create the Engine and Scene, Construct typed arrays, Finish up initialization, Render and resize handlers.
+- Inline identifiers: triangle.html, filament.js, gl-matrix-min.js, triangle.js, bind(), Filament.init(), App, Window, Engine, Scene, triangle, VertexBuffer, Builder, setBufferAt, Material, MaterialInstance, if, devicePixelRatio.
+- Usage note identifiers from examples: constructor, getElementsByTagName, create, createScene, get, addEntity, Float32Array, cos, sin, Uint32Array, Builder, vertexCount, bufferCount, attribute, normalized, build, setBufferAt, indexCount, bufferType, setBuffer, Uint16Array, createMaterial, getDefaultInstance, boundingBox; +12 more.
+- Related docs terms: triangle.filamat, Entity-Component System.
+- Lookup keywords: engine, const, triangle, canvas, create, render, math, view, renderer, resize, buffer, width, scene, vertexattribute.
+
+### redball
+- Reference page for `redball` in Tutorials and Samples / Web Tutorials.
+- mdBook chapter: 3.2.2.
+- Summary: This tutorial will describe how to create the redball demo, introducing you to materials and textures.
+- Main sections: Define plastic material, Bake environment map, Create JavaScript, Add lighting, Add background.
+- Inline identifiers: redball.html, triangle.js, redball.js, matc, cmgen, unpkg.com/filament@x.x.x, plastic.mat, matc -a opengl -p mobile -o plastic.filamat plastic.mat, cmgen -x pillars_2k --format=ktx --size=256 --extract-blur=0.1 pillars_2k.hdr, pillars_2k, IcoSphere, icosphere.vertices, icosphere.tangents, icosphere.triangles, setClearColor, SUN, DIRECTIONAL, IndirectLight, const skybox = engine.createSkyFromKtx1(sky_url); scene.setSkybox(skybox);.
+- Usage note identifiers from examples: material, prepareMaterial, init, getElementsByTagName, App, initWebGPU, then, initFilament, constructor, create, createScene, createMaterial, createInstance, setColor3Parameter, setFloatParameter, get, addEntity, IcoSphere, Builder, vertexCount, bufferCount, attribute, normalized, build; +12 more.
+- Related docs terms: Filament release, filament on npm, Filament Material System, pillars_2k.hdr.
+- Lookup keywords: const, engine, create, icosphere, scene, builder, canvas, matinstance, window, skybox, indirectlight, following, redball, vertexattribute.
+
+### suzanne
+- Reference page for `suzanne` in Tutorials and Samples / Web Tutorials.
+- mdBook chapter: 3.2.3.
+- Summary: This tutorial will describe how to create the suzanne demo, introducing you to compressed textures, mipmap generation, asynchronous texture loading, and trackball rotation.
+- Main sections: Create filamesh file, Create mipmapped textures, Bake environment map, Define textured material, Create app skeleton, Create skybox and IBL, Fetch assets asychronously, Introduce trackball rotation.
+- Inline identifiers: matc, cmgen, filamesh, mipgen, filamesh --compress monkey.obj suzanne.filamesh, mipgen --help, filamat, textured.mat, uv0, matc -a opengl -p mobile -o textured.filamat textured.mat, suzanne.html, redball.js, suzanne.js, App, getSupportedFormatSuffix, etc, s3tc, astc, Filament.fetch, Filament.init, setTextureParameter, <script src="//unpkg.com/gltumble"></script>, this.trackball = new Trackball(canvas, {startSpin: 0.035});.
+- Usage note identifiers from examples: material, texture, getUV0, prepareMaterial, getSupportedFormatSuffix, init, App, getElementsByTagName, initWebGPU, then, initFilament, constructor, create, createScene, createMaterial, createInstance, loadFilamesh, createSkyFromKtx1, setSkybox, createIblFromKtx1, setIntensity, setIndirectLight, Trackball, fetch; +12 more.
+- Related docs terms: Filament release, this OBJ file, monkey folder, venetian_crossroads_2k.hdr, Filament Material System.
+- Lookup keywords: const, suzanne, engine, assets, create, skybox, ktx2, normal, albedo, roughness, metallic, mipgen, matinstance, sampler.
+
+## Tutorials and Samples / Web Samples
+
+### Web Samples
+- Reference page for `Web Samples` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.
+- Summary: Here are some additional standalone examples demonstrating Filament's capabilities in WebGL:
+- Main sections: Web Samples.
+- Related docs terms: animation, cube_fl0, helmet, morphing, parquet, skinning, sky.
+- Lookup keywords: samples, here, some, additional, standalone, demonstrating, capabilities, webgl, animation, cube_fl0, helmet, morphing, parquet, skinning.
+
+### animation
+- Reference page for `animation` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.1.
+
+### cube_fl0
+- Reference page for `cube_fl0` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.2.
+
+### helmet
+- Reference page for `helmet` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.3.
+
+### morphing
+- Reference page for `morphing` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.4.
+
+### parquet
+- Reference page for `parquet` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.5.
+
+### skinning
+- Reference page for `skinning` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.6.
+
+### sky
+- Reference page for `sky` in Tutorials and Samples / Web Samples.
+- mdBook chapter: 3.3.7.
+- Related docs terms: Full screen.
+- Lookup keywords: full, screen.
+
+## Technical Notes / Technical Notes
+
+### Technical Notes
+- Reference page for `Technical Notes` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.
+- Summary: Documents that pertain to components and use cases of the project.
+- Main sections: Technical Notes.
+- Lookup keywords: technical, notes, documents, pertain, components, cases, project.
+
+### CRAFTING PHYSICALLY-BASED MATERIALS
+- Reference page for `CRAFTING PHYSICALLY-BASED MATERIALS` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.1.
+- Summary: Defines the perceived color of an object (sometimes called albedo ).
+- Main sections: CRAFTING PHYSICALLY-BASED MATERIALS, BASE COLOR/sRGB, BASE COLOR LUMINOSITY, METALLIC SAMPLES, NON-METALLIC SAMPLES, METALLIC/GRAYSCALE, ROUGHNESS/GRAYSCALE, NON-METALLIC, METALLIC, REFLECTANCE/GRAYSCALE, SAMPLES, CLEAR COAT/GRAYSCALE, CLEAR COAT ROUGHNESS/GRAYSCALE, ANISOTROPY/GRAYSCALE.
+- Lookup keywords: clear, coat, grayscale, layer, color, defines, roughness, base, metallic, conductor, perceived, object, sometimes, called.
+
+### Debugging
+- Reference page for `Debugging` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.
+- Summary: Helpful documents for specific debugging needs.
+- Main sections: Debugging.
+- Lookup keywords: debugging, helpful, documents, specific, needs.
+
+### Debugging Metal
+- Reference page for `Debugging Metal` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.1.
+- Summary: To enable the Metal validation layers when running a sample through the command-line, set the following environment variable:
+- Main sections: Debugging Metal, Enable Metal Validation, Metal Frame Capture from gltf_viewer, 1. Create an Info.plist file, 2. Capture a frame.
+- Inline identifiers: export METAL_DEVICE_WRAPPER_TYPE=1, 2020-10-13 18:01:44.101 gltf_viewer[73303:4946828] Metal API Validation Enabled, Info.plist, gltf_viewer, cmake/samples, filament.gputrace.
+- Lookup keywords: metal, plist, gltf_viewer, frame, capture, validation, file, enable, running, sample, following, then, create, info.
+
+### Debugging Vulkan
+- Reference page for `Debugging Vulkan` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.2.
+- Summary: Simply install the LunarG SDK (it's fast and easy), then make sure you've got the following environment variables set up in your bashrc file.
+- Main sections: Debugging Vulkan, Enable Validation Logs.
+- Lookup keywords: export, vulkan_sdk, debugging, validation, path, vulkan, enable, logs, simply, install, lunarg, fast, easy, then.
+
+### Investigating SPIRV-Cross / SPIRV-Tools issues
+- Reference page for `Investigating SPIRV-Cross / SPIRV-Tools issues` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.3.
+- Summary: Typically, the bug is present either in spirv-tools or spirv-cross.
+- Main sections: Investigating SPIRV-Cross / SPIRV-Tools issues, Build and install command-line tools on PATH, Clone and build each repo, Add directories to PATH, Isolate the problematic GLSL shader, Reproduce the compilation error, Clean up the shader for a bug report, Submit an Issue with the relevant Khronos repository.
+- Inline identifiers: third_party/, git pull, glslangValidator, spiv-opt, spirv-val, spirv-cross, --save-raw-variants, mymaterial_0x05.frag, mymaterial_0x05.vert, out/cmake-release/libs/gltfio/*.mat, glslangValidator -V -o unoptimized.spv in.frag, spirv-opt -Oconfig=optimizations.cfg unoptimized.spv -o optimized.spv, GLSLPostProcessor, GLSLPostProcessor::registerPerformancePasses, GLSLPostProcessor::registerSizePasses, spirv-val half.spv, xcrun -sdk macosx metal -c optimized.metal -o /dev/null, in.frag, clang-format, clang-format -i preprocessed_small.frag.
+- Related docs terms: KhronosGroup/glslang, KhronosGroup/spirv-tools, KhronosGroup/spirv-cross, KhronosGroup/SPIRV-Headers, optimizations.cfg, Reducer.
+- Lookup keywords: khronosgroup, spirv-cross, spirv-tools, github, frag, issues, path, shader, optimized, ninja, clone, optimizations, metal, error.
+
+### Running with ASAN/UBSAN
+- Reference page for `Running with ASAN/UBSAN` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.4.
+- Summary: When building though build.sh, pass the -b flag.
+- Main sections: Running with ASAN/UBSAN, Enabling, Getting memory leak detection on Mac, Getting memory leak output in CLion, Setting variables, Avoiding losing output.
+- Inline identifiers: build.sh, -b, FILAMENT_ENABLE_ASAN_UBSAN=ON, "-fsanitize=address -fsanitize=undefined", -y release, -y, /tools, -DFILAMENT_ENABLE_ASAN_UBSAN=ON, ASAN_OPTIONS, detect_leaks=1, Settings | Build, Execution, Deployment | Dynamic Analysis Tools | Sanitizers.
+- Lookup keywords: cmake, leak, output, tools, detection, asan, pass, through, instead, memory, version, need, will, clang.
+
+### Using Instruments on macOS
+- Reference page for `Using Instruments on macOS` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.5.
+- Summary: When running a binary under Instruments on macOS, you may run into the following issue when launching or attaching to an executable:
+- Main sections: Using Instruments on macOS.
+- Inline identifiers: com.apple.security.get-task-allow, entitlements.plist, codesign -s - --entitlements entitlements.plist <binary>, <binary>, out/cmake-debug/samples/gltf_viewer.
+- Lookup keywords: binary, plist, apple, instruments, following, get-task-allow, security, entitlements, macos, executable, version, dict, running, under.
+
+### Generating Backend Code Coverage
+- Reference page for `Generating Backend Code Coverage` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.6.
+- Summary: Code coverage analysis helps visualize which parts of the backend are exercised by backend tests.
+- Main sections: Generating Backend Code Coverage, 1. Prerequisites: Install Clang and LLVM tools, Using Homebrew, Using MacPorts, Required Tools, 2. Build Filament with Coverage Enabled, 3. Run the Backend Tests, 4. Generate the Coverage Report.
+- Inline identifiers: llvm, brew install llvm, /usr/local/opt/llvm/bin, PATH, sudo port install clang-18, llvm-cov-mp-18, clang, clang++, llvm-profdata, llvm-cov, backend_test_mac, CC, CXX, -V, CC=clang CXX=clang++./build.sh -V -p desktop debug backend_test_mac, CC=/opt/local/bin/clang CXX=/opt/local/bin/clang++, cd out/cmake-debug/filament/backend, /backend_test_mac --api metal, default.profraw, llvm-profdata merge -sparse default.profraw -o filament.profdata, llvm-profdata-mp-18, open coverage.html.
+- Lookup keywords: coverage, clang, backend, html, report, install, tools, path, backend_test_mac, llvm, version, data, llvm-cov, generate.
+
+### Performance Analysis
+- Reference page for `Performance Analysis` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.4.7.
+- Summary: Download and install Android GPU Inspector (AGI).
+- Main sections: Performance Analysis, Android, Prerequisites, Profiling.
+- Inline identifiers: -userdebug, -eng, Install build, hint_min_freq, enum class Backend, W, S, A, D, FEngine::loop.
+- Usage note identifiers from examples: like, exported, bit, ABI.
+- Related docs terms: Android Flash Tool, filament/filament/backend/include/backend/DriverEnums.h, Android Studio, AGI.
+- Lookup keywords: android, need, device, phone, backend, frequency, system, trace, vulkan, webgpu, performance, developer, some, will.
+
+### FrameGraph
+- Reference page for `FrameGraph` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.5.
+- Summary: FrameGraph is a framework within Filament for computing resources needed to render a frame.
+- Main sections: FrameGraph, Details, Dependency Graph, An example, Example code, What does it do?, Additional details.
+- Inline identifiers: addPass, matdbg.
+- Usage note identifiers from examples: addPass<StructurePassData>, getDriverApi, getFeatureLevel, createTexture, uint8_t, SAMPLEABLE, write, declareRenderPass, structureVariant, setPicking, getRenderPassInfo, setRenderFlags, setVariant, appendCommands, sortCommands, execute, getPassName, StructurePassData, isES2.
+- Related docs terms: a class that defines a dependency graph.
+- Lookup keywords: pass, graph, resources, resource, nodes, depth, framegraph, data, texture, picking, renderpass, color, builder, buffer.
+
+### Tests
+- Reference page for `Tests` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.6.
+- Summary: Filament has a collection of tests that can be run locally.
+- Main sections: Tests.
+- Related docs terms: on github.
+- Lookup keywords: tests, collection, locally, many, them, used, continuation, integration, flow, github.
+
+### Libraries
+- Reference page for `Libraries` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.7.
+- Summary: Collection of README.md from the /libs folder.
+- Main sections: Libraries.
+- Inline identifiers: /libs.
+- Lookup keywords: libraries, collection, readme, libs, folder.
+
+### Tools
+- Reference page for `Tools` in Technical Notes / Technical Notes.
+- mdBook chapter: 4.8.
+- Summary: Collection of README.md from the /tools folder.
+- Main sections: Tools.
+- Inline identifiers: /tools.
+- Lookup keywords: tools, collection, readme, folder.
+
+## Technical Notes / Release
+
+### Release
+- Reference page for `Release` in Technical Notes / Release.
+- mdBook chapter: 4.2.
+- Summary: This is a collection of guides for releasing Filament on different distribution platforms, including Github, Maven, and CocoaPods.
+- Main sections: Release.
+- Lookup keywords: release, collection, guides, releasing, different, distribution, platforms, including, github, maven, cocoapods.
+
+### Filament CocoaPods
+- Reference page for `Filament CocoaPods` in Technical Notes / Release.
+- mdBook chapter: 4.2.1.
+- Summary: CocoaPods is the dependency manager Filament uses for Apple platforms (macOS and iOS).
+- Main sections: Filament CocoaPods, Installation, Linting the Podspec, Debugging Failures, Isolating Subspecs, Testing a Podspec Locally, Using the Sample Project.
+- Inline identifiers: brew, port,, rbenv, rvm, gem install cocoapods, cd ios/CocoaPods/ pod spec lint, --verbose, xcodebuild, pod spec lint --verbose, Filament/filament, pod spec lint --no-clean --verbose --subspec=Filament/filament 2>&1 | tee lint_output.log, --no-clean, /var/folders/, --subspec, grep "spec.subspec" ios/CocoaPods/Filament.podspec, ios/samples/HelloCocoaPods, :podspec, podspec, pod install, HelloCocoaPods.xcworkspace.
+- Related docs terms: CocoaPods.
+- Lookup keywords: podspec, cocoapods, lint, spec, ruby, verbose, sample, install, subspecs, subspec, project, hellococoapods, local, manager.
+
+### Maven Release
+- Reference page for `Maven Release` in Technical Notes / Release.
+- mdBook chapter: 4.2.2.
+- Summary: First, you'll need to register for a Sonatype account at the Central Portal.
+- Main sections: Maven Release, Register for a Sonatype Account, Signing Key, Build the Android Release, Publish to Sonatype, A Note on the Legacy Staging Service, 1. Upload to the Central Publisher Portal, Troubleshooting: Manual Staging, 2. Publish the Release on Sonatype.
+- Inline identifiers: com.google.android, central-support@sonatype.com, ~/.gradle/gradle.properties, # Generated Sonatype token sonatypeUsername=<username> sonatypePassword=<password>, JAVA_HOME, cd android./gradlew publishToSonatype closeSonatypeStagingRepository, publishToSonatype, sonatypeUsername, sonatypePassword, python3 build/common/close-sonatype-staging-repository.py.
+- Related docs terms: Central Portal, Signatory credentials, sunsetted, Central Publisher Portal, Maven Central Repository Deployments.
+- Lookup keywords: sonatype, gradle, release, central, publish, portal, artifacts, account, android, token, credentials, signing, staging, repository.
+
+### Filament Release Guide
+- Reference page for `Filament Release Guide` in Technical Notes / Release.
+- mdBook chapter: 4.2.3.
+- Summary: This guide makes use of some "environment variables":
+- Main sections: Filament Release Guide, 0. Check versions, 1. Bump Filament versions on main to $RELEASE, 2. Update RELEASE_NOTES.md on main, 3. Run release script, 4. Push the release branch, 5. Create the GitHub release, 6. Delete the old rc branch (optional), 7. Bump the version on the new rc branch to $NEXT_RELEASE, 8. Push main, 9. Push the new rc branch, 10. Rebuild the GitHub release (if failed), Remove any assets uploaded to the release (if needed), Update the release branch (if needed), Re-run the GitHub release workflow, 11. Kick off the npm and CocoaPods release jobs.
+- Inline identifiers: MATERIAL_VERSION, build/common/bump-version.sh $RELEASE, Release Filament $RELEASE, git add -u git commit --amend --no-edit, build/common/release.sh rc/$RELEASE rc/$NEXT_RELEASE, git push origin release, git push origin --delete rc/$RELEASE, git checkout rc/$NEXT_RELEASE build/common/bump-version.sh $NEXT_RELEASE, Bump version to $NEXT_RELEASE, git push origin main, git push origin -u rc/$NEXT_RELEASE, filament-<version>-mac.tgz, release, git tag -f -a <release tagname> git push origin -f <release tagname>.
+- Related docs terms: Filament's release workflow, Filament's npm deploy workflow, Filament's CocoaPods deploy workflow.
+- Lookup keywords: release, branch, version, push, next_release, workflow, origin, main, commit, github, corresponding, bump, create, will.
+
+### Versioning
+- Reference page for `Versioning` in Technical Notes / Release.
+- mdBook chapter: 4.2.4.
+- Summary: Filament uses a 3-number versioning scheme that superficially resembles a semantic version but is actually more interesting because of our material system.
+- Main sections: Versioning, Material Versioning.
+- Inline identifiers: MATERIAL_VERSION, MaterialEnums.h.
+- Related docs terms: semantic version.
+- Lookup keywords: number, version, change, increment, versioning, system, significant, making, middle, incremented, time, most, non-backwards, compatible.
+
+### Branching
+- Reference page for `Branching` in Technical Notes / Release.
+- mdBook chapter: 4.2.5.
+- Summary: For normal development, open PRs against main.
+- Main sections: Branching, Which branch do I open my PR against?, What consitutes a bug?.
+- Inline identifiers: git cherry-pick <sha>.
+- Lookup keywords: branch, main, release, against, candidate, open, cherry-pick, once, merged, temporary, decide, whether, make, correct.
+
+## Technical Notes / Documentation
+
+### Documentation
+- Reference page for `Documentation` in Technical Notes / Documentation.
+- mdBook chapter: 4.3.
+- Summary: Filament's documentation (which you are reading) is a collection of pages created with mdBook.
+- Main sections: Documentation, How the book is created and updated, Prerequisites, Generate, Copy to docs, Document sources, Introductory docs, Core concept docs, READMEs, Web Examples and Tutorials, Other technical notes, Raw source files, Adding more documents.
+- Inline identifiers: mdBook, docs_src/build/install_mdbook.sh, python3 -m venv venv. venv/bin/activate, selenium, python3 -m pip install selenium, docs_src/build/run.py, docs_src/build/duplicates.json, docs_src/src_mdbook/src/dup, cd docs_src python3 build/run.py, docs, BUILDING.md, CONTRIBUTING.md, Filament.md.html, Materials.md.html, markdeep, docs_src/src_mdbook/src/main, <pre>, docs_src/src_markdeep/, libs, tools, web/, duplicates.json, run.py, html, md, out/cmake-wasm-release/, docs_src/src_mdbook/src/samples/web/, <!DOCTYPE html>, <head>, <html>, <style>, <body>; +16 more.
+- Related docs terms: mdBook, docs_src/build/run.py, docs_src/build/duplicates.json, github landing page, markdeep, docs_src/src_mdbook/src/SUMMARY.md.
+- Lookup keywords: html, docs_src, book, mdbook, src_mdbook, directory, output, docs, documentation, script, documents, markdown, files, document.
+
+## Technical Notes / Tests
+
+### Backend Unit Tests
+- Reference page for `Backend Unit Tests` in Technical Notes / Tests.
+- mdBook chapter: 4.6.1.
+- Summary: These are tests that ensure the Filament backend is working properly on various operating systems and graphics backends.
+- Main sections: Backend Unit Tests, Running with a specific graphics library, Image comparisons, Python utility for updating golden images and comparing results, Directories, Configuring compare/move behavior, Picking which tests to compare, Unsupported tests.
+- Inline identifiers: -a<backend>, -avulkan, -ametal, expected_images, images/expected_images, images/actual_images, images/diff_images, move_actual_images_to_expected.py, -r, -s, -c, -p, -m, -x, test_detail.xml, --gtest_output=xml, -t, png, SKIP_IF.
+- Lookup keywords: images, test, directory, tests, image, will, source, expected, backend, unit, expected_images, binary, comparison, actual.
+
+### Backend Tests
+- Reference page for `Backend Tests` in Technical Notes / Tests.
+- mdBook chapter: 4.6.2.
+- Summary: This directory ( /test/backend ) contains scripts to run Filament's backend tests using a software rasterizer (Mesa).
+- Main sections: Backend Tests, Flags.
+- Inline identifiers: /test/backend, test.sh, --gtest_filter, --backend, opengl, vulkan, opengl,vulkan.
+- Lookup keywords: backend, tests, test, mesa, opengl, vulkan, script, flags, directory, contains, scripts, software, rasterizer, useful.
+
+### Rendering Difference Test
+- Reference page for `Rendering Difference Test` in Technical Notes / Tests.
+- mdBook chapter: 4.6.3.
+- Summary: This tool ( /test/renderdiff ) is a collections of scripts to run gltf_viewer and produce headless renderings.
+- Main sections: Rendering Difference Test, Setting up python, Running the test locally, Command-line Options, Update the golden images, Using a script to update the golden repo, Manually updating the golden repo, Automated update via commit message, Viewing test results.
+- Inline identifiers: /test/renderdiff, gltf_viewer, render.py, test, sample.json, renderdiff, python, python3 -m venv venv../venv/bin/activate, pip install -r test/renderdiff/src/rendering_requirements.txt, pip install -r test/renderdiff/src/viewer_requirements.txt, deactivate, test-renderdiff, bash test/renderdiff/local_test.sh, bash test/renderdiff/generate.sh, local_test.sh, --test_filter=<filter>, --no_rebuild, --num_threads=<number>, MSAA, bash test/renderdiff/local_test.sh --test_filter='MSAA.*.*' --no_rebuild --num_threads=8, filament-assets, filament, my-pr-branch, update_golden.py, python3 test/renderdiff/src/update_golden.py, git clone git@github.com:google/filament-assets.git, cd filament-assets git switch -c my-pr-branch-golden, git push origin my-pr-branch-golden, RDIFF_BRANCH=my-pr-branch-golden, my-pr-branch-golden, main, RDIFF_ACCEPT_NEW_GOLDENS; +10 more.
+- Related docs terms: Mesa, SwiftShader, test-renderdiff, reference.
+- Lookup keywords: test, renderdiff, following, branch, golden, will, repo, github, viewer, images, filament-assets, script, directory, install.
+
+### Sizeguard
+- Reference page for `Sizeguard` in Technical Notes / Tests.
+- mdBook chapter: 4.6.4.
+- Summary: This directory contains scripts used to monitor and gate the size of Filament artifacts.
+- Main sections: Sizeguard, Scripts, dump_artifact_size.py, check_size.py, check_bypass.py, Continuous Integration.
+- Inline identifiers: dump_artifact_size.py, aar, tgz, python3 dump_artifact_size.py out/*.aar > current_size.json, check_size.py, filament-assets, current_json, --threshold, --bypass, check_bypass.py, SIZEGUARD_BYPASS, github/workflows/presubmit.yml.
+- Lookup keywords: size, json, sizeguard, scripts, dump_artifact_size, threshold, exit, commit, message, artifacts, sizes, usage, increase, bypass.
+
+## Technical Notes / Libraries
+
+### BlueGL Mechanics
+- Reference page for `BlueGL Mechanics` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.1.
+- Summary: This step is only required if updating or modifying BlueGL.
+- Main sections: BlueGL Mechanics, Step 0: Run bluegl-gen.py, Step 1: Include the BlueGL defines header:, Step 2: Include the BlueGL header after the defines header:, Step 3: Call bluegl::bind(), Step 4: Call glClear().
+- Inline identifiers: glClear(), bluegl-gen.py, libs/bluegl, /bluegl-gen.py, BlueGLCore*.S, include/BlueGLDefines.h, include/bluegl/BlueGL.h, include/private_BlueGL.h, #include <bluegl/BlueGLDefines.h>, #define glClear bluegl_glClear, #include <bluegl/BlueGLDefines.h> #include <bluegl/BlueGL.h>, <GL/glcorearb.h>, bluegl::bind(), void* __blue_glCore_glClear;, dlopen, dlsym, #define, bluegl_glClear(), __blue_glCore_glClear.
+- Usage note identifiers from examples: GOTPCREL.
+- Lookup keywords: bluegl, include, step, header, bluegl_glclear, call, glclear, bluegl-gen, files, bluegldefines, defines, blue_glcore_glclear, assembly, blueglcore.
+
+### bluevk
+- Reference page for `bluevk` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.2.
+- Summary: To update the Vulkan headers, perform the following steps.
+- Main sections: bluevk, Updating Vulkan headers.
+- Inline identifiers: v1.3.232.
+- Lookup keywords: vulkan, include, headers, vulkan-headers-1, bluevk, following, latest, version, github, khronosgroup, vulkan-headers, tags, rsync, delete.
+
+### fgviewer
+- Reference page for `fgviewer` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.3.
+- Summary: fgviewer is a library and web application for real-time visualization of the frame graph in Filament.
+- Main sections: fgviewer, Capabilities, Setup for Desktop, Setup for Android, Debugger Usage, Architecture Overview, C++ Server, JavaScript Client, HTTP requests, Wish List.
+- Inline identifiers: -t, /build.sh -ft debug gltf_viewer, t, FILAMENT_ENABLE_FGVIEWER, f, set, export, export FILAMENT_FGVIEWER_PORT=8050, CMakeLists.txt, filament-android/CMakeLists.txt, ON, <manifest>, <uses-permission android:name="android.permission.INTERNET" />, adb forward tcp:8085 tcp:8085, DebugServer, {id}, /api/framegraphs, /api/framegraph?fg={id}, /api/status, {fgid}.
+- Related docs terms: civetweb.
+- Lookup keywords: view, server, fgviewer, android, debugger, client, requests, frame, name, setup, usage, javascript, graph, passes.
+
+### Filamat
+- Reference page for `Filamat` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.4.
+- Summary: Filamat allows for generating materials programatically on the device as opposed to with the matc tool on the host machine.
+- Main sections: Filamat, Libraries, Linking against Filamat, Linux, macOS, Windows, Compiling, Using the Material with Filament, Filamat Lite.
+- Inline identifiers: matc, filamat, filamat_lite, glslang, filabridge, shaders, utils, smol-v, filamat-java.jar, filamat-jni, filament-20181009-linux.tgz, main.cpp, |-- README.md |-- bin |-- docs |-- include |-- lib |-- main.cpp, Makefile, /MT, /MD, /MTd, /MDd, USE_STATIC_CRT, make, $ make $./main Success!, nmake, MaterialInputs, material.
+- Usage note identifiers from examples: MaterialBuilder::init, MaterialBuilder::shutdown, main, init, name, material, prepareMaterial, float3, shading, targetApi, platform, build, isValid, shutdown, Material::Builder, Builder, package, getData, getSize, anotherFunction, aFunction, vec3.
+- Related docs terms: GitHub, latest binary release, run-time library flags, linking against Filament's libraries.
+- Lookup keywords: main, filamat, package, library, materialbuilder, materialinputs, x86_64, libraries, builder, filament_libs, clean, must, name, materials.
+
+### gltfio
+- Reference page for `gltfio` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.5.
+- Summary: gltfio is a loader library that consumes gltf or glb content and produces Filament objects.
+- Main sections: gltfio, UbershaderProvider.
+- Inline identifiers: gltfio, gltf, glb, AssetLoader, TextureProvider, MaterialProvider, JitShaderProvider, filamat, Texture, StbProvider, Ktx2Provider, UbershaderProvider, uberz, spec, libs/uberz.
+- Lookup keywords: library, materials, gltfio, consumes, gltf, materialprovider, ubershaderprovider, time, files, uberz, loader, produces, objects, details.
+
+### IBL Prefilter
+- Reference page for `IBL Prefilter` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.6.
+- Summary: This library can be used to generate the reflections texture used by filament's IndirectLight class.
+- Main sections: IBL Prefilter, Library and headers, Performance, Example.
+- Inline identifiers: reflections, IndirectLight, cmgen, IBL Prefilter, libfilament-iblprefilter.a, <filament-iblprefilter/*.h>.
+- Usage note identifiers from examples: Engine::create, IndirectLight::Builder, create, context, specular, filter, Builder, reflections, build.
+- Lookup keywords: engine, texture, indirectlight, iblprefiltercontext, library, reflections, create, filter, prefilter, used, cmgen, public, headers, filament-iblprefilter.
+
+### matdbg
+- Reference page for `matdbg` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.7.
+- Summary: matdbg is a library and web application that enables debugging and live-editing of Filament shaders.
+- Main sections: matdbg, Capabilities, Setup for Desktop, Setup for Android, Debugger Usage, Keyboard Shortcuts, Architecture Overview, C++ Server, JavaScript Client, HTTP requests, Wish List, Screenshot.
+- Inline identifiers: -d, /build.sh -fd debug gltf_viewer, d, f, set, export, export FILAMENT_MATDBG_PORT=8080, CMakeLists.txt, filament-android/CMakeLists.txt, <manifest>, <uses-permission android:name="android.permission.INTERNET" />, adb forward tcp:8081 tcp:8081, -g, matc, filamat, [rebuild], DebugServer, <script>, app.js, api.js, {id}, /api/matids, ["e4c41141", "44ae2b62", "9dab8a03"], /api/materials, index, variantString, /api/material?matid={id}, /api/active, {"b38d4ad0": ["opengl", 5], "44ae2b62": ["opengl", 1, 4] }, /api/shader?matid={id}&type=[glsl|spirv|msl]&[glindex|vkindex|metalindex]={index}, type, engine.debug; +2 more.
+- Related docs terms: civetweb, these monaco docs.
+- Lookup keywords: shader, server, client, glsl, materials, android, matdbg, javascript, engine, database, json, debugger, requests, list.
+
+### Viewer Library
+- Reference page for `Viewer Library` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.8.
+- Summary: The Viewer Library ( libs/viewer ) provides a high-level abstraction for configuring and rendering Filament scenes.
+- Main sections: Viewer Library, Features, JSON Settings Schema, Root Object, Camera Settings ( camera ), Lighting Settings ( lighting ), View Settings ( view ), Viewer Options ( viewer ), Animation Settings ( animation ).
+- Tables/fields: view: Post-processing and rendering quality settings, camera: Explicit camera control (pose, projection, exposure), lighting: Environment and dynamic light settings, viewer: Global viewer options (skybox, background, scaling), animation: Animation playback control, material: Material overrides.
+- Inline identifiers: libs/viewer, gltf_viewer, Settings, AutomationEngine, imgui, ViewerGui, gltf_viewer --settings, view, camera, lighting, viewer, animation, material, enabled.
+- Usage note identifiers from examples: position, mm, degrees, scaling, angle, time.
+- Lookup keywords: settings, true, viewer, object, camera, enabled, view, animation, lighting, false, lights, json, control, projection.
+
+### uberz
+- Reference page for `uberz` in Technical Notes / Libraries.
+- mdBook chapter: 4.7.9.
+- Summary: An ubershader archive provides a way to bundle up a set of filamat files along with some metadata that conveys which glTF features each material can handle.
+- Main sections: uberz, Ubershader Spec Files.
+- Inline identifiers: filamat, zstd, uberz, spec, KHR_materials_volume, BlendingMode, unsupported, UbershaderProvider::getMaterial, required, optional, normalIndex.
+- Usage note identifiers from examples: simple.
+- Lookup keywords: spec, flag, feature, ubershader, file, foreach, filamat, offset, unsupported, optional, gltf, number, byte, blending.
+
+## Technical Notes / Tools
+
+### beamsplitter
+- Reference page for `beamsplitter` in Technical Notes / Tools.
+- mdBook chapter: 4.8.1.
+- Summary: This Go program consumes C++ header file(s) and generates Java bindings, JavaScript bindings, and C++ code that performs JSON serialization.
+- Main sections: beamsplitter, Description, Instructions, Emitter Flags, Source Files, Output Files, Input Format, Grammar, References.
+- Tables/fields: codegen_skip_json: Field is skipped when generating JSON serialization code, codegen_skip_javascript: Field is skipped when generating JavaScript and TypeScript bindings, codegen_java_flatten: Field is replaced with constituent sub-fields, codegen_java_float: Field will be forced to have a float representation in Java, SimpleType (*): examples: Texture* const, uint8_t, BlendMode, MethodBody: unparsed implementation of a function or method, including outer {}, MethodArgs: similar to above; an unparsed blob, but delimited with (), TemplateArgs: similar to above; an unparsed blob, but delimited with <>, DefaultValue (**): an unparsed expression with certain restrictions, Identifier: [A-Za-z_][A-Za-z0-9_]*, ArrayLength: [1-9][0-9]*.
+- Inline identifiers: brew install go, cd tools/beamsplitter ; go run, %codegen_foo%, float, filament/include/filament/Options.h, libs/viewer/src/Settings_generated.h, libs/viewer/src/Settings_generated.cpp, web/filament-js/jsbindings_generated.cpp, web/filament-js/jsenums_generated.cpp, web/filament-js/extensions_generated.js, web/filament-js/filament.d.ts, android/filament-android/src/main/java/.../View.java, #include, UTILS_PUBLIC, UTILS_DEPRECATED, a | b, a, b, Texture* const, uint8_t, BlendMode, [A-Za-z_][A-Za-z0-9_]*, SimpleType, DefaultValue, { x, y, z }.
+- Lookup keywords: ident, files, field, lexer, template, struct, type, they, following, denotes, beamsplitter, description, emitter, flags.
+
+### cmgen
+- Reference page for `cmgen` in Technical Notes / Tools.
+- mdBook chapter: 4.8.2.
+- Summary: cmgen is a command-line tool for generating SH and mipmap levels from an env map.
+- Main sections: cmgen, Usage, Supported input formats, Options.
+- Inline identifiers: cmgen, cmgen [options] <input-file> cmgen [options] <uv[N]>.
+- Usage note identifiers from examples: type, PIZ, cubemaps, integrations.
+- Lookup keywords: cubemap, format, cmgen, formats, output, compression, ignored, cubemaps, options, type, roughness, tool, both, supported.
+
+### Cone/Sphere Occlusion LUT Generator
+- Reference page for `Cone/Sphere Occlusion LUT Generator` in Technical Notes / Tools.
+- mdBook chapter: 4.8.3.
+- Summary: cso-lut is a tool that generates a lookup table to cone/sphere occlusions.
+- Main sections: Cone/Sphere Occlusion LUT Generator.
+- Inline identifiers: cso-lut.
+- Lookup keywords: cone, sphere, occlusion, generator, cso-lut, tool, generates, lookup, table, occlusions.
+
+### filamesh
+- Reference page for `filamesh` in Technical Notes / Tools.
+- mdBook chapter: 4.8.4.
+- Summary: filamesh converts any mesh file supported by assimp (as configured in this source tree) into a custom binary file format.
+- Main sections: filamesh, Usage, Format, Header, Vertex data, Index data, Parts, Materials, Example.
+- Inline identifiers: filamesh, assimp, filamesh source_mesh destination_mesh, ide/hexfiend/Templates, flags, char* : each index is a uint32 or uint16 (see header).
+- Usage note identifiers from examples: parts, box, flags, attribute, the, quaternion, coordinates, uint16, part, ID, string, material, IndexBuffer::Builder, IndexBuffer::BufferDescriptor, std::numeric_limits<uint32_t>::max, std::move, utils::EntityManager::get, Fence::waitAndDestroy, fileSize, lseek, loadMeshFromFile, open, c_str, mmap; +12 more.
+- Related docs terms: Hex Fiend.
+- Lookup keywords: uint32_t, uint32, header-, mesh, attribute, char, parts, vertexbuffer, part, index, offset, builder, vertexattribute, indexbuffer.
+
+### matinfo
+- Reference page for `matinfo` in Technical Notes / Tools.
+- mdBook chapter: 4.8.5.
+- Summary: matinfo lists the content of a compiled material as output by matc.
+- Main sections: matinfo, Usage.
+- Inline identifiers: matinfo, matc, matinfo [options] <material file>.
+- Lookup keywords: matinfo, lists, content, compiled, output, matc, tool, meant, used, debug, purpose, usage, options, file.
+
+### mipgen
+- Reference page for `mipgen` in Technical Notes / Tools.
+- mdBook chapter: 4.8.6.
+- Summary: mipgen generates mipmaps for an image down to the 1x1 level.
+- Main sections: mipgen, Usage.
+- Inline identifiers: mipgen, mipgen [options] <input_file> <output_pattern>, mipgen --help.
+- Lookup keywords: mipgen, options, generates, mipmaps, image, down, level, usage, input_file, output_pattern, help, information, available.
+
+### Normal Blending
+- Reference page for `Normal Blending` in Technical Notes / Tools.
+- mdBook chapter: 4.8.7.
+- Summary: normal_blending is a simple tool that can be used to combine two normal maps in a single texture.
+- Main sections: Normal Blending.
+- Inline identifiers: normal_blending.
+- Lookup keywords: normal, blending, tool, normal_blending, simple, used, combine, maps, single, texture, uses, technique, called, reoriented.
+
+### Roughness Prefilter
+- Reference page for `Roughness Prefilter` in Technical Notes / Tools.
+- mdBook chapter: 4.8.8.
+- Summary: roughness_prefilter is a simple tool that can be used to generate a pre-filtered roughness map from a normal map.
+- Main sections: Roughness Prefilter.
+- Inline identifiers: roughness_prefilter.
+- Lookup keywords: roughness, used, prefilter, roughness_prefilter, simple, tool, generate, pre-filtered, normal, input, either, constant, output, reduce.
+
+### SPECGEN: Spectral Integration Matrix Generator for Real-Time Dispersion
+- Reference page for `SPECGEN: Spectral Integration Matrix Generator for Real-Time Dispersion` in Technical Notes / Tools.
+- mdBook chapter: 4.8.9.
+- Summary: Real-time rendering typically operates in a tristimulus color space (like sRGB).
+- Main sections: SPECGEN: Spectral Integration Matrix Generator for Real-Time Dispersion, Theoretical Background, 1. Spectral Rendering in RGB, 2. Basis Transformation Strategy, 3. Normalization (Energy Conservation), 4. Dispersion and IOR Offsets.
+- Inline identifiers: float ior_n = baseIOR + dispersionFactor * offsets[n];.
+- Lookup keywords: srgb, cdot, lambda, text, spectral, frac, dispersion, white, final, diag, color, sample, matrix, like.
+
+### specular-color
+- Reference page for `specular-color` in Technical Notes / Tools.
+- mdBook chapter: 4.8.10.
+- Summary: specular-color computes the base color of conductors based on spectral data.
+- Main sections: specular-color, Usage.
+- Inline identifiers: specular-color, specular-color <spectral data file>, specular-color data/gold.txt, -a, specular-color -a 75 data/gold.txt.
+- Related docs terms: Refractive Index.
+- Lookup keywords: specular-color, color, data, base, spectral, angle, gold, compute, computes, conductors, based, output, linear, srgb.
+
+### zbloat
+- Reference page for `zbloat` in Technical Notes / Tools.
+- mdBook chapter: 4.8.11.
+- Summary: This tool makes it easy to analyze the composition of Android applications that use Filament.
+- Main sections: zbloat, Linux, macOS, and Docker.
+- Inline identifiers: resgen --json, so, a, /tools/zbloat/zbloat.py./android/filament-android open index.html, nm, objdump, Dockerfile, zbloat.sh [args...], zbloat.py [args...].
+- Lookup keywords: zbloat, file, tool, html, linux, easy, analyze, android, materials, treemap, path, folder, self-contained, python.

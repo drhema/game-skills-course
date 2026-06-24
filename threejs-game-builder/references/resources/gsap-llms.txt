@@ -1,0 +1,2778 @@
+# GSAP LLMs Resource
+
+- Generated: 2026-06-18T14:22:53+03:00
+- Source: live GSAP v3 docs from https://gsap.com/docs/v3/.
+- Live docs version label detected: v3.15
+- Latest npm package detected from registry: gsap@3.15.0
+- Discovered pages: 389 GSAP v3 docs entries.
+- Processed pages: 389; skipped first-attempt failures: 0.
+- Format: compact Markdown summaries for AI lookup; per-page URLs intentionally omitted.
+- Examples: code samples replaced by identifier-only usage notes.
+
+## Overview / Docs Home
+
+### Animate Anything
+- Reference page for `Animate Anything` in Overview / Docs Home.
+- Summary: A wildly robust JavaScript animation library.
+- Main sections: GSAP Overview, Included in GSAP's Core, GSAP, Animate anything, Eases, Animate efficiently, Utility Methods, Scroll Plugins, Text Plugins, SVG Plugins; +3 more.
+- Related docs terms: Dragging, Scroll Animation, Morphing, GSAP, Tween, Timeline, CSS properties, Attributes, Array Values, Eases; +61 more.
+- Lookup keywords: plugins, popular, animate, core, requires, customease, animation, scroll, eases, scrolltrigger, text, docshome.
+
+## Eases / Overview
+
+### Easing
+- Reference page for `Easing` in Eases / Overview.
+- Summary: Easing is the primary way to change the timing of your tweens.
+- Main sections: Ease Visualizer.
+- Related docs terms: gsap.defaults(), timelines, "slow", "rough", "expoScale", "CustomEase", "CustomBounce", "CustomWiggle", installation page.
+- Lookup keywords: inout, ease, none, power2, power1, easing, power3, power4, eases, anchor, back, bounce.
+
+## Eases / CustomBounce
+
+### CustomBounce
+- Reference page for `CustomBounce` in Eases / CustomBounce.
+- Signature/name: .getSVGData().
+- Summary: GSAP always has the tried-and-true "bounce" ease, but there is no built-in way to customize how "bouncy" it is, nor could you easily get a synchronized squash and stretch effect during the bounce because:
+- Main sections: Options, getSVGData(), String format, Demos.
+- Related docs terms: Easing, CustomEase.
+
+## Eases / CustomEase
+
+### CustomEase
+- Reference page for `CustomEase` in Eases / CustomEase.
+- Signature/name: .getSVGData().
+- Summary: CustomEase frees you from the limitations of canned easing options; create literally any easing curve imaginable by simply drawing it in the Ease Visualizer or by copying/pasting an SVG path.
+- Main sections: Ease Visualizer, Copy/Paste SVG, Using cubic-bezier values, The code, getSVGData(), Naming caveat, Demos, Videos, FAQ.
+- Related docs terms: Easing, Ease Visualizer, installation page, register undefined.
+
+## Eases / CustomWiggle
+
+### CustomWiggle
+- Reference page for `CustomWiggle` in Eases / CustomWiggle.
+- Summary: CustomWiggle extends CustomEase (which you must include in your project as well), and it lets you set a wiggle amount and type.
+- Parameters/properties: rotation:30, rotation:10.
+- Main sections: Demo, Config Object, Sample code, Demo collection.
+- Related docs terms: Easing, CustomEase.
+
+## Eases / ExpoScaleEase
+
+### ExpoScaleEase
+- Reference page for `ExpoScaleEase` in Eases / ExpoScaleEase.
+- Summary: This ease is in the EasePack file.
+- Main sections: Video Explanation, Configuration, Simple Demo, Complex Demo.
+- Related docs terms: Easing, the Installation page.
+- Lookup keywords: scale, ease, exposcaleease, easing, starting, pass, config, image, duration, exposcale, power2, inout.
+
+## Eases / RoughEase
+
+### RoughEase
+- Reference page for `RoughEase` in Eases / RoughEase.
+- Summary: This ease is in the EasePack file.
+- Parameters/properties: clamp, true, false, 20, randomize, taper, 1, "in", "out", "both", "none".
+- Main sections: Config Object, Example code.
+- Related docs terms: Easing, the Installation page.
+
+## Eases / SlowMo
+
+### SlowMo
+- Reference page for `SlowMo` in Eases / SlowMo.
+- Summary: This ease is in the EasePack file.
+- Main sections: Example code.
+- Related docs terms: Easing, the Installation page.
+- Lookup keywords: ease, slowmo, then, linear, duration, zooming, easing, effect, portion, text, screen, same.
+
+## Eases / SteppedEase
+
+### SteppedEase
+- Reference page for `SteppedEase` in Eases / SteppedEase.
+- Summary: SteppedEase is included in GSAP's core
+- Related docs terms: Easing.
+- Lookup keywords: steppedease, easing, steps, transition, info, included, core, description, equations, give, smooth, gradual.
+
+## GSAP / Core
+
+### GSAP
+- Reference page for `GSAP` in GSAP / Core.
+- Summary: or via a package manager like npm
+- Main sections: What's a Tween?, What's a Timeline?, Sequencing, Positioning, Labels, Control methods.
+- Related docs terms: Tweens, Timelines, Tween, gsap.to(), gsap.from(), gsap.fromTo(), Timeline, pause(), play(), progress(); +20 more.
+- Lookup keywords: timeline, duration, want, control, then, animations, play, what, sequencing, properties, timelines, animation.
+
+## GSAP / Core Plugins
+
+### Attributes
+- Reference page for `Attributes` in GSAP / Core Plugins.
+- Summary: GSAP animates attributes using an internal plugin, AttrPlugin is automatically included in GSAP's core and doesn't have to be loaded using gsap.registerPlugin().
+- Related docs terms: GSAP, CSS.
+- Lookup keywords: attributes, rect, attr, internal, width, animate, plugins, element, height, inside, will, just.
+
+### CSS
+- Reference page for `CSS` in GSAP / Core Plugins.
+- Signature/name: CSS properties.
+- Summary: GSAP can animate pretty much ANY CSS-related property of DOM elements.
+- Parameters/properties: GSAP: Description or equivalent CSS, x: 100: transform: translateX(100px), y: 100: transform: translateY(100px), xPercent: 50: transform: translateX(50%), yPercent: 50: transform: translateY(50%), scale: 2: transform: scale(2), scaleX: 2: transform: scaleX(2), scaleY: 2: transform: scaleY(2), rotation: 90: transform: rotate(90deg), rotation: "1.25rad": transform: rotate(1.25rad), skew: 30: transform: skew(30deg), skewX: 30: transform: skewX(30deg); +9 more.
+- Main sections: CSS properties, Non-animatable properties, Transforms, Quick reference, Complex strings, Units, 3D Transforms, force3D, transformOrigin, SVG; +9 more.
+
+### EndArray
+- Reference page for `EndArray` in GSAP / Core Plugins.
+- Summary: EndArrayPlugin is an internal plugin, It is automatically included in GSAP's core and doesn't have to be loaded using gsap.registerPlugin().
+- Related docs terms: GSAP.
+- Lookup keywords: internal, endarray, plugins, plugin, array, numeric, arrays, what, endarrayplugin, automatically, included, core.
+
+### Modifiers
+- Reference page for `Modifiers` in GSAP / Core Plugins.
+- Signature/name: Caveats:.
+- Summary: ModifiersPlugin is an internal plugin, It is automatically included in GSAP's core and doesn't have to be loaded using gsap.registerPlugin().
+- Main sections: value, target, Snap rotation, Clamp with Modulus, Carousel Wrap, Advanced demos, Caveats:, FAQs.
+- Related docs terms: GSAP, SnapPlugin, wrap utility function.
+
+### Snap
+- Reference page for `Snap` in GSAP / Core Plugins.
+- Summary: SnapPlugin is an internal plugin, It is automatically included in GSAP's core and doesn't have to be loaded using gsap.registerPlugin().
+- Main sections: FAQs.
+- Related docs terms: GSAP.
+- Lookup keywords: snap, closest, snapplugin, array, internal, plugins, core, increment, snaps, plugin, automatically, included.
+
+## GSAP / gsap object
+
+### gsap.config()
+- Reference page for `gsap.config()` in GSAP / gsap object.
+- Summary: gsap.config() lets you configure GSAP's settings that aren't Tween-specific, like autoSleep, force3D, and units.
+- Main sections: Example.
+- Related docs terms: GSAP, gsap.defaults().
+- Lookup keywords: config, force3d, left, units, properties, autosleep, instead, setting, will, nulltargetwarn, unit, settings.
+
+### gsap.context()
+- Reference page for `gsap.context()` in GSAP / gsap object.
+- Summary: If you're using React, we've brought out a hook that abstracts away gsap.context() and handles animation cleanup for you!
+- Main sections: Scoping selector text, Adding to a Context, Cleanup function, Ignoring certain animations/ScrollTriggers, Tips & Caveats.
+- Usage note identifiers from examples: onClick, revert.
+- Related docs terms: GSAP, Timelines.
+
+### gsap.defaults()
+- Reference page for `gsap.defaults()` in GSAP / gsap object.
+- Summary: gsap.defaults() lets you set properties that should be inherited by ALL tweens (that don't have inherit:false set) unless overridden by that tween.
+- Related docs terms: GSAP, gsap.config().
+- Lookup keywords: defaults, ease, duration, lets, properties, inherited, inherit, unless, overridden, general, configuration, settings.
+
+### gsap.delayedCall()
+- Reference page for `gsap.delayedCall()` in GSAP / gsap object.
+- Summary: Provides a simple way to call a function after a set amount of time, completely in-sync with the whole rendering loop (unlike a setTimeout() which may fire outside of the browser's screen refresh cycle).
+- Related docs terms: GSAP, Tween, gsap.killTweensOf().
+- Lookup keywords: delayedcall, myfunction, call, kill, param1, param2, reference, sometime, later, killtweensof, details, provides.
+
+### gsap.effects
+- Reference page for `gsap.effects` in GSAP / gsap object.
+- Signature/name: Type : Object.
+- Summary: Once an effect has been registered, you can access it directly on the gsap.effects object like this:
+- Main sections: Type : Object.
+- Related docs terms: GSAP, registered.
+
+### gsap.exportRoot()
+- Reference page for `gsap.exportRoot()` in GSAP / gsap object.
+- Summary: A new Timeline instance containing the root tweens and timelines
+- Related docs terms: GSAP, Timeline.
+- Lookup keywords: exportroot, timeline, timelines, root, export, want, timescale, then, instance, game, animations, animating.
+
+### gsap.from()
+- Reference page for `gsap.from()` in GSAP / gsap object.
+- Summary: For a quick overview, check out this video from the "GSAP 3 Express" course by Snorkl.tv - one of the best ways to learn the basics.
+- Parameters/properties: ".class", "#id", document.querySelectorAll(), ease, duration, delay, onComplete, vars, yourTween.data, 0.5, "elastic", "strong.inOut"; +32 more.
+- Main sections: Special Properties, Function-based values, Random values, Relative values, Staggers, Sequencing, Callbacks.
+- Related docs terms: GSAP, Tween, to(), fromTo(), Ease Visualizer, GSDevTools, from(), scrollTrigger, morphing, drag and drop; +3 more.
+
+### gsap.fromTo()
+- Reference page for `gsap.fromTo()` in GSAP / gsap object.
+- Summary: For a quick overview, check out this video from the "GSAP 3 Express" course by Snorkl.tv - one of the best ways to learn the basics.
+- Parameters/properties: ".class", "#id", document.querySelectorAll(), toVars, ease, duration, delay, onComplete, vars, yourTween.data, 0.5, "elastic"; +33 more.
+- Main sections: Special Properties, Function-based values, Random values, Staggers, Sequencing, Callbacks.
+- Related docs terms: GSAP, Tween, from(), to(), Ease Visualizer, GSDevTools, fromTo(), scrollTrigger, morphing, drag and drop; +3 more.
+
+### gsap.getById()
+- Reference page for `gsap.getById()` in GSAP / gsap object.
+- Summary: The tween or timeline associated with the given ID.
+- Related docs terms: GSAP, Tween, Timeline.
+- Lookup keywords: getbyid, timeline, mytween, later, animations, reference, duration, pause, find, associated, given, undefined.
+
+### gsap.getProperty()
+- Reference page for `gsap.getProperty()` in GSAP / gsap object.
+- Signature/name: Examples:.
+- Summary: Returns the value of the property requested as a number (if possible) unless you specify a unit in which case it will be added to the number, making it a string.
+- Main sections: Examples:, Reusable getter function.
+- Related docs terms: GSAP.
+
+### gsap.getTweensOf()
+- Reference page for `gsap.getTweensOf()` in GSAP / gsap object.
+- Summary: Returns an array containing all the tweens of a particular target (or group of targets) that have not yet been released for garbage collection.
+- Related docs terms: GSAP.
+- Lookup keywords: gettweensof, garbage, collection, array, released, obj1, target, been, finds, obj2, containing, particular.
+
+### gsap.globalTimeline
+- Reference page for `gsap.globalTimeline` in GSAP / gsap object.
+- Signature/name: Type : Timeline.
+- Summary: gsap.globalTimeline is the root Timeline instance that drives everything in GSAP, making it a powerful way to affect all animations at once.
+- Main sections: Type : Timeline, Useful Methods.
+- Related docs terms: GSAP, Timeline, gsap.delayedCalls(), pause(), timeScale(), gsap.exportRoot(), play(), paused().
+
+### gsap.isTweening()
+- Reference page for `gsap.isTweening()` in GSAP / gsap object.
+- Summary: Reports whether or not a particular object is actively animating.
+- Related docs terms: GSAP.
+- Lookup keywords: istweening, reports, whether, particular, actively, animating, paused, completed, hasn, started, considered, active.
+
+### gsap.killTweensOf()
+- Reference page for `gsap.killTweensOf()` in GSAP / gsap object.
+- Summary: Kills all the tweens (or specific tweening properties) of a particular object or the delayedCalls to a particular function.
+- Related docs terms: GSAP.
+- Lookup keywords: killtweensof, kill, myobject, particular, delayedcalls, tweening, properties, want, myclass, opacity, created, myfunction.
+
+### gsap.matchMedia()
+- Reference page for `gsap.matchMedia()` in GSAP / gsap object.
+- Signature/name: .add() parameters.
+- Summary: Responsive, accessible animations and ScrollTriggers, here you come!
+- Main sections: Basic syntax, add() parameters, Simplistic desktop/mobile example, Conditions syntax, Demo using conditional syntax, Interactivity and cleanup, Scoping selector text, Refreshing all matches, Accessible animations with prefers-reduced-motion, simple demo; +4 more.
+- Usage note identifiers from examples: revert.
+
+### gsap.matchMediaRefresh()
+- Reference page for `gsap.matchMediaRefresh()` in GSAP / gsap object.
+- Summary: Immediately reverts all active/matching MatchMedia objects and then runs any that currently match.
+- Main sections: Demo.
+- Related docs terms: GSAP, MatchMedia.
+- Lookup keywords: matching, then, currently, match, matchmediarefresh, reverts, matchmedia, note, ones, resized, window, immediately.
+
+### gsap.parseEase()
+- Reference page for `gsap.parseEase()` in GSAP / gsap object.
+- Summary: Feed in an easing string to gsap.parseEase() and it will return the corresponding parsed easing function.
+- Related docs terms: GSAP.
+- Lookup keywords: parseease, easing, ease, will, return, corresponding, elastic, customease, loaded, cubic, bezier, feed.
+
+### gsap.quickSetter()
+- Reference page for `gsap.quickSetter()` in GSAP / gsap object.
+- Signature/name: If you're animating, use gsap.quickTo().
+- Summary: If you find yourself calling gsap.set() many times on the same object (or set of objects), like in a "mousemove" event, you can boost performance 50% - 250% by creating a quickSetter function and using that instead of gsap.set().
+- Main sections: Combine with utility methods for super-powerful functions!, Mouse Follower Demo, If you're animating, use gsap.quickTo(), Trick for multiple values.
+- Related docs terms: GSAP, pipe(), clamping, snapping, gsap.quickTo().
+
+### gsap.quickTo()
+- Reference page for `gsap.quickTo()` in GSAP / gsap object.
+- Summary: If you find yourself calling gsap.to() many times on the same numeric property of the same target, like in a "mousemove" event, you can boost performance by creating a quickTo() function instead.
+- Main sections: Combine with utility methods for super-powerful functions!, Mouse Follower Demo, Optionally define a start value, Access the tween.
+- Related docs terms: GSAP, pipe(), clamping, snapping, Tween.
+- Lookup keywords: quickto, duration, ease, power3, animates, numeric, target, properties, utils, start, pause, same.
+
+### gsap.registerEase()
+- Reference page for `gsap.registerEase()` in GSAP / gsap object.
+- Summary: Use gsap.registerEase() to register your own easing function with GSAP, giving it a name that can be referenced in any animations.
+- Related docs terms: GSAP.
+- Lookup keywords: registerease, ease, return, myeasename, progress, register, easing, giving, name, referenced, animations, eases.
+
+### gsap.registerEffect()
+- Reference page for `gsap.registerEffect()` in GSAP / gsap object.
+- Summary: Once an effect has been registered, you can access it directly on the gsap.effects object like this:
+- Related docs terms: GSAP, registered.
+- Lookup keywords: effect, effects, timeline, duration, extendtimeline, fade, directly, targets, config, defaults, registereffect, been.
+
+### gsap.registerPlugin()
+- Reference page for `gsap.registerPlugin()` in GSAP / gsap object.
+- Summary: Registering a plugin with the GSAP core ensures that the two work seamlessly together and also prevents tree shaking issues in build tools/bundlers.
+- Main sections: What's a plugin?.
+- Related docs terms: GSAP, plugin, morphing, drag and drop.
+- Lookup keywords: plugin, core, plugins, register, registerplugin, tree, shaking, build, registering, work, themselves, browser.
+
+### gsap.set()
+- Reference page for `gsap.set()` in GSAP / gsap object.
+- Summary: Immediately sets properties of the target(s) accordingly - essentially a zero-duration to() tween with a more intuitive name.
+- Related docs terms: GSAP, Tween, to(), gsap.quickSetter().
+- Lookup keywords: opacity, same, properties, over, immediately, sets, target, accordingly, essentially, zero-duration, intuitive, name.
+
+### gsap.ticker
+- Reference page for `gsap.ticker` in GSAP / gsap object.
+- Signature/name: Type : Object.
+- Summary: The gsap.ticker is like the heartbeat of the GSAP engine - it updates the globalTimeline on every requestAnimationFrame event, so it is perfectly synchronized with the browser's rendering cycle.
+- Main sections: Type : Object, Basic example, Callback parameters, Advanced options for.add(), Throttling when tab is hidden, Ticker properties, gsap.ticker.fps(), gsap.ticker.deltaRatio(), gsap.ticker.lagSmoothing().
+- Related docs terms: GSAP, globalTimeline, gsap.ticker.deltaRatio().
+
+### gsap.timeline()
+- Reference page for `gsap.timeline()` in GSAP / gsap object.
+- Summary: A Timeline is a powerful sequencing tool that acts as a container for tweens and other timelines, making it simple to control them as a whole and precisely manage their timing.
+- Parameters/properties: vars, autoRemoveChildren, true, reverse(), autoRemoveChildren: true, onStart, onUpdate, onComplete, this, onRepeat, time, 0; +17 more.
+- Main sections: Positioning animations in a timeline, Special Properties and Callbacks, Setting Defaults, Nesting, Other Timeline Features, How do timelines work?.
+- Related docs terms: GSAP, Timeline, gsap.globalTimeline, gsap.exportRoot().
+
+### gsap.to()
+- Reference page for `gsap.to()` in GSAP / gsap object.
+- Summary: The most common type of animation is a to() tween because it allows you to define the destination values (and most people think in terms of animating to certain values):
+- Parameters/properties: ".class", "#id", document.querySelectorAll(), ease, duration, delay, onComplete, vars, yourTween.data, 0.5, "elastic", "strong.inOut"; +32 more.
+- Main sections: Special Properties, Function-based values, Random values, Relative values, Staggers, Sequencing, Keyframes, Callbacks.
+- Related docs terms: GSAP, Tween, fromTo(), from(), Ease Visualizer, GSDevTools, to(), scrollTrigger, morphing, drag and drop; +3 more.
+
+### gsap.updateRoot()
+- Reference page for `gsap.updateRoot()` in GSAP / gsap object.
+- Summary: Normally GSAP handles all of its timing internally using a requestAnimationFrame loop (or falls back to setTimeout() if rAF isn't available), but some game developers requested a way to manually update the root (global) timeline which is exactly what gsap.updateRoot() permits.
+- Related docs terms: GSAP.
+- Lookup keywords: updateroot, ticker, manually, update, root, time, normally, handles, timing, internally, requestanimationframe, loop.
+
+### gsap.utils
+- Reference page for `gsap.utils` in GSAP / gsap object.
+- Signature/name: Type : Object.
+- Summary: gsap.utils provides access to some surprisingly helpful utility functions.
+- Parameters/properties: Utility: Description, checkPrefix(): Prefixes the provided CSS property if necessary (ex: checkPrefix("transform") --> "msTransform" when run in IE9; returns null if the property isn't supported at all), clamp(): Clamp a value to fit within a specific range (ex: clamp(0, 100, -12) --> 0 ), distribute(): Distribute a value among an array of objects either linearly or according to their position in a grid, optionally with easing applied, getUnit(): Get the unit of a string (ex: getUnit("30px") --> "px" ), interpolate(): Interpolate between almost any two values (numbers, colors, strings, arrays, complex strings, or even objects with multiple properties) (ex: interpolate("red", "blue", 0.5) --> "rgba(128,0,128,1)" ), mapRange(): Map one range to another (ex: mapRange(-10, 10, 0, 100, 5) --> 75 ), normalize(): Map a number within a range to a progress between 0 to 1 (ex: normalize(100, 200, 150) --> 0.5 ), pipe(): Sequence a number of function calls, passing the result of each into the next (ex: pipe(clamp(0, 100), snap(5))(8) --> 10 ), random(): Generate a random number based on parameters (ex: random(0, 100, 5) --> 65 ) or randomly pick an element from in a supplied array (ex, selector(): Returns a selector function that is scoped to a particular Element (or React ref or Angular ElementRef), shuffle(): Shuffles the contents of an array in-place; +6 more.
+- Main sections: Type : Object.
+
+### gsap.version
+- Reference page for `gsap.version` in GSAP / gsap object.
+- Signature/name: Type : String.
+- Summary: The GSAP version that is currently being used (in String form).
+- Main sections: Type : String.
+- Related docs terms: GSAP.
+
+## GSAP / Timeline
+
+### Timeline
+- Reference page for `Timeline` in GSAP / Timeline.
+- Summary: A Timeline is a powerful sequencing tool that acts as a container for tweens and other timelines, making it simple to control them as a whole and precisely manage their timing.
+- Parameters/properties: autoRemoveChildren : Boolean: If true, child tweens and timelines will be removed as soon as they complete, data : *: A place to store any data you want (initially populated with vars.data if it exists), labels : Object: This stores any labels that have been added to the timeline, parent : Timeline: The parent Timeline to which the animation is attached, scrollTrigger : ScrollTrigger | undefined: A handy way to access the ScrollTrigger associated with a timeline, smoothChildTiming : Boolean: Controls whether or not child tweens and timelines are repositioned automatically (changing their startTime ) in order to maintain smooth playback when properties are changed on-the-fly, vars : Object: The configuration object passed into the original timeline via the constructor, like gsap.timeline({onComplete: func});, add ( child:[Tween | Timeline | Label | Callback | Array], position:[Number | String | Label] ) : self: [override] Adds a tween, timeline, callback, or label (or an array of them) to the timeline, addLabel ( label:String, position:[Number | String] ) : self: Adds a label to the timeline, making it easy to mark important positions/times, addPause ( position:[String | Number | Label], callback:Function, params:Array ) : self: Inserts a special callback that pauses playback of the timeline at a particular time or label, call ( callback:Function, params:Array, position:* ) : self: Adds a callback to the end of the timeline (or elsewhere using the position parameter) - this is a convenience method that accomplishes exactly the same thing as add( gsap.delayedCall(...) ) but with less code, clear ( labels:Boolean ) : self: Empties the timeline of all tweens, timelines, and callbacks (and optionally labels too); +46 more.
+- Main sections: Positioning animations in a timeline, Special Properties and Callbacks, Setting Defaults, Nesting, Other Timeline Features, How do timelines work?, Properties, Methods.
+- Related docs terms: Timeline, gsap.globalTimeline, gsap.exportRoot(), autoRemoveChildren, data, labels, parent, scrollTrigger, ScrollTrigger, smoothChildTiming; +53 more.
+
+### add
+- Reference page for `add` in GSAP / Timeline.
+- Signature/name: add ( child:[Tween | Timeline | Label | Callback | Array], position:[Number | String | Label] ) : self.
+- Summary: [override] Adds a tween, timeline, callback, or label (or an array of them) to the timeline.
+- Main sections: add ( child:[Tween | Timeline | Label | Callback | Array], position:[Number | String | Label] ) : self, Positioning animations in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, total duration.
+
+### addLabel
+- Reference page for `addLabel` in GSAP / Timeline.
+- Signature/name: addLabel ( label:String, position:[Number | String] ) : self.
+- Summary: Adds a label to the timeline, making it easy to mark important positions/times.
+- Main sections: addLabel ( label:String, position:[Number | String] ) : self, Positioning labels in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, timeline.add(), total duration.
+
+### addPause
+- Reference page for `addPause` in GSAP / Timeline.
+- Signature/name: addPause ( position:[String | Number | Label], callback:Function, params:Array ) : self.
+- Summary: Inserts a special callback that pauses playback of the timeline at a particular time or label.
+- Main sections: addPause ( position:[String | Number | Label], callback:Function, params:Array ) : self, Positioning a pause in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, timeline.removePause(), total duration.
+
+### autoRemoveChildren
+- Reference page for `autoRemoveChildren` in GSAP / Timeline.
+- Signature/name: autoRemoveChildren : Boolean.
+- Summary: If true, child tweens and timelines will be removed as soon as they complete.
+- Main sections: autoRemoveChildren : Boolean.
+- Related docs terms: Timeline.
+
+### call
+- Reference page for `call` in GSAP / Timeline.
+- Signature/name: call ( callback:Function, params:Array, position:* ) : self.
+- Summary: Adds a callback to the end of the timeline (or elsewhere using the position parameter) - this is a convenience method that accomplishes exactly the same thing as add( gsap.delayedCall(...) ) but with less code.
+- Main sections: call ( callback:Function, params:Array, position:* ) : self, Positioning calls in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, total duration.
+
+### clear
+- Reference page for `clear` in GSAP / Timeline.
+- Signature/name: clear ( labels:Boolean ) : self.
+- Summary: Empties the timeline of all tweens, timelines, and callbacks (and optionally labels too).
+- Main sections: clear ( labels:Boolean ) : self.
+- Related docs terms: Timeline.
+
+### currentLabel
+- Reference page for `currentLabel` in GSAP / Timeline.
+- Signature/name: currentLabel ( value:String ) : [String | self].
+- Summary: Gets the closest label that is at or before the current time, or jumps to a provided label (behavior depends on whether or not you pass a parameter to the method).
+- Main sections: currentLabel ( value:String ) : [String | self].
+- Related docs terms: Timeline.
+
+### data
+- Reference page for `data` in GSAP / Timeline.
+- Signature/name: data : *.
+- Summary: A place to store any data you want (initially populated with vars.data if it exists).
+- Main sections: data : *.
+- Related docs terms: Timeline.
+
+### delay
+- Reference page for `delay` in GSAP / Timeline.
+- Signature/name: delay ( value:Number ) : [Number | self].
+- Summary: Gets or sets the animation's initial delay which is the length of time in seconds before the animation should begin.
+- Main sections: delay ( value:Number ) : [Number | self].
+- Related docs terms: Timeline.
+
+### duration
+- Reference page for `duration` in GSAP / Timeline.
+- Signature/name: duration ( value:Number ) : [Number | self].
+- Summary: [override] Gets the timeline's duration or, if used as a setter, adjusts the timeline's timeScale to fit it within the specified duration.
+- Main sections: duration ( value:Number ) : [Number | self].
+- Related docs terms: Timeline.
+
+### endTime
+- Reference page for `endTime` in GSAP / Timeline.
+- Signature/name: endTime ( includeRepeats:Boolean ) : [Number | self].
+- Summary: Returns the time at which the animation will finish according to the parent timeline's local time.
+- Main sections: endTime ( includeRepeats:Boolean ) : [Number | self].
+- Related docs terms: Timeline.
+
+### eventCallback
+- Reference page for `eventCallback` in GSAP / Timeline.
+- Signature/name: eventCallback ( type:String, callback:Function, params:Array ) : [Function | self].
+- Summary: Gets or sets an event callback like onComplete, onUpdate, onStart, onReverseComplete, or onRepeat along with any parameters that should be passed to that callback.
+- Main sections: eventCallback ( type:String, callback:Function, params:Array ) : [Function | self].
+- Related docs terms: Timeline.
+
+### from
+- Reference page for `from` in GSAP / Timeline.
+- Signature/name: from ( target:[ Object | Array | String ], vars:Object, position:[ Number | String ] ) : self.
+- Summary: Adds a.from() tween to the end of the timeline (or elsewhere using the position parameter) - this is a convenience method that accomplishes exactly the same thing as add( gsap.from(...) ) but with less code.
+- Main sections: from ( target:[ Object | Array | String ], vars:Object, position:[ Number | String ] ) : self, Positioning animations in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, gsap.from(), gsap.from() docs, to(), call(), set(), total duration.
+
+### fromTo
+- Reference page for `fromTo` in GSAP / Timeline.
+- Signature/name: fromTo ( target:[ Object | Array | String ], fromVars:Object, toVars:Object, position:[ Number | String ] ) : self.
+- Summary: Adds a.fromTo() tween to the end of the timeline - this is a convenience method that accomplishes exactly the same thing as add( gsap.fromTo(...) ) but with less code.
+- Main sections: fromTo ( target:[ Object | Array | String ], fromVars:Object, toVars:Object, position:[ Number | String ] ) : self, Positioning animations in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, gsap.fromTo(), gsap.fromTo() docs, to(), call(), set(), total duration.
+
+### getById
+- Reference page for `getById` in GSAP / Timeline.
+- Signature/name: getById ( id:String ) : Animation.
+- Summary: The id of the animation which is typically set in the vars object of the Tween/Timeline upon creation
+- Main sections: getById ( id:String ) : Animation.
+- Related docs terms: Timeline.
+
+### getChildren
+- Reference page for `getChildren` in GSAP / Timeline.
+- Signature/name: getChildren ( nested:Boolean, tweens:Boolean, timelines:Boolean, ignoreBeforeTime:Number ) : Array.
+- Summary: Returns an array containing all the tweens and/or timelines nested in this timeline.
+- Main sections: getChildren ( nested:Boolean, tweens:Boolean, timelines:Boolean, ignoreBeforeTime:Number ) : Array.
+- Related docs terms: Timeline.
+
+### getTweensOf
+- Reference page for `getTweensOf` in GSAP / Timeline.
+- Signature/name: getTweensOf ( target:[Object | Selector text | Array], nested:Boolean ) : Array.
+- Summary: Returns the tweens of a particular object that are inside this timeline.
+- Main sections: getTweensOf ( target:[Object | Selector text | Array], nested:Boolean ) : Array.
+- Related docs terms: Timeline.
+
+### globalTime
+- Reference page for `globalTime` in GSAP / Timeline.
+- Signature/name: globalTime ( localTime:Number ) : Number.
+- Summary: Converts a local time to the corresponding time on the gsap.globalTimeline (factoring in all nesting, timeScales, etc.).
+- Main sections: globalTime ( localTime:Number ) : Number.
+- Related docs terms: Timeline, gsap.globalTimeline.
+
+### invalidate
+- Reference page for `invalidate` in GSAP / Timeline.
+- Signature/name: invalidate ( ) : self.
+- Summary: [override] Flushes any internally-recorded starting/ending values which can be useful if you want to restart an animation without reverting to any previously recorded starting values.
+- Main sections: invalidate ( ) : self, Demo.
+- Related docs terms: Timeline.
+
+### isActive
+- Reference page for `isActive` in GSAP / Timeline.
+- Signature/name: isActive ( ) : Boolean.
+- Summary: Indicates whether or not the animation is currently active (meaning the virtual playhead is actively moving across this instance's time span and it is not paused, nor are any of its ancestor timelines).
+- Main sections: isActive ( ) : Boolean.
+- Related docs terms: Timeline, timeline.progress(), timeline.totalProgress().
+
+### iteration
+- Reference page for `iteration` in GSAP / Timeline.
+- Signature/name: iteration ( value:Number ) : [Number | self].
+- Summary: Gets or sets the iteration (the current repeat) of timelines.
+- Main sections: iteration ( value:Number ) : [Number | self].
+- Related docs terms: Timeline.
+
+### kill
+- Reference page for `kill` in GSAP / Timeline.
+- Signature/name: kill ( ) : Timeline.
+- Summary: Immediately kills the timeline and removes it from its parent timeline, stopping its animation.
+- Main sections: kill ( ) : Timeline.
+- Related docs terms: Timeline.
+
+### killTweensOf
+- Reference page for `killTweensOf` in GSAP / Timeline.
+- Signature/name: killTweensOf ( targets:Selector text | Array | Object, props:String, onlyActive:Boolean ) : Timeline.
+- Summary: Kills all of the tweens inside this timeline that affect the provided targets.
+- Main sections: killTweensOf ( targets:Selector text | Array | Object, props:String, onlyActive:Boolean ) : Timeline.
+- Related docs terms: Timeline.
+
+### labels
+- Reference page for `labels` in GSAP / Timeline.
+- Signature/name: labels : Object.
+- Summary: This stores any labels that have been added to the timeline.
+- Main sections: labels : Object.
+- Related docs terms: Timeline.
+
+### nextLabel
+- Reference page for `nextLabel` in GSAP / Timeline.
+- Signature/name: nextLabel ( time:Number ) : String.
+- Summary: Returns the next label in the timeline from the provided time.
+- Main sections: nextLabel ( time:Number ) : String.
+- Related docs terms: Timeline.
+
+### parent
+- Reference page for `parent` in GSAP / Timeline.
+- Signature/name: parent : Timeline.
+- Summary: The parent Timeline to which the animation is attached.
+- Main sections: parent : Timeline, How do timelines work?.
+- Related docs terms: Timeline, gsap.globalTimeline, Tweens, Timelines, add(), Timeline docs for details.
+
+### pause
+- Reference page for `pause` in GSAP / Timeline.
+- Signature/name: pause ( atTime:*, suppressEvents:Boolean ) : self.
+- Summary: Pauses the instance, optionally jumping to a specific time.
+- Main sections: pause ( atTime:*, suppressEvents:Boolean ) : self.
+- Related docs terms: Timeline.
+
+### paused
+- Reference page for `paused` in GSAP / Timeline.
+- Signature/name: paused ( value:Boolean ) : [Boolean | self].
+- Summary: Gets or sets the animation's paused state which indicates whether or not the animation is currently paused.
+- Main sections: paused ( value:Boolean ) : [Boolean | self].
+- Related docs terms: Timeline.
+
+### play
+- Reference page for `play` in GSAP / Timeline.
+- Signature/name: play ( from:*, suppressEvents:Boolean ) : self.
+- Summary: Begins playing forward, optionally from a specific time (by default playback begins from wherever the playhead currently is).
+- Main sections: play ( from:*, suppressEvents:Boolean ) : self.
+- Related docs terms: Timeline.
+
+### previousLabel
+- Reference page for `previousLabel` in GSAP / Timeline.
+- Signature/name: previousLabel ( time:Number ) : String.
+- Summary: Returns the previous label in the timeline from the provided time.
+- Main sections: previousLabel ( time:Number ) : String.
+- Related docs terms: Timeline.
+
+### progress
+- Reference page for `progress` in GSAP / Timeline.
+- Signature/name: progress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: [override] Gets or sets the timeline's progress which is a value between 0 and 1 indicating the position of the virtual playhead (excluding repeats) where 0 is at the beginning, 0.5 is halfway complete, and 1 is complete.
+- Main sections: progress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Timeline.
+
+### recent
+- Reference page for `recent` in GSAP / Timeline.
+- Signature/name: recent ( ) : [Tween | Timeline | Callback].
+- Summary: Returns the most recently added child tween/timeline/callback regardless of its position in the timeline.
+- Main sections: recent ( ) : [Tween | Timeline | Callback].
+- Related docs terms: Timeline.
+
+### remove
+- Reference page for `remove` in GSAP / Timeline.
+- Signature/name: remove ( value:[Tween | Timeline | Callback | Label] ) : self.
+- Summary: Removes a tween, timeline, callback, or label (or array of them) from the timeline.
+- Main sections: remove ( value:[Tween | Timeline | Callback | Label] ) : self.
+- Related docs terms: Timeline.
+
+### removeLabel
+- Reference page for `removeLabel` in GSAP / Timeline.
+- Signature/name: removeLabel ( label:String ) : self.
+- Summary: Removes a label from the timeline and returns the time of that label.
+- Main sections: removeLabel ( label:String ) : self.
+- Related docs terms: Timeline.
+
+### removePause
+- Reference page for `removePause` in GSAP / Timeline.
+- Signature/name: removePause ( position:[Number | Label] ) : self.
+- Summary: Removes pauses that were added to a timeline via its.addPause() method.
+- Main sections: removePause ( position:[Number | Label] ) : self.
+- Related docs terms: Timeline, addPause().
+
+### repeat
+- Reference page for `repeat` in GSAP / Timeline.
+- Signature/name: repeat ( value:Number ) : [Number | self].
+- Summary: Gets or sets the number of times that the timeline should repeat after its first iteration.
+- Main sections: repeat ( value:Number ) : [Number | self].
+- Related docs terms: Timeline.
+
+### repeatDelay
+- Reference page for `repeatDelay` in GSAP / Timeline.
+- Signature/name: repeatDelay ( value:Number ) : [Number | self].
+- Summary: Gets or sets the amount of time in seconds between repeats.
+- Main sections: repeatDelay ( value:Number ) : [Number | self].
+- Related docs terms: Timeline.
+
+### restart
+- Reference page for `restart` in GSAP / Timeline.
+- Signature/name: restart ( includeDelay:Boolean, suppressEvents:Boolean ) : self.
+- Summary: Restarts and begins playing forward from the beginning.
+- Main sections: restart ( includeDelay:Boolean, suppressEvents:Boolean ) : self.
+- Related docs terms: Timeline.
+
+### resume
+- Reference page for `resume` in GSAP / Timeline.
+- Signature/name: resume ( ) : self.
+- Summary: Resumes playing without altering direction (forward or reversed).
+- Main sections: resume ( ) : self.
+- Related docs terms: Timeline.
+
+### reverse
+- Reference page for `reverse` in GSAP / Timeline.
+- Signature/name: reverse ( from:*, suppressEvents:Boolean ) : self.
+- Summary: Reverses playback so that all aspects of the animation are oriented backwards including, for example, a tween's ease.
+- Main sections: reverse ( from:*, suppressEvents:Boolean ) : self.
+- Related docs terms: Timeline.
+
+### reversed
+- Reference page for `reversed` in GSAP / Timeline.
+- Signature/name: reversed ( value:Boolean ) : [Boolean | self].
+- Summary: Gets or sets the animation's reversed state which indicates whether or not the animation should be played backwards.
+- Main sections: reversed ( value:Boolean ) : [Boolean | self].
+- Related docs terms: Timeline.
+
+### revert
+- Reference page for `revert` in GSAP / Timeline.
+- Signature/name: revert ( ) : Self.
+- Summary: Reverts the Timeline and kills it, returning the targets to their pre-animation state including the removal of inline styles added by the Timeline.
+- Main sections: revert ( ) : Self, The problem, The solution: revert().
+- Related docs terms: Timeline.
+
+### scrollTrigger
+- Reference page for `scrollTrigger` in GSAP / Timeline.
+- Signature/name: scrollTrigger : ScrollTrigger | undefined.
+- Summary: A handy way to access the ScrollTrigger associated with a timeline.
+- Main sections: scrollTrigger : ScrollTrigger | undefined.
+- Related docs terms: Timeline, ScrollTrigger.
+
+### seek
+- Reference page for `seek` in GSAP / Timeline.
+- Signature/name: seek ( position:*, suppressEvents:Boolean ) : self.
+- Summary: [override] Jumps to a specific time (or label) without affecting whether or not the instance is paused or reversed.
+- Main sections: seek ( position:*, suppressEvents:Boolean ) : self.
+- Related docs terms: Timeline.
+
+### set
+- Reference page for `set` in GSAP / Timeline.
+- Signature/name: set ( target:[ Object | Array | String ], vars:Object, position:[ Number | String ] ) : self.
+- Summary: Adds a zero-duration tween to the end of the timeline (or elsewhere using the position parameter) that sets values immediately when the virtual playhead reaches that position on the timeline - this is a convenience method that accomplishes exactly the same thing as add( gsap.to(target, {duration: 0,...}) ) but with less code.
+- Main sections: set ( target:[ Object | Array | String ], vars:Object, position:[ Number | String ] ) : self, Positioning a set() in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, gsap.set(), gsap.set() docs, to(), call(), from(), total duration.
+
+### shiftChildren
+- Reference page for `shiftChildren` in GSAP / Timeline.
+- Signature/name: shiftChildren ( amount:Number, adjustLabels:Boolean, ignoreBeforeTime:Number ) : self.
+- Summary: Shifts the startTime of the timeline's children by a certain amount and optionally adjusts labels too.
+- Main sections: shiftChildren ( amount:Number, adjustLabels:Boolean, ignoreBeforeTime:Number ) : self.
+- Related docs terms: Timeline.
+
+### smoothChildTiming
+- Reference page for `smoothChildTiming` in GSAP / Timeline.
+- Signature/name: smoothChildTiming : Boolean.
+- Summary: Controls whether or not child tweens and timelines are repositioned automatically (changing their startTime ) in order to maintain smooth playback when properties are changed on-the-fly.
+- Main sections: smoothChildTiming : Boolean.
+- Related docs terms: Timeline.
+
+### startTime
+- Reference page for `startTime` in GSAP / Timeline.
+- Signature/name: startTime ( value:Number ) : [Number | self].
+- Summary: Gets or sets the time at which the animation begins on its parent timeline (after any delay that was defined).
+- Main sections: startTime ( value:Number ) : [Number | self].
+- Related docs terms: Timeline, smoothChildTiming.
+
+### then
+- Reference page for `then` in GSAP / Timeline.
+- Signature/name: then ( callback:Function ) : Promise.
+- Summary: Returns a promise so that you can uses promises to track when a tween or timeline is complete.
+- Main sections: then ( callback:Function ) : Promise.
+- Related docs terms: Timeline.
+
+### time
+- Reference page for `time` in GSAP / Timeline.
+- Signature/name: time ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: [override] Gets or sets the local position of the playhead (essentially the current time), not including any repeats or repeatDelays.
+- Main sections: time ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Timeline.
+
+### timeScale
+- Reference page for `timeScale` in GSAP / Timeline.
+- Signature/name: timeScale ( value:Number ) : [Number | self].
+- Summary: Factor that's used to scale time in the animation where 1 = normal speed (the default), 0.5 = half speed, 2 = double speed, etc.
+- Main sections: timeScale ( value:Number ) : [Number | self].
+- Related docs terms: Timeline.
+
+### to
+- Reference page for `to` in GSAP / Timeline.
+- Signature/name: to ( target:[ Object | Array | String ], vars:Object, position:[ Number | String ] ) : self.
+- Summary: Adds a gsap.to() tween to the end of the timeline (or elsewhere using the position parameter) - this is a convenience method that accomplishes exactly the same thing as add( gsap.to(...) ) but with less code.
+- Main sections: to ( target:[ Object | Array | String ], vars:Object, position:[ Number | String ] ) : self, Positioning animations in a timeline, Position Parameter Interactive Demo.
+- Related docs terms: Timeline, gsap.to(), gsap.to() docs, from(), call(), set(), total duration.
+
+### totalDuration
+- Reference page for `totalDuration` in GSAP / Timeline.
+- Signature/name: totalDuration ( value:Number ) : [Number | self].
+- Summary: Gets or sets the total duration of the timeline in seconds including any repeats or repeatDelays.
+- Main sections: totalDuration ( value:Number ) : [Number | self].
+- Related docs terms: Timeline.
+
+### totalProgress
+- Reference page for `totalProgress` in GSAP / Timeline.
+- Signature/name: totalProgress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: [override] Gets or sets the timeline's total progress which is a value between 0 and 1 indicating the position of the virtual playhead (including repeats) where 0 is at the beginning, 0.5 is at the halfway point, and 1 is at the end (complete).
+- Main sections: totalProgress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Timeline.
+
+### totalTime
+- Reference page for `totalTime` in GSAP / Timeline.
+- Signature/name: totalTime ( time:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: Gets or sets the position of the playhead according to the totalDuration which includes any repeats and repeatDelays.
+- Main sections: totalTime ( time:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Timeline.
+
+### tweenFromTo
+- Reference page for `tweenFromTo` in GSAP / Timeline.
+- Signature/name: tweenFromTo ( fromPosition:[Number | Label], toPosition:[Number | Label], vars:Object ) : Tween.
+- Summary: Creates a linear tween that essentially scrubs the playhead from a particular time or label to another time or label and then stops.
+- Main sections: tweenFromTo ( fromPosition:[Number | Label], toPosition:[Number | Label], vars:Object ) : Tween.
+- Related docs terms: Timeline.
+
+### tweenTo
+- Reference page for `tweenTo` in GSAP / Timeline.
+- Signature/name: tweenTo ( position:[Number | Label], vars:Object ) : Tween.
+- Summary: Creates a linear tween that essentially scrubs the playhead to a particular time or label and then stops.
+- Main sections: tweenTo ( position:[Number | Label], vars:Object ) : Tween.
+- Related docs terms: Timeline.
+
+### vars
+- Reference page for `vars` in GSAP / Timeline.
+- Signature/name: vars : Object.
+- Summary: The configuration object passed into the original timeline via the constructor, like gsap.timeline({onComplete: func});
+- Main sections: vars : Object.
+- Related docs terms: Timeline.
+
+### yoyo
+- Reference page for `yoyo` in GSAP / Timeline.
+- Signature/name: yoyo ( value:Boolean ) : [Boolean | self].
+- Summary: Gets or sets the timeline's yoyo state, where true causes the timeline to go back and forth, alternating backward and forward on each repeat.
+- Main sections: yoyo ( value:Boolean ) : [Boolean | self].
+- Related docs terms: Timeline.
+
+## GSAP / Tween
+
+### Tween
+- Reference page for `Tween` in GSAP / Tween.
+- Summary: A Tween is what does all the animation work - think of it like a high-performance property setter.
+- Parameters/properties: delay ( value:Number ) : [Number | self]: Gets or sets the animation's initial delay which is the length of time in seconds before the animation should begin, duration ( value:Number ) : [Number | self]: Gets or sets the animation's duration, not including any repeats or repeatDelays, endTime ( includeRepeats:Boolean ) : Number: Returns the time at which the animation will finish according to the parent timeline's local time, eventCallback ( type:String, callback:Function, params:Array ) : [Function | self]: Gets or sets an event callback like "onComplete", "onUpdate", "onStart" or or "onRepeat" along with any parameters that should be passed to that callback, globalTime ( localTime:Number ) : Number: Converts a local time to the corresponding time on the gsap.globalTimeline (factoring in all nesting, timeScales, etc.), invalidate ( ) : self: [override] Flushes any internally-recorded starting/ending values which can be useful if you want to restart an animation without reverting to any previously recorded starting values, isActive ( ) : Boolean: Indicates whether or not the animation is currently active (meaning the virtual playhead is actively moving across this instance's time span and it is not paused, nor are any of its ancestor timelines), iteration ( ) : [Number | self]: Gets or sets the iteration (the current repeat) of tweens, kill ( target:Object, propertiesList:String ) : self: Kills the animation entirely or in part depending on the parameters, pause ( atTime:Number, suppressEvents:Boolean ) : self: Pauses the instance, optionally jumping to a specific time, paused ( value:Boolean ) : [Boolean | self]: Gets or sets the animation's paused state which indicates whether or not the animation is currently paused, play ( from:Number, suppressEvents:Boolean ) : self: Begins playing forward, optionally from a specific time (by default playback begins from wherever the playhead currently is); +21 more.
+- Main sections: Special Properties, Function-based values, Random values, Relative values, Staggers, Sequencing, Keyframes, Notes / Tips, Methods, Properties.
+- Related docs terms: gsap.to(), gsap.from(), gsap.fromTo(), Timelines, Timeline docs, Ease Visualizer, GSDevTools, to(), from(), fromTo(); +44 more.
+
+### data
+- Reference page for `data` in GSAP / Tween.
+- Signature/name: data : *.
+- Summary: A place to store any data you want (initially populated with vars.data if it exists).
+- Main sections: data : *.
+- Related docs terms: Tween.
+
+### delay
+- Reference page for `delay` in GSAP / Tween.
+- Signature/name: delay ( value:Number ) : [Number | self].
+- Summary: Gets or sets the animation's initial delay which is the length of time in seconds before the animation should begin.
+- Main sections: delay ( value:Number ) : [Number | self].
+- Related docs terms: Tween.
+
+### duration
+- Reference page for `duration` in GSAP / Tween.
+- Signature/name: duration ( value:Number ) : [Number | self].
+- Summary: Gets or sets the animation's duration, not including any repeats or repeatDelays.
+- Main sections: duration ( value:Number ) : [Number | self].
+- Usage note identifiers from examples: duration.
+
+### endTime
+- Reference page for `endTime` in GSAP / Tween.
+- Signature/name: endTime ( includeRepeats:Boolean ) : Number.
+- Summary: Returns the time at which the animation will finish according to the parent timeline's local time.
+- Main sections: endTime ( includeRepeats:Boolean ) : Number.
+- Related docs terms: Tween.
+
+### eventCallback
+- Reference page for `eventCallback` in GSAP / Tween.
+- Signature/name: eventCallback ( type:String, callback:Function, params:Array ) : [Function | self].
+- Summary: Gets or sets an event callback like "onComplete", "onUpdate", "onStart" or or "onRepeat" along with any parameters that should be passed to that callback.
+- Main sections: eventCallback ( type:String, callback:Function, params:Array ) : [Function | self].
+- Related docs terms: Tween.
+
+### globalTime
+- Reference page for `globalTime` in GSAP / Tween.
+- Signature/name: globalTime ( localTime:Number ) : Number.
+- Summary: Converts a local time to the corresponding time on the gsap.globalTimeline (factoring in all nesting, timeScales, etc.).
+- Main sections: globalTime ( localTime:Number ) : Number.
+- Related docs terms: Tween, gsap.globalTimeline.
+
+### invalidate
+- Reference page for `invalidate` in GSAP / Tween.
+- Signature/name: invalidate ( ) : self.
+- Summary: [override] Flushes any internally-recorded starting/ending values which can be useful if you want to restart an animation without reverting to any previously recorded starting values.
+- Main sections: invalidate ( ) : self.
+- Related docs terms: Tween.
+
+### isActive
+- Reference page for `isActive` in GSAP / Tween.
+- Signature/name: isActive ( ) : Boolean.
+- Summary: Indicates whether or not the animation is currently active (meaning the virtual playhead is actively moving across this instance's time span and it is not paused, nor are any of its ancestor timelines).
+- Main sections: isActive ( ) : Boolean.
+- Related docs terms: Tween, timeline.progress(), timeline.totalProgress().
+
+### iteration
+- Reference page for `iteration` in GSAP / Tween.
+- Signature/name: iteration ( ) : [Number | self].
+- Summary: Gets or sets the iteration (the current repeat) of tweens.
+- Main sections: iteration ( ) : [Number | self].
+- Related docs terms: Tween.
+
+### kill
+- Reference page for `kill` in GSAP / Tween.
+- Signature/name: kill ( target:Object, propertiesList:String ) : self.
+- Summary: Kills the animation entirely or in part depending on the parameters.
+- Main sections: kill ( target:Object, propertiesList:String ) : self.
+- Related docs terms: Tween.
+
+### pause
+- Reference page for `pause` in GSAP / Tween.
+- Signature/name: pause ( atTime:Number, suppressEvents:Boolean ) : self.
+- Summary: Pauses the instance, optionally jumping to a specific time.
+- Main sections: pause ( atTime:Number, suppressEvents:Boolean ) : self.
+- Related docs terms: Tween.
+
+### paused
+- Reference page for `paused` in GSAP / Tween.
+- Signature/name: paused ( value:Boolean ) : [Boolean | self].
+- Summary: Gets or sets the animation's paused state which indicates whether or not the animation is currently paused.
+- Main sections: paused ( value:Boolean ) : [Boolean | self].
+- Related docs terms: Tween.
+
+### play
+- Reference page for `play` in GSAP / Tween.
+- Signature/name: play ( from:Number, suppressEvents:Boolean ) : self.
+- Summary: Begins playing forward, optionally from a specific time (by default playback begins from wherever the playhead currently is).
+- Main sections: play ( from:Number, suppressEvents:Boolean ) : self.
+- Related docs terms: Tween.
+
+### progress
+- Reference page for `progress` in GSAP / Tween.
+- Signature/name: progress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: [override] Gets or sets the tween's progress which is a value between 0 and 1 indicating the position of the virtual playhead (excluding repeats) where 0 is at the beginning, 0.5 is halfway complete, and 1 is complete.
+- Main sections: progress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Tween, ratio.
+
+### ratio
+- Reference page for `ratio` in GSAP / Tween.
+- Summary: [read-only] the progress of the Tween (a value between 0 and 1 where 0.5 is in the middle) after being run through the ease.
+- Main sections: ratio.
+- Related docs terms: Tween.
+- Lookup keywords: ease, progress, ratio, second, power2, console, read-only, middle, through, exceed, range, case.
+
+### repeat
+- Reference page for `repeat` in GSAP / Tween.
+- Signature/name: repeat ( value:Number ) : [Number | self].
+- Summary: Gets or sets the number of times that the tween should repeat after its first iteration.
+- Main sections: repeat ( value:Number ) : [Number | self].
+- Related docs terms: Tween.
+
+### repeatDelay
+- Reference page for `repeatDelay` in GSAP / Tween.
+- Signature/name: repeatDelay ( value:Number ) : [Number | self].
+- Summary: Gets or sets the amount of time in seconds between repeats.
+- Main sections: repeatDelay ( value:Number ) : [Number | self].
+- Related docs terms: Tween.
+
+### restart
+- Reference page for `restart` in GSAP / Tween.
+- Signature/name: restart ( includeDelay:Boolean, suppressEvents:Boolean ) : self.
+- Summary: Restarts and begins playing forward from the beginning.
+- Main sections: restart ( includeDelay:Boolean, suppressEvents:Boolean ) : self.
+- Related docs terms: Tween.
+
+### resume
+- Reference page for `resume` in GSAP / Tween.
+- Signature/name: resume ( ) : self.
+- Summary: Resumes playing without altering direction (forward or reversed).
+- Main sections: resume ( ) : self.
+- Related docs terms: Tween.
+
+### reverse
+- Reference page for `reverse` in GSAP / Tween.
+- Signature/name: reverse ( from:*, suppressEvents:Boolean ) : self.
+- Summary: Reverses playback so that all aspects of the animation are oriented backwards including, for example, a tween's ease.
+- Main sections: reverse ( from:*, suppressEvents:Boolean ) : self.
+- Related docs terms: Tween.
+
+### reversed
+- Reference page for `reversed` in GSAP / Tween.
+- Signature/name: reversed ( value:Boolean ) : [Boolean | self].
+- Summary: Gets or sets the animation's reversed state which indicates whether or not the animation should be played backwards.
+- Main sections: reversed ( value:Boolean ) : [Boolean | self].
+- Related docs terms: Tween.
+
+### revert
+- Reference page for `revert` in GSAP / Tween.
+- Signature/name: revert ( ) : Self.
+- Summary: Reverts the animation and kills it, returning the targets to their pre-animation state including the removal of inline styles added by the animation.
+- Main sections: revert ( ) : Self, The problem, The solution: animation.revert().
+- Related docs terms: Tween.
+
+### scrollTrigger
+- Reference page for `scrollTrigger` in GSAP / Tween.
+- Signature/name: scrollTrigger : ScrollTrigger | undefined.
+- Summary: A handy way to access the ScrollTrigger associated with a tween.
+- Main sections: scrollTrigger : ScrollTrigger | undefined.
+- Related docs terms: Tween, ScrollTrigger.
+
+### seek
+- Reference page for `seek` in GSAP / Tween.
+- Signature/name: seek ( time:*, suppressEvents:Boolean ) : self.
+- Summary: Jumps to a specific time without affecting whether or not the instance is paused or reversed.
+- Main sections: seek ( time:*, suppressEvents:Boolean ) : self.
+- Related docs terms: Tween.
+
+### startTime
+- Reference page for `startTime` in GSAP / Tween.
+- Signature/name: startTime ( value:Number ) : [Number | self].
+- Summary: Gets or sets the time at which the animation begins on its parent timeline (after any delay that was defined).
+- Main sections: startTime ( value:Number ) : [Number | self].
+- Related docs terms: Tween.
+
+### targets
+- Reference page for `targets` in GSAP / Tween.
+- Signature/name: targets ( ) : Array.
+- Summary: An array of target objects whose properties the Tween animates.
+- Main sections: targets ( ) : Array.
+- Related docs terms: Tween.
+
+### then
+- Reference page for `then` in GSAP / Tween.
+- Signature/name: then ( callback:Function ) : Promise.
+- Summary: Returns a promise so that you can uses promises to track when a tween or timeline is complete.
+- Main sections: then ( callback:Function ) : Promise.
+- Related docs terms: Tween.
+
+### time
+- Reference page for `time` in GSAP / Tween.
+- Signature/name: time ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: [override] Gets or sets the local position of the playhead (essentially the current time), not including any repeats or repeatDelays.
+- Main sections: time ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Tween.
+
+### timeScale
+- Reference page for `timeScale` in GSAP / Tween.
+- Signature/name: timeScale ( value:Number ) : [Number | self].
+- Summary: Factor that's used to scale time in the animation where 1 = normal speed (the default), 0.5 = half speed, 2 = double speed, etc.
+- Main sections: timeScale ( value:Number ) : [Number | self].
+- Related docs terms: Tween.
+
+### totalDuration
+- Reference page for `totalDuration` in GSAP / Tween.
+- Signature/name: totalDuration ( value:Number ) : [Number | self].
+- Summary: [override] Gets or sets the total duration of the tween in seconds including any repeats or repeatDelays.
+- Main sections: totalDuration ( value:Number ) : [Number | self].
+- Related docs terms: Tween.
+
+### totalProgress
+- Reference page for `totalProgress` in GSAP / Tween.
+- Signature/name: totalProgress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: [override] Gets or sets the tween's totalProgress which is a value between 0 and 1 indicating the position of the virtual playhead (including repeats) where 0 is at the beginning, 0.5 is halfway complete, and 1 is complete.
+- Main sections: totalProgress ( value:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Tween.
+
+### totalTime
+- Reference page for `totalTime` in GSAP / Tween.
+- Signature/name: totalTime ( time:Number, suppressEvents:Boolean ) : [Number | self].
+- Summary: Gets or sets the position of the playhead according to the totalDuration which includes any repeats and repeatDelays.
+- Main sections: totalTime ( time:Number, suppressEvents:Boolean ) : [Number | self].
+- Related docs terms: Tween.
+
+### vars
+- Reference page for `vars` in GSAP / Tween.
+- Signature/name: vars : Object.
+- Summary: The configuration object passed into the constructor which contains all the properties/values you want to animate, along with any of the optional special properties like like onComplete, onUpdate, etc., like gsap.to(".class",{onComplete: func});
+- Main sections: vars : Object.
+- Related docs terms: Tween, Ease Visualizer, GSDevTools, to(), from(), fromTo(), scrollTrigger.
+
+### yoyo
+- Reference page for `yoyo` in GSAP / Tween.
+- Signature/name: yoyo ( value:Boolean ) : [Boolean | self].
+- Summary: Gets or sets the tween's yoyo state, where true causes the tween to go back and forth, alternating backward and forward on each repeat.
+- Main sections: yoyo ( value:Boolean ) : [Boolean | self].
+- Related docs terms: Tween.
+
+## GSAP / UtilityMethods
+
+### Utility Methods
+- Reference page for `Utility Methods` in GSAP / UtilityMethods.
+- Summary: GSAP's utility methods can be surprisingly helpful.
+- Parameters/properties: checkPrefix: Prefixes the proved CSS property if necessary, clamp: Clamp a value to fit within a specific range clamp(0, 100, -12) -> 0, distribute: Distribute a value among an array of objects either linearly or according to their position in a grid, optionally with easing applied, getUnit: Get the unit of a string getUnit("30px") --> "px", interpolate: Interpolate between almost any two values (numbers, colors, strings, arrays, complex strings, or even objects with multiple properties) ex interpolate("red", "blue", 0.5) --> "rgba(128,0,128,1)"), mapRange : Number: Map one range to another ex mapRange(-10, 10, 0, 100, 5) --> 75), normalize: Map a number within a range to a progress between 0 to 1 ex normalize(100, 200, 150) --> 0.5), pipe: Sequence a number of function calls, passing the result of each into the next ex pipe(clamp(0, 100), snap(5))(8) --> 10, random: Generate a random number based on parameters ex random(0, 100, 5) --> 65) or randomly pick an element from in a supplied array ex, selector: Returns a selector function that is scoped to a particular Element (or React ref or Angular ElementRef), shuffle: Shuffles the contents of an array in-place, snap: Snap a value to either an increment ex snap(5, 13) --> 15 or to the closest value in an array ex snap([0, 5, 10], 7) --> 5; +5 more.
+- Main sections: Video, Available Utils.
+- Related docs terms: checkPrefix, clamp, distribute, getUnit, interpolate, mapRange, normalize, pipe, random, selector; +7 more.
+
+### checkPrefix
+- Reference page for `checkPrefix` in GSAP / UtilityMethods.
+- Summary: Give checkPrefix() any CSS property name and it will return the appropriate, browser-prefixed version (if necessary) of that property.
+- Related docs terms: Utility Methods.
+- Lookup keywords: checkprefix, return, name, will, filter, utility, give, appropriate, browser-prefixed, version, necessary, prefix.
+
+### clamp
+- Reference page for `clamp` in GSAP / UtilityMethods.
+- Signature/name: 1) clamp(minimum, maximum, valueToClamp).
+- Summary: Clamps a number between a given minimum and maximum.
+- Main sections: 1) clamp(minimum, maximum, valueToClamp), 2) clamp(minimum, maximum), Tip: combine reusable functions for powerful data transformations!.
+- Related docs terms: Utility Methods, pipe(), clamping, mapping, snapping, interpolating, more.
+
+### distribute
+- Reference page for `distribute` in GSAP / UtilityMethods.
+- Summary: Returns a function to distribute an array of values based on the inputs that you give it.
+- Parameters/properties: amount, 1, each, "start", "center", "edges", "random", "end", [0.25, 0.75], 0, [5, 10], "auto"; +3 more.
+- Related docs terms: Utility Methods.
+- Lookup keywords: array, amount, targets, distribute, base, position, grid, ease, based, elements, element, index.
+
+### getUnit
+- Reference page for `getUnit` in GSAP / UtilityMethods.
+- Summary: Returns unit of a given string where the number comes first, then the unit.
+- Usage note identifiers from examples: getUnit.
+- Related docs terms: Utility Methods.
+- Lookup keywords: unit, getunit, then, utils, utility, given, comes, isolates, inside, valuegsap, want.
+
+### interpolate
+- Reference page for `interpolate` in GSAP / UtilityMethods.
+- Signature/name: 1) interpolate(startValue, endValue, progress).
+- Summary: A super-flexible method that interpolates linearly between any two values of a similar type (numbers, colors, strings, arrays, complex strings with multiple sets of embedded numbers, objects with multiple properties...almost anything!).
+- Main sections: 1) interpolate(startValue, endValue, progress), 2) interpolate(array, progress), 3) interpolate(startValue, endValue), 4) interpolate(array), Tip: combine reusable functions for powerful data transformations!, Video demo: combining utility methods.
+- Related docs terms: Utility Methods, pipe(), clamping, mapping, snapping, interpolating, more.
+
+### mapRange
+- Reference page for `mapRange` in GSAP / UtilityMethods.
+- Signature/name: 1) mapRange(inMin, inMax, outMin, outMax, valueToMap).
+- Summary: Maps a number's relative placement within one range to the equivalent position in another range.
+- Main sections: 1) mapRange(inMin, inMax, outMin, outMax, valueToMap), 2) mapRange(inMin, inMax, outMin, outMax), Tip: combine reusable functions for powerful data transformations!, Video demo: combining utility methods.
+- Related docs terms: Utility Methods, pipe(), clamping, mapping, snapping, interpolating, more.
+
+### normalize
+- Reference page for `normalize` in GSAP / UtilityMethods.
+- Signature/name: 1) normalize(minimum, maximum, valueToNormalize).
+- Summary: Maps a value within a provided range to the corresponding position in the range between 0 and 1.
+- Main sections: 1) normalize(minimum, maximum, valueToNormalize), 2) normalize(minimum, maximum), Tip: combine reusable functions for powerful data transformations!, Video demo: combining utility methods.
+- Related docs terms: Utility Methods, mapRange(), pipe(), clamping, mapping, snapping, interpolating, more.
+
+### pipe
+- Reference page for `pipe` in GSAP / UtilityMethods.
+- Signature/name: Tip: combine reusable functions for powerful data transformations!.
+- Summary: pipe() basically strings together multiple function calls, passing the result from one to the next.
+- Parameters/properties: pipe().
+- Main sections: Tip: combine reusable functions for powerful data transformations!, Video demo: combining utility methods.
+
+### random
+- Reference page for `random` in GSAP / UtilityMethods.
+- Signature/name: 1) random(minimum, maximum*[, snapIncrement, returnFunction]*).
+- Summary: Get a random number within a range (optionally rounding to an increment you provide), or a random element in an array.
+- Main sections: 1) random(minimum, maximum*[, snapIncrement, returnFunction]*), 2) random(array*[, returnFunction]*), 3) random(minimum, maximum*[, returnFunction]*), Tip: combine reusable functions for powerful data transformations!, Video demo: combining utility methods, String form.
+- Related docs terms: Utility Methods, pipe(), clamping, mapping, snapping, interpolating, more.
+
+### selector
+- Reference page for `selector` in GSAP / UtilityMethods.
+- Signature/name: Why not just use document.querySelectorAll(".class")?.
+- Summary: Returns a selector function that's scoped to a particular Element, meaning it'll only find descendants of that Element.
+- Parameters/properties: scopeElement.querySelectorAll([selector-text]), document.querySelectorAll(), gsap.utils.selector().
+- Main sections: Why not just use document.querySelectorAll(".class")?.
+
+### shuffle
+- Reference page for `shuffle` in GSAP / UtilityMethods.
+- Summary: Takes an array and randomly shuffles it, returning the same (but shuffled) array.
+- Related docs terms: Utility Methods.
+- Lookup keywords: array, shuffle, same, shuffled, utility, takes, randomly, shuffles, returning, utils, target, place.
+
+### snap
+- Reference page for `snap` in GSAP / UtilityMethods.
+- Signature/name: 1) snap(snapIncrement, valueToSnap).
+- Summary: Snap to a certain increment or to the closest value in an Array.
+- Main sections: 1) snap(snapIncrement, valueToSnap), 2) snap(snapIncrement), 3) snap(array, valueToSnap), 4) snap(array), 5) snap(objectWithRadius, valueToSnap), 6) snap(objectWithRadius), Tip: combine reusable functions for powerful data transformations!, Video demo: combining utility methods.
+- Related docs terms: Utility Methods, pipe(), clamping, mapping, snapping, interpolating, more.
+
+### splitColor
+- Reference page for `splitColor` in GSAP / UtilityMethods.
+- Summary: Converts a string-based color value into an array consisting of [red, green, blue] (or if an alpha value is required, it'll be in the last spot of a 4-element array).
+- Parameters/properties: true.
+- Related docs terms: Utility Methods.
+- Lookup keywords: splitcolor, array, utils, color, hsla, instead, rgba, blue, alpha, will, fb936, utility.
+
+### toArray
+- Reference page for `toArray` in GSAP / UtilityMethods.
+- Summary: Converts selector text, an Array of objects or selector text, a NodeList, an object, or almost any Array-like object into a flat Array.
+- Parameters/properties: querySelectorAll([selector-text]), targets.
+- Related docs terms: Utility Methods.
+- Lookup keywords: array, selector, text, toarray, element, targets, scope, elements, utils, nodelist, wrapped, myelement.
+
+### unitize
+- Reference page for `unitize` in GSAP / UtilityMethods.
+- Summary: Think of unitize() like a wrapper around another function, ensuring that the result gets a unit applied, like "px" or "%".
+- Parameters/properties: unitize(), parseFloat(), function.
+- Related docs terms: Utility Methods, wrap().
+- Lookup keywords: unit, unitize, result, wrap, utils, clamp, input, applied, added, units, strips, gets.
+
+### wrap
+- Reference page for `wrap` in GSAP / UtilityMethods.
+- Summary: Returns the next item in an array or number in a range after the given index.
+- Related docs terms: Utility Methods.
+- Lookup keywords: index, array, wrap, range, yellow, green, wrapping, next, wraps, back, then, utils.
+
+### wrapYoyo
+- Reference page for `wrapYoyo` in GSAP / UtilityMethods.
+- Summary: Returns the element in an Array associated with the provided index or a number in a provided range, going backwards once the last index is reached (yoyo-ing).
+- Related docs terms: Utility Methods.
+- Lookup keywords: index, array, green, wrapyoyo, provided, range, wrap, back, yellow, then, wrapping, accordingly.
+
+## HelperFunctions / Overview
+
+### Helper Functions
+- Reference page for `Helper Functions` in HelperFunctions / Overview.
+- Summary: Over the years Jack has "whipped together" various GSAP-related helper functions for community members, so we gathered them into one place for convenience.
+- Parameters/properties: Seamlessly loop elements along the x or y axis: Like a slider or news ticker, where elements go off one side and then eventually come back around from the other side, Stop overscroll behavior, even on iOS Safari: It should be as simple as setting overscroll-behavior: none in your CSS, but iOS Safari won't cooperate!, Hook a Lottie animation up to ScrollTrigger: Tie a Lottie animation to the scroll position with this handy function so that as the user scrolls, the animation progresses, addWeightedEases: Feed in a ratio between -1 and 1 to any of the standard (non-configurable) eases to make them "weighted" in one direction or the other, Change transformOrigin without a jump: change transformOrigin dynamically without a jump, anchorsToProgress: Calculate all the progress values for the anchor points on a path so that, for example, you could use DrawSVG to animate point-by-point (requires MotionPathPlugin ), Animating backgroundSize:"cover" or "contain": Animate between `backgroundSize` of `"cover"` or `"contain", blendEases: If you need one ease at the start of your animation, and a different one at the end, you can use this function to blend them!, Call a function after viewport resizing stops (debounced): "resize" events get dispatched many times while the user is dragging the browser window's edges, so if you run an expensive function on every resize event, it can really bog things down, Compensated skews: This is a special method that you can apply via an onUpdate to make a tween render skews in the old skewType: "compensated" way from GSAP 2, Directional snapping: Snap to a value in a specified direction - greater or lesser, Estimate where an ease will hit a certain value: An ease accepts a normalized progress value (0-1) and returns the corresponding eased value, but what if you want to know when that eased value will hit a specific ratio like 0.7?; +15 more.
+- Main sections: Available Helpers.
+- Related docs terms: Seamlessly loop elements along the x or y axis, Stop overscroll behavior, even on iOS Safari, Hook a Lottie animation up to ScrollTrigger, addWeightedEases, Change transformOrigin without a jump, anchorsToProgress, MotionPathPlugin, Animating backgroundSize:"cover" or "contain", blendEases, Call a function after viewport resizing stops (debounced); +18 more.
+
+## HelperFunctions / helpers
+
+### Weighted eases
+- Reference page for `Weighted eases` in HelperFunctions / helpers.
+- Summary: Here's a useful function that'll let you feed in a ratio between -1 and 1 to any of the standard (non-configurable) eases to make them "weighted" in one direction or the other, as if it's pulling the ease curve toward the start or the end.
+- Usage note identifiers from examples: inOut.
+- Related docs terms: Helper functions.
+- Lookup keywords: ease, weighted, eases, portion, power2, inout, ratio, standard, toward, addweightedeases, direction, createconfig.
+
+### Align transformOrigin of two elements smoothly
+- Reference page for `Align transformOrigin of two elements smoothly` in HelperFunctions / helpers.
+- Summary: Instantly change the transformOrigin of one element to align with another element's transformOrigin without a jump (requires MotionPathPlugin ):
+- Related docs terms: Helper functions, MotionPathPlugin.
+- Lookup keywords: transformorigin, fromel, bounds2, fromelement, toelement, toel, neworigin, bounds1, alignorigins, align, change, element.
+
+### Calculate progress values for anchor points along a path
+- Reference page for `Calculate progress values for anchor points along a path` in HelperFunctions / helpers.
+- Summary: Calculate all the progress values for the anchor points on a path so that, for example, you could use DrawSVG to animate point-by-point (requires MotionPathPlugin ):
+- Main sections: Demo.
+- Related docs terms: Helper functions, MotionPathPlugin.
+- Lookup keywords: rawpath, progress, resolution, length, segment, samples, anchor, path, motionpathplugin, anchorstoprogress, calculate, points.
+
+### Animating backgroundSize:"cover" or "contain"
+- Reference page for `Animating backgroundSize:"cover" or "contain"` in HelperFunctions / helpers.
+- Summary: I was asked about animating to or from a backgroundSize of "cover" or "contain" with GSAP.
+- Main sections: Demo, BackgroundSizePlugin.
+- Related docs terms: Helper functions.
+- Lookup keywords: size, nativewidth, nativeheight, cover, image, backgroundsize, contain, config, bgsize, native, imageurl, ratio.
+
+### Blend two eases
+- Reference page for `Blend two eases` in HelperFunctions / helpers.
+- Summary: If you need one ease at the start of your animation, and a different one at the end, you can use this function to blend them!
+- Usage note identifiers from examples: in.
+- Related docs terms: Helper functions.
+- Lookup keywords: ease, return, blender, blendeases, parseease, helper, blend, different, startease, endease, parse, demo.
+
+### Call a function after viewport resizing stops (debounced)
+- Reference page for `Call a function after viewport resizing stops (debounced)` in HelperFunctions / helpers.
+- Summary: "resize" events get dispatched many times while the user is dragging the browser window's edges, so if you run an expensive function on every resize event, it can really bog things down.
+- Main sections: Usage.
+- Usage note identifiers from examples: removeEventListener.
+- Related docs terms: Helper functions.
+
+### "Compensated" skews
+- Reference page for `"Compensated" skews` in HelperFunctions / helpers.
+- Summary: This is a special method that you can apply via an onUpdate to make a tween render skews in the old skewType: "compensated" way from GSAP 2.
+- Related docs terms: Helper functions.
+- Lookup keywords: cache, scalex, scaley, targets, target, compensatedskew, compensated, skews, deg2rad, math, onupdate, parsefloat.
+
+### Estimate where an ease will hit a certain value
+- Reference page for `Estimate where an ease will hit a certain value` in HelperFunctions / helpers.
+- Summary: An ease accepts a normalized progress value (0-1) and returns the corresponding eased value, but what if you want to know when that eased value will hit a specific ratio like 0.7?
+- Related docs terms: Helper functions.
+- Lookup keywords: ease, progress, ratio, newdif, easetolinear, power2, linear, estimate, will, eased, want, precision.
+
+### Flip
+- Reference page for `Flip` in HelperFunctions / helpers.
+- Summary: If you're shifting things around in the DOM and then you want elements to animate to their new positions, the most full-featured way to handle it is with the Flip Plugin, but if you're only doing basic things you can use this helper function (see the comments at the top to learn how to use it):
+- Related docs terms: Helper functions, Flip Plugin.
+- Lookup keywords: elements, vars, flip, copy, animation, oncomplete, delay, element, bounds, getboundingclientrect, helper, things.
+
+### Format number with commas and limited decimal places
+- Reference page for `Format number with commas and limited decimal places` in HelperFunctions / helpers.
+- Summary: Take a number like 1000.254145 and format it into a string like "1,000.25".
+- Related docs terms: Helper functions.
+- Lookup keywords: decimals, increment, substr, formatnumber, decimal, places, return, getformatter, snap, snapwithcommas, whole, length.
+
+### Directional snapping
+- Reference page for `Directional snapping` in HelperFunctions / helpers.
+- Summary: Normally when you snap a value, it goes to the CLOSEST one (either an increment or the value in an Array), like:
+- Main sections: Usage.
+- Related docs terms: Helper functions.
+- Lookup keywords: snap, direction, return, console, snapincrementorarray, increment, closest, snapped, getdirectionalsnapfunc, array, helper, directional.
+
+### Find a nested label's time
+- Reference page for `Find a nested label's time` in HelperFunctions / helpers.
+- Summary: Labels are timeline-specific, so you can't tell a timeline to move its playhead to a label that exists in a nested timeline.
+- Related docs terms: Helper functions.
+- Lookup keywords: label, time, timeline, children, getnestedlabeltime, nested, labels, helper, find, parent, functions, timeline-specific.
+
+### Get the scroll position associated with an element (ScrollTrigger-aware)
+- Reference page for `Get the scroll position associated with an element (ScrollTrigger-aware)` in HelperFunctions / helpers.
+- Summary: This function even takes ScrollTrigger pinning into account in most situations.
+- Main sections: Usage.
+- Related docs terms: Helper functions.
+- Lookup keywords: start, containeranimation, target, element, scrolltrigger, return, triggers, scroll, position, center, pinnedcontainer, getscrolllookup.
+
+### Get the scroll position associated with a particular ScrollTriggered animation
+- Reference page for `Get the scroll position associated with a particular ScrollTriggered animation` in HelperFunctions / helpers.
+- Summary: Perhaps you want to scroll the page to the exact spot where a particular scroll-triggered animation starts (or ends or any progress value) - just feed this helper function your animation (it must have a ScrollTrigger of course) and optionally a progress value (0 is when the animation starts, 0.5 is halfway through, 1 is the end) and it'll return the scroll position which you could feed into a scrollTo tween, for example:
+- Related docs terms: Helper functions.
+- Lookup keywords: animation, containeranimation, start, progress, scroll, scrolltrigger, return, helper, getscrollposition, position, particular, starts.
+
+### Scrub through a <canvas> image sequence
+- Reference page for `Scrub through a <canvas> image sequence` in HelperFunctions / helpers.
+- Summary: Create an Array of image URLs, feed it to this helper function along with a reference to your <canvas> object and a ScrollTrigger config object to have it scrub through those, drawing the appropriate one to the canvas.
+- Related docs terms: Helper functions.
+- Lookup keywords: canvas, config, urls, scrolltrigger, images, onupdate, image, scrub, array, helper, through, start.
+
+### Kill all tweens applied to child elements of a given target
+- Reference page for `Kill all tweens applied to child elements of a given target` in HelperFunctions / helpers.
+- Summary: You can kill all tweening elements that are children of a given target by using this function:
+- Main sections: Demo.
+- Related docs terms: Helper functions.
+- Lookup keywords: ancestor, kill, killchildtweensof, elements, given, target, foreach, helper, functions, applied, child, tweening.
+
+### Hook a Lottie animation up to ScrollTrigger
+- Reference page for `Hook a Lottie animation up to ScrollTrigger` in HelperFunctions / helpers.
+- Summary: If you create an animation in After Effects and export it using Lottie, you can hook it up to the scroll position with this handy function so that as the user scrolls, the animation progresses:
+- Main sections: Usage.
+- Related docs terms: Helper functions.
+- Lookup keywords: animation, vars, scrolltrigger, target, lottie, playhead, lottiescrolltrigger, frame, path, createtween, hook, speeds.
+
+### SplitText lines in nested elements
+- Reference page for `SplitText lines in nested elements` in HelperFunctions / helpers.
+- Summary: SplitText doesn't natively support splitting nested elements by "lines", but if you really need that we've put together a helper function for it.
+- Main sections: Demo.
+- Related docs terms: Helper functions.
+- Lookup keywords: children, lines, target, split, child, vars, nestedlinessplit, words, length, elements, chars, splittext.
+
+### Pluck random elements from an array until it's empty...then start over
+- Reference page for `Pluck random elements from an array until it's empty...then start over` in HelperFunctions / helpers.
+- Summary: Randomly pluck values from an array one-by-one until they've all been plucked (almost as if when you pluck one, it's no longer available to be plucked again until ALL of them have been uniquely plucked):
+- Related docs terms: Helper functions.
+- Lookup keywords: array, selected, eligible, pluck, random, until, plucked, pluckrandomfrom, randomly, been, return, length.
+
+### Step-by-step function calls progressively build timeline
+- Reference page for `Step-by-step function calls progressively build timeline` in HelperFunctions / helpers.
+- Summary: Maybe you can't pre-build your entire timeline because you need to call individual functions in a sequenced fashion.
+- Main sections: Usage.
+- Related docs terms: Helper functions.
+- Lookup keywords: delay, data, functions, progressivebuild, timeline, func, helper, step, arguments, oncomplete, isnum, typeof.
+
+### Seamlessly loop elements along the x-axis
+- Reference page for `Seamlessly loop elements along the x-axis` in HelperFunctions / helpers.
+- Summary: Like a slider or news ticker, where elements go off one side and then eventually come back around from the other side.
+- Main sections: Usage, Simple Demo, Demo with Draggable, Vertical Loop with Draggable.
+- Usage note identifiers from examples: tweenTo.
+- Related docs terms: Helper functions.
+
+### Change transformOrigin without a jump
+- Reference page for `Change transformOrigin without a jump` in HelperFunctions / helpers.
+- Summary: If you want to change transformOrigin dynamically without a jump, you'd need to compensate its translation (x/y).
+- Related docs terms: Helper functions.
+- Lookup keywords: transformorigin, target, smoothoriginchange, change, jump, targets, getboundingclientrect, left, helper, functions, want, dynamically.
+
+### Nest responsive SplitText animations inside a timeline
+- Reference page for `Nest responsive SplitText animations inside a timeline` in HelperFunctions / helpers.
+- Summary: What if a SplitText animation gets nested inside a Timeline, and then later that SplitText instance re-splits due to something like a viewport resize (exactly what autoSplit is for)?
+- Main sections: Usage, Simple Demo.
+- Usage note identifiers from examples: timeline, to, add, animate.
+- Related docs terms: Helper functions.
+
+### Stop overscroll behavior, even on iOS Safari
+- Reference page for `Stop overscroll behavior, even on iOS Safari` in HelperFunctions / helpers.
+- Summary: It should be as simple as setting overscroll-behavior: none in your CSS, but iOS Safari won't cooperate!
+- Main sections: Usage.
+- Related docs terms: Helper functions.
+- Lookup keywords: scroller, scrolltop, element, forward, window, stopoverscroll, document, forcing, getmax, addlistener, safari, lastscroll.
+
+### Force GSAP to update while in hidden tab
+- Reference page for `Force GSAP to update while in hidden tab` in HelperFunctions / helpers.
+- Summary: Most browsers pause requestAnimationFrame() calls while a browser tab is hidden in order to reduce CPU/battery drain, but if you'd like GSAP to continue to update (at a reduced rate, typically about 2fps due to browsers throttling setInterval()/setTimeout()), you can use this function:
+- Related docs terms: Helper functions.
+- Lookup keywords: tickgsapwhilehidden, hidden, document, onchange, ticker, update, browsers, setinterval, visibilitychange, clearinterval, lagsmoothing, helper.
+
+### trackDirection
+- Reference page for `trackDirection` in HelperFunctions / helpers.
+- Signature/name: Need an onReverse()? Track the playhead direction of any animation.
+- Summary: If you find yourself needing an onReverse() callback (which doesn't exist) or a way to get notified when the playhead changes direction, this is a very useful helper function.
+- Main sections: Need an onReverse()? Track the playhead direction of any animation, Usage, Demo.
+- Related docs terms: Helper functions.
+
+### Weighted Random
+- Reference page for `Weighted Random` in HelperFunctions / helpers.
+- Summary: Have more control over the numbers you pick by providing this function an ease curve of your choice!
+- Related docs terms: Helper functions.
+- Lookup keywords: ease, random, weightedrandom, array, weighted, return, element, collection, utils, myarray, getrandom, distribution.
+
+## Installation / Overview
+
+### Installation
+- Reference page for `Installation` in Installation / Overview.
+- Summary: GSAP is "framework agnostic", this means it can be used in React, Webflow, Wordpress, or any other JS/Web frameworks.
+- Main sections: Grab the files, Install Helper, Import and Include Plugins, FAQs.
+- Related docs terms: gsap.registerPlugin.
+- Lookup keywords: plugins, files, build, import, file, install, tools, modules, registerplugin, drawsvgplugin, load, what.
+
+## MotionPathHelper / kill()
+
+### kill
+- Reference page for `kill` in MotionPathHelper / kill().
+- Signature/name: kill ( ) ;.
+- Summary: Kills the MotionPathHelper instance, removing the path editing elements and "Copy" button from the DOM.
+- Main sections: kill ( ) ;.
+- Related docs terms: MotionPathHelper.
+
+## MotionPathHelper / static.editPath()
+
+### MotionPathHelper.editPath
+- Reference page for `MotionPathHelper.editPath` in MotionPathHelper / static.editPath().
+- Signature/name: MotionPathHelper.editPath ( path:Element | String, config:Object ) : PathEditor.
+- Summary: Makes an SVG <path> editable in the browser.
+- Parameters/properties: draggable: Boolean - determines if the path should be selected initially, handleSize: Number - The radius of the anchor points/handles, onDeleteAnchor: Function - A callback function that should be called when an anchor point is deleted, onPress: Function - A callback function that should be called when an anchor or the path is pressed (mousedown/pointerdown/touchstart), onRelease: Function - A callback function that should be called when the mouse/pointer is released (mouseup/pointerup/touchend/touchcancel), onUpdate: Function - A callback function that should be called when the path is updated in any way, selected: Boolean - Whether or not the path will be selected initially.
+- Main sections: MotionPathHelper.editPath ( path:Element | String, config:Object ) : PathEditor, Simple example, Advanced example, Demo, Configuration, Editing tips.
+
+## Plugins / Overview
+
+### Plugins
+- Reference page for `Plugins` in Plugins / Overview.
+- Summary: A plugin adds extra capabilities to GSAP's core.
+- Main sections: Plugin Overview, Included in GSAP's Core, GSAP, Animate anything, Eases, Animate efficiently, Utility Methods, Scroll Plugins, Text Plugins, SVG Plugins; +5 more.
+- Related docs terms: GSAP, Tween, Timeline, CSS properties, Attributes, Array Values, Eases, "none", "power1", "power2"; +59 more.
+- Lookup keywords: plugin, plugins, popular, core, scrolltrigger, requires, customease, registering, them, animate, eases, text.
+
+## Plugins / CSSRulePlugin
+
+### CSSRule
+- Reference page for `CSSRule` in Plugins / CSSRulePlugin.
+- Summary: CSSRulePlugin has been deprecated in favor of using CSS variables which have excellent browser support these days.
+- Parameters/properties: CSSRulePlugin.getRule ( selector:String ) : Object: [static] Provides a simple way to find the style sheet object associated with a particular selector like ".myClass" or "#myID".
+- Main sections: Methods.
+- Related docs terms: CSSRulePlugin.getRule.
+
+### CSSRulePlugin.getRule
+- Reference page for `CSSRulePlugin.getRule` in Plugins / CSSRulePlugin.
+- Signature/name: CSSRulePlugin.getRule ( selector:String ) : Object.
+- Summary: [static] Provides a simple way to find the style sheet object associated with a particular selector like ".myClass" or "#myID".
+- Main sections: CSSRulePlugin.getRule ( selector:String ) : Object.
+- Related docs terms: CSSRule.
+
+## Plugins / Draggable
+
+### Draggable
+- Reference page for `Draggable` in Plugins / Draggable.
+- Summary: Provides a surprisingly simple way to make virtually any DOM element draggable, spinnable, tossable, and even flick-scrollable using mouse and/or touch events
+- Parameters/properties: autoScroll : Number: How fast to scroll the container element when autoScroll is true, deltaX : Number: The change in the x-related value since the last drag event, deltaY : Number: The change in the y-related value since the last drag event, endRotation : Number: [read-only] [only applies to type:"rotation"] The ending rotation of the Draggable instance which is calculated as soon as the mouse/touch is released after a drag, meaning you can use it to predict precisely where it'll land after a inertia flick, endX : Number: [read-only] The ending x (horizontal) position of the Draggable instance which is calculated as soon as the mouse/touch is released after a drag, meaning you can use it to predict precisely where it'll land after an inertia flick, endY : Number: [read-only] The ending y (vertical) position of the Draggable instance which is calculated as soon as the mouse/touch is released after a drag, meaning you can use it to predict precisely where it'll land after a inertia flick, isPressed : Boolean: If the Draggable is being pressed, this will be true, isThrowing : Boolean: Reports if the target of a Draggable is being thrown using a InertiaPlugin tween, lockAxis : Boolean: Locks movement to one axis based on the how it is moved initially, maxRotation : Number: When bounds are applied, maxRotation refers to the maximum "legal" rotation, maxX : Number: When bounds are applied, maxX refers to the maximum "legal" horizontal property, maxY : Number: When bounds are applied, maxY refers to the maximum "legal" vertical property; +28 more.
+- Main sections: Features, Usage, Config Object, Snapping, As an array of snap-to values, As a function with custom logic, Getting the velocity, Notes, dependencies, and limitations, Properties, Methods; +1 more.
+- Related docs terms: InertiaPlugin, snapping section, pointerX, pointerY, autoScroll, deltaX, deltaY, endRotation, endX, endY; +34 more.
+
+### addEventListener
+- Reference page for `addEventListener` in Plugins / Draggable.
+- Signature/name: addEventListener ( ) ;.
+- Summary: Registers a function that should be called each time a particular type of event occurs.
+- Main sections: addEventListener ( ) ;, Events, Usage.
+- Related docs terms: Draggable.
+
+### applyBounds
+- Reference page for `applyBounds` in Plugins / Draggable.
+- Signature/name: applyBounds ( bounds:Element | String | Object ) ;.
+- Summary: Applies new bounds to the Draggable.
+- Main sections: applyBounds ( bounds:Element | String | Object ) ;.
+- Related docs terms: Draggable.
+
+### autoScroll
+- Reference page for `autoScroll` in Plugins / Draggable.
+- Signature/name: autoScroll : Number.
+- Summary: How fast to scroll the container element when autoScroll is true.
+- Main sections: autoScroll : Number.
+- Related docs terms: Draggable.
+
+### deltaX
+- Reference page for `deltaX` in Plugins / Draggable.
+- Signature/name: deltaX : Number.
+- Summary: The change in the x-related value since the last drag event.
+- Main sections: deltaX : Number.
+- Related docs terms: Draggable.
+
+### deltaY
+- Reference page for `deltaY` in Plugins / Draggable.
+- Signature/name: deltaY : Number.
+- Summary: The change in the y-related value since the last drag event.
+- Main sections: deltaY : Number.
+- Related docs terms: Draggable.
+
+### disable
+- Reference page for `disable` in Plugins / Draggable.
+- Signature/name: disable ( ) : Draggable.
+- Summary: Disables the Draggable instance so that it cannot be dragged anymore (unless enable() is called).
+- Main sections: disable ( ) : Draggable.
+- Related docs terms: Draggable.
+
+### enable
+- Reference page for `enable` in Plugins / Draggable.
+- Signature/name: enable ( ) : Draggable.
+- Summary: Enables the Draggable instance.
+- Main sections: enable ( ) : Draggable.
+- Related docs terms: Draggable.
+
+### enabled
+- Reference page for `enabled` in Plugins / Draggable.
+- Signature/name: enabled ( value:Boolean ) : Boolean.
+- Summary: Gets or sets the enabled state.
+- Main sections: enabled ( value:Boolean ) : Boolean.
+- Related docs terms: Draggable.
+
+### endDrag
+- Reference page for `endDrag` in Plugins / Draggable.
+- Signature/name: endDrag ( event:Object ) : void.
+- Summary: You may force the Draggable to immediately stop interactively dragging by calling endDrag() and passing it the original mouse or touch event that initiated the stop - this is necessary because Draggable must inspect that event for various information like pageX, pageY, target, etc.
+- Main sections: endDrag ( event:Object ) : void.
+- Related docs terms: Draggable.
+
+### endRotation
+- Reference page for `endRotation` in Plugins / Draggable.
+- Signature/name: endRotation : Number.
+- Summary: [read-only] [only applies to type:"rotation"] The ending rotation of the Draggable instance which is calculated as soon as the mouse/touch is released after a drag, meaning you can use it to predict precisely where it'll land after a inertia flick.
+- Main sections: endRotation : Number.
+- Related docs terms: Draggable.
+
+### endX
+- Reference page for `endX` in Plugins / Draggable.
+- Signature/name: endX : Number.
+- Summary: [read-only] The ending x (horizontal) position of the Draggable instance which is calculated as soon as the mouse/touch is released after a drag, meaning you can use it to predict precisely where it'll land after an inertia flick.
+- Main sections: endX : Number.
+- Related docs terms: Draggable.
+
+### endY
+- Reference page for `endY` in Plugins / Draggable.
+- Signature/name: endY : Number.
+- Summary: [read-only] The ending y (vertical) position of the Draggable instance which is calculated as soon as the mouse/touch is released after a drag, meaning you can use it to predict precisely where it'll land after a inertia flick.
+- Main sections: endY : Number.
+- Related docs terms: Draggable.
+
+### getDirection
+- Reference page for `getDirection` in Plugins / Draggable.
+- Signature/name: getDirection ( from:String | Element ) : String.
+- Summary: Returns the direction ( "right" | "left" | "up" | "down" | "left-up" | "left-down" | "right-up" | "right-down" ) as measured from either where the drag started (the default) or the moment-by-moment velocity, or its proximity to another element that you define.
+- Main sections: getDirection ( from:String | Element ) : String.
+- Related docs terms: Draggable, InertiaPlugin.
+
+### isPressed
+- Reference page for `isPressed` in Plugins / Draggable.
+- Signature/name: isPressed : Boolean.
+- Summary: If the Draggable is being pressed, this will be true
+- Main sections: isPressed : Boolean.
+- Related docs terms: Draggable.
+
+### isThrowing
+- Reference page for `isThrowing` in Plugins / Draggable.
+- Signature/name: isThrowing : Boolean.
+- Summary: Reports if the target of a Draggable is being thrown using a InertiaPlugin tween.
+- Main sections: isThrowing : Boolean.
+- Related docs terms: Draggable.
+
+### kill
+- Reference page for `kill` in Plugins / Draggable.
+- Signature/name: kill ( ) : Draggable.
+- Summary: Disables the Draggable instance and removes it from the internal lookup table so that it is made eligible for garbage collection and it cannot be dragged anymore (unless enable() is called).
+- Main sections: kill ( ) : Draggable.
+- Related docs terms: Draggable.
+
+### lockAxis
+- Reference page for `lockAxis` in Plugins / Draggable.
+- Signature/name: lockAxis : Boolean.
+- Summary: Locks movement to one axis based on the how it is moved initially.
+- Main sections: lockAxis : Boolean.
+- Related docs terms: Draggable.
+
+### lockedAxis
+- Reference page for `lockedAxis` in Plugins / Draggable.
+- Signature/name: lockedAxis : String.
+- Summary: The axis along which movement is locked during that particular drag.
+- Main sections: lockedAxis : String.
+- Related docs terms: Draggable.
+
+### maxRotation
+- Reference page for `maxRotation` in Plugins / Draggable.
+- Signature/name: maxRotation : Number.
+- Summary: When bounds are applied, maxRotation refers to the maximum "legal" rotation.
+- Main sections: maxRotation : Number.
+- Related docs terms: Draggable.
+
+### maxX
+- Reference page for `maxX` in Plugins / Draggable.
+- Signature/name: maxX : Number.
+- Summary: When bounds are applied, maxX refers to the maximum "legal" horizontal property.
+- Main sections: maxX : Number.
+- Related docs terms: Draggable.
+
+### maxY
+- Reference page for `maxY` in Plugins / Draggable.
+- Signature/name: maxY : Number.
+- Summary: When bounds are applied, maxY refers to the maximum "legal" vertical property.
+- Main sections: maxY : Number.
+- Related docs terms: Draggable.
+
+### minRotation
+- Reference page for `minRotation` in Plugins / Draggable.
+- Signature/name: minRotation : Number.
+- Summary: When bounds are applied, minRotation refers to the minimum "legal" rotation property.
+- Main sections: minRotation : Number.
+- Related docs terms: Draggable.
+
+### minX
+- Reference page for `minX` in Plugins / Draggable.
+- Signature/name: minX : Number.
+- Summary: When bounds are applied, minX refers to the minimum "legal" horizontal property.
+- Main sections: minX : Number.
+- Related docs terms: Draggable.
+
+### minY
+- Reference page for `minY` in Plugins / Draggable.
+- Signature/name: minY : Number.
+- Summary: When bounds are applied, minY refers to the minimum "legal" vertical property.
+- Main sections: minY : Number.
+- Related docs terms: Draggable.
+
+### pointerEvent
+- Reference page for `pointerEvent` in Plugins / Draggable.
+- Signature/name: pointerEvent : Object.
+- Summary: [read-only] The last pointer event (either a mouse event or touch event) that affected the Draggable instance.
+- Main sections: pointerEvent : Object.
+- Related docs terms: Draggable.
+
+### pointerX
+- Reference page for `pointerX` in Plugins / Draggable.
+- Signature/name: pointerX : Number.
+- Summary: [read-only] The x (horizontal) position of the pointer (mouse or touch) associated with the Draggable's last event (like event.pageX).
+- Main sections: pointerX : Number.
+- Related docs terms: Draggable.
+
+### pointerY
+- Reference page for `pointerY` in Plugins / Draggable.
+- Signature/name: pointerY : Number.
+- Summary: [read-only] The y (vertical) position of the pointer (mouse or touch) associated with the Draggable's last event (like event.pageY).
+- Main sections: pointerY : Number.
+- Related docs terms: Draggable.
+
+### rotation
+- Reference page for `rotation` in Plugins / Draggable.
+- Signature/name: rotation : Number.
+- Summary: [read-only] [only applies to type: "rotation" ] The current rotation (in degrees) of the Draggable instance.
+- Main sections: rotation : Number.
+- Related docs terms: Draggable.
+
+### startDrag
+- Reference page for `startDrag` in Plugins / Draggable.
+- Signature/name: startDrag ( event:Object, align:Boolean ) : void.
+- Summary: Forces the Draggable to begin dragging.
+- Main sections: startDrag ( event:Object, align:Boolean ) : void.
+- Related docs terms: Draggable.
+
+### startX
+- Reference page for `startX` in Plugins / Draggable.
+- Signature/name: startX : Number.
+- Summary: [read-only] The starting x (horizontal) position of the Draggable instance when the most recent drag began.
+- Main sections: startX : Number.
+- Related docs terms: Draggable.
+
+### startY
+- Reference page for `startY` in Plugins / Draggable.
+- Signature/name: startY : Number.
+- Summary: [read-only] The starting y (vertical) position of the Draggable instance when the most recent drag began.
+- Main sections: startY : Number.
+- Related docs terms: Draggable.
+
+### Draggable.create
+- Reference page for `Draggable.create` in Plugins / Draggable.
+- Signature/name: Draggable.create ( target:Object, vars:Object ) : Array.
+- Summary: [static] A more flexible way to create Draggable instances than the constructor ( new Draggable(...) ).
+- Parameters/properties: cursor, cursor: "grab", activeCursor: "grabbing", true, false, preventDefault(), type: "x", "left", type: "y", "top", bounds: document.getElementById("container"), "#container", bounds: {top: 100, left: 0, width: 1000, height: 800}; +83 more.
+- Main sections: Draggable.create ( target:Object, vars:Object ) : Array, Config Object.
+
+### Draggable.get
+- Reference page for `Draggable.get` in Plugins / Draggable.
+- Signature/name: Draggable.get ( target:Object ) : Draggable.
+- Summary: [static] Provides an easy way to get the Draggable instance that's associated with a particular DOM element.
+- Main sections: Draggable.get ( target:Object ) : Draggable.
+- Related docs terms: Draggable.
+
+### Draggable.hitTest
+- Reference page for `Draggable.hitTest` in Plugins / Draggable.
+- Signature/name: Draggable.hitTest ( testObject:Object, threshold:[Number | String] ) : Boolean.
+- Summary: Provides an easy way to test whether or not the target element overlaps with a particular element (or the mouse position) according to whatever threshold you [optionally] define.
+- Main sections: Draggable.hitTest ( testObject:Object, threshold:[Number | String] ) : Boolean.
+- Related docs terms: Draggable.
+
+### Draggable.timeSinceDrag
+- Reference page for `Draggable.timeSinceDrag` in Plugins / Draggable.
+- Signature/name: Draggable.timeSinceDrag ( ) : Number.
+- Summary: Returns the time (in seconds) that has elapsed since the last drag ended.
+- Main sections: Draggable.timeSinceDrag ( ) : Number.
+- Related docs terms: Draggable.
+
+### target
+- Reference page for `target` in Plugins / Draggable.
+- Signature/name: target : Object.
+- Summary: The object that is being dragged.
+- Main sections: target : Object.
+- Related docs terms: Draggable.
+
+### tween
+- Reference page for `tween` in Plugins / Draggable.
+- Signature/name: tween : Tween.
+- Summary: [read-only] The Tween instance that gets created as soon as the mouse (or touch) is released (when inertia is true ).
+- Main sections: tween : Tween.
+- Related docs terms: Draggable.
+
+### update
+- Reference page for `update` in Plugins / Draggable.
+- Signature/name: update ( applyBounds:Boolean, sticky:Boolean ) : Draggable.
+- Summary: Updates the Draggable's x/y properties to reflect the target element's current position.
+- Main sections: update ( applyBounds:Boolean, sticky:Boolean ) : Draggable.
+- Related docs terms: Draggable.
+
+### vars
+- Reference page for `vars` in Plugins / Draggable.
+- Signature/name: vars : Object.
+- Summary: The vars object passed into the constructor which stores configuration variables like type, bounds, onPress, onDrag, etc.
+- Main sections: vars : Object.
+- Related docs terms: Draggable.
+
+### x
+- Reference page for `x` in Plugins / Draggable.
+- Signature/name: x : Number.
+- Summary: [read-only] The current x (horizontal) position of the Draggable instance.
+- Main sections: x : Number.
+- Related docs terms: Draggable.
+
+### y
+- Reference page for `y` in Plugins / Draggable.
+- Signature/name: y : Number.
+- Summary: [read-only] The current y (vertical) position of the Draggable instance.
+- Main sections: y : Number.
+- Related docs terms: Draggable.
+
+### zIndex
+- Reference page for `zIndex` in Plugins / Draggable.
+- Signature/name: zIndex : Number.
+- Summary: [static] The starting zIndex that gets applied by default when an element is pressed/touched (for positional types, like "x,y", "top,left", etc.
+- Main sections: zIndex : Number.
+- Related docs terms: Draggable.
+
+## Plugins / DrawSVGPlugin
+
+### DrawSVG
+- Reference page for `DrawSVG` in Plugins / DrawSVGPlugin.
+- Summary: DrawSVGPlugin allows you to progressively reveal (or hide) the stroke of an SVG <path>, <line>, <polyline>, <polygon>, <rect>, or <ellipse>.
+- Parameters/properties: DrawSVGPlugin.getLength ( element:[Element | Selector text] ) : Number: Provides an easy way to get the length of an SVG element's stroke including: <path>, <rect>, <circle>, <ellipse>, <line>, <polyline>, and <polygon>, DrawSVGPlugin.getPosition ( element:[Element | Selector text] ) : Number: Provides an easy way to get the current position of the DrawSVG.
+- Main sections: How do I animate many strokes and stagger animations?, Add "live" to recalculate length throughout animation, Splitting a multi-segment <path>, Caveats / Notes, Methods, Demos.
+- Related docs terms: DrawSVGPlugin.getLength, DrawSVGPlugin.getPosition.
+
+### DrawSVGPlugin.getLength
+- Reference page for `DrawSVGPlugin.getLength` in Plugins / DrawSVGPlugin.
+- Signature/name: DrawSVGPlugin.getLength ( element:[Element | Selector text] ) : Number.
+- Summary: Provides an easy way to get the length of an SVG element's stroke including: <path>, <rect>, <circle>, <ellipse>, <line>, <polyline>, and <polygon>
+- Main sections: DrawSVGPlugin.getLength ( element:[Element | Selector text] ) : Number.
+- Related docs terms: DrawSVG.
+
+### DrawSVGPlugin.getPosition
+- Reference page for `DrawSVGPlugin.getPosition` in Plugins / DrawSVGPlugin.
+- Signature/name: DrawSVGPlugin.getPosition ( element:[Element | Selector text] ) : Number.
+- Summary: Provides an easy way to get the current position of the DrawSVG.
+- Main sections: DrawSVGPlugin.getPosition ( element:[Element | Selector text] ) : Number.
+- Related docs terms: DrawSVG.
+
+## Plugins / EaselPlugin
+
+### Easel
+- Reference page for `Easel` in Plugins / EaselPlugin.
+- Summary: Tweens special EaselJS-related properties for things like saturation, contrast, tint, colorize, brightness, exposure, and hue which leverage EaselJS's ColorFilter and ColorMatrixFilter (see the EaselJS website for more information about EaselJS).
+- Lookup keywords: circle, easel, stage, tint, easeljs, colorfilter, properties, duration, saturation, exposure, colormatrixfilter, easelplugin.
+
+## Plugins / Flip
+
+### Flip
+- Reference page for `Flip` in Plugins / Flip.
+- Signature/name: What people are saying:.
+- Summary: Flip involves a whole different way of thinking about animation.
+- Parameters/properties: Flip.batch ( id:String ) : FlipBatch: Coordinates the creation of multiple Flip animations in the properly sequenced set of steps to avoid cross-contamination, Flip.fit ( targetToResize:String | Element, destinationTargetOrState:String | Element | FlipState, vars:Object ) ;: Repositions/resizes one element so that it appears to fit exactly into the same area as another element, Flip.from ( state:FlipState, vars:Object ) : Timeline: Immediately moves/resizes the targets to match the provided state object, and then animates backwards to remove those offsets to end up at the current state, Flip.getState ( targets:String | Element | Array, vars:Object ) : Object: Captures information about the current state of the targets so that they can be Flipped later, Flip.isFlipping ( target:String | Element ) : Boolean: Returns true if the given target is currently being Flipped, Flip.killFlipsOf ( targets:String | Array | NodeList | Element, complete:boolean ) ;: Immediately kills the Flip animation associated with any of the targets provided, Flip.makeAbsolute ( targets:String | Element | Array | NodeList | FlipState ) : Array: Sets all of the provided target elements to position: absolute while retaining their current positioning, Flip.to ( state:FlipState, vars:Object ) : Timeline: Identical to Flip.from() except inverted, so this would animate to the provided state (from the current one).
+- Main sections: What people are saying:, Video, Features, How does Flip work?, Get the current state, Make your state changes, Call Flip.from(state, options), Simple example, Flex example, Advanced example; +6 more.
+
+### Flip.batch
+- Reference page for `Flip.batch` in Plugins / Flip.
+- Signature/name: Flip.batch ( id:String ) : FlipBatch.
+- Summary: Coordinates the creation of multiple Flip animations in the properly sequenced set of steps to avoid cross-contamination.
+- Main sections: Flip.batch ( id:String ) : FlipBatch, What if I need to wait for the new state to load or render?, Cleanup, Batch methods/properties, Action methods/properties, Demo.
+- Usage note identifiers from examples: Flip.getState, getState, setState, getStateById, kill.
+
+### Flip.fit
+- Reference page for `Flip.fit` in Plugins / Flip.
+- Signature/name: Flip.fit ( targetToResize:String | Element, destinationTargetOrState:String | Element | FlipState, vars:Object ) ;.
+- Summary: Repositions/resizes one element so that it appears to fit exactly into the same area as another element.
+- Parameters/properties: absolute: Boolean - if true, the target will have its position CSS property set to absolute, fitChild: String | Element - to scale the element so that one of its child elements fits instead, define that child like fitChild: ".child-class" (or reference the child Element itself), getVars: Boolean - if true, no fitting will occur, but only a vars object will be returned that contains the necessary information for the proper fitting so that it could be passed, for example, to a tween or used separately, props: String - A comma delimited list of CSS properties (beyond the the standard ones that control position, dimensions, rotation, and skew) that should be changed to match the target's, scale: Boolean - by default, Flip.fit() will affect the width and height CSS properties to alter the size, but if you'd rather scale the element instead (typically better performance), set scale: true, simple: Boolean - if true, Flip will skip the extra calculations that would be necessary to accommodate rotation/scale/skew in determining positions.
+- Main sections: Flip.fit ( targetToResize:String | Element, destinationTargetOrState:String | Element | FlipState, vars:Object ) ;.
+
+### Flip.from
+- Reference page for `Flip.from` in Plugins / Flip.
+- Signature/name: Flip.from ( state:FlipState, vars:Object ) : Timeline.
+- Summary: Immediately moves/resizes the targets to match the provided state object, and then animates backwards to remove those offsets to end up at the current state.
+- Parameters/properties: absolute: Boolean | String | Array | NodeList | Element - specifies which of the targets should have position: absolute applied during the course of the FLIP animation, absoluteOnLeave: Boolean - if true, any "leaving" Elements (ones passed to the onLeave() ) will be set to position: absolute during the flip animation, fade: Boolean - by default, if the target element associated with a particular data-flip-id in the previous state is a different element than the one with the same data-flip-id in the end state, it will get swapped immediately but if you'd prefer that they cross-fade, set fade: true, nested: Boolean - if the Flip has any nested targets (like a parent and its child are both in the targets ), set nested: true to have Flip perform extra calculations to prevent those movements from compounding, onEnter: Function - A callback that's called if/when a target either isn't found in the original state or it was not in the document flow in that original state (like display: none ), but it IS in the document flow in the end state, onLeave: Function - A callback that's called if/when a target is in the original state but not the end state, or if it isn't in the document flow in the end state (like display: none ), props: String - a comma-delimited list of camelCased CSS properties that should be included in the flip animation beyond the standard positioning/size/rotation/skew ones, prune: Boolean - if true, Flip will remove any targets from the animation that match the previous state (position/size) in order to conserve resources, scale: Boolean - by default, Flip will affect the width and height CSS properties to alter the size, but if you'd rather scale the element instead (typically better performance), set scale: true, simple: Boolean - if true, Flip will skip the extra calculations that would be necessary to accommodate rotation/scale/skew in determining positions, spin: Boolean | Number | Function - if true, the elements will spin an extra 360 degrees during the flip animation which makes it look a little more fun, targets: String | Element | Array | NodeList - by default, Flip will use the targets from the state object (first parameter), but you can specify a subset of those as either selector text ( ".class, #id" ), an Element, an Array of Elements, or a NodeList; +2 more.
+- Main sections: Flip.from ( state:FlipState, vars:Object ) : Timeline, Usage, Get the current state, Make your state changes, Call Flip.from(state, options), Special properties, Simple example, Flex example, How do I flip between two different elements?.
+
+### Flip.getState
+- Reference page for `Flip.getState` in Plugins / Flip.
+- Signature/name: Flip.getState ( targets:String | Element | Array, vars:Object ) : Object.
+- Summary: Captures information about the current state of the targets so that they can be Flipped later.
+- Parameters/properties: batch: String - if you'd like this state to get merged into a specific batch so that its batch.state acts as a central object with ALL the state data with that id, use the batch's id like batch: "id", kill: Boolean - by default, any in-progress flip animations of any of the targets will be forced to completion and killed so that the final state is correctly recorded and the inline styles don't contaminate the new state (which is typically set immediately after a getState() call), props: String - a comma-delimited list of camelCased CSS properties that should be recorded beyond the standard positioning/size ones, simple: Boolean - if true, Flip will skip the extra calculations that would be necessary to accommodate rotation/scale/skew in determining positions.
+- Main sections: Flip.getState ( targets:String | Element | Array, vars:Object ) : Object, Configuration, Example.
+
+### Flip.isFlipping
+- Reference page for `Flip.isFlipping` in Plugins / Flip.
+- Signature/name: Flip.isFlipping ( target:String | Element ) : Boolean.
+- Summary: Returns true if the given target is currently being Flipped.
+- Main sections: Flip.isFlipping ( target:String | Element ) : Boolean.
+- Related docs terms: Flip.
+
+### Flip.killFlipsOf
+- Reference page for `Flip.killFlipsOf` in Plugins / Flip.
+- Signature/name: Flip.killFlipsOf ( targets:String | Array | NodeList | Element, complete:boolean ) ;.
+- Summary: Immediately kills the Flip animation associated with any of the targets provided.
+- Main sections: Flip.killFlipsOf ( targets:String | Array | NodeList | Element, complete:boolean ) ;.
+- Related docs terms: Flip.
+
+### Flip.makeAbsolute
+- Reference page for `Flip.makeAbsolute` in Plugins / Flip.
+- Signature/name: Flip.makeAbsolute ( targets:String | Element | Array | NodeList | FlipState ) : Array.
+- Summary: Sets all of the provided target elements to position: absolute while retaining their current positioning.
+- Main sections: Flip.makeAbsolute ( targets:String | Element | Array | NodeList | FlipState ) : Array.
+- Related docs terms: Flip, Flip.from(), Flip.fit().
+
+### Flip.to
+- Reference page for `Flip.to` in Plugins / Flip.
+- Signature/name: Flip.to ( state:FlipState, vars:Object ) : Timeline.
+- Summary: Identical to Flip.from() except inverted, so this would animate to the provided state (from the current one).
+- Main sections: Flip.to ( state:FlipState, vars:Object ) : Timeline.
+- Related docs terms: Flip, Flip.from(), Flip.getState(), timeline.
+
+## Plugins / GSDevTools
+
+### GSDevTools
+- Reference page for `GSDevTools` in Plugins / GSDevTools.
+- Summary: GSDevTools gives you a visual UI for interacting with and debugging GSAP animations, complete with advanced playback controls, keyboard shortcuts, global synchronization and more.
+- Parameters/properties: animation: myTimeline, animation: myTween, animation: "id", "#devTools", document.getElementById ("devTools"), {width: "50%", bottom: "30px"}, "width: 50%; bottom: 30px", globalSync: true, true, id, persist: false, timeScale; +1 more.
+- Main sections: Get Started, Select an animation by id, Persistence between refreshes, Config Object, Keyboard Controls, Tips and tricks, Advanced demos, Methods, FAQs.
+- Related docs terms: GSAP, docs, GSDevTools.create.
+
+### GSDevTools.create
+- Reference page for `GSDevTools.create` in Plugins / GSDevTools.
+- Signature/name: GSDevTools.create ( config:Object ) : GSDevTools.
+- Summary: The configuration options that you'd like to include.
+- Main sections: GSDevTools.create ( config:Object ) : GSDevTools.
+- Related docs terms: GSDevTools.
+
+## Plugins / InertiaPlugin
+
+### Inertia
+- Reference page for `Inertia` in Plugins / InertiaPlugin.
+- Summary: InertiaPlugin (formerly ThrowPropsPlugin) allows you to smoothly glide any property to a stop, honoring an initial velocity as well as applying optional restrictions on the end value.
+- Parameters/properties: InertiaPlugin.getVelocity ( target:Element | String, property:String ) ;: Returns the current velocity of the given property and target object (only works if you started tracking the property using the InertiaPlugin.track() method).
+- Main sections: Config Object, Automatically determine duration, Automatically track velocity, Examples, Methods, Demos.
+- Related docs terms: InertiaPlugin.track(), track(), InertiaPlugin.getVelocity, InertiaPlugin.isTracking, InertiaPlugin.track, InertiaPlugin.untrack.
+
+### InertiaPlugin.getVelocity
+- Reference page for `InertiaPlugin.getVelocity` in Plugins / InertiaPlugin.
+- Signature/name: InertiaPlugin.getVelocity ( target:Element | String, property:String ) ;.
+- Summary: Returns the current velocity of the given property and target object (only works if you started tracking the property using the InertiaPlugin.track() method).
+- Main sections: InertiaPlugin.getVelocity ( target:Element | String, property:String ) ;, Example.
+- Related docs terms: Inertia, InertiaPlugin.track().
+
+### InertiaPlugin.isTracking
+- Reference page for `InertiaPlugin.isTracking` in Plugins / InertiaPlugin.
+- Signature/name: InertiaPlugin.isTracking ( target:Element | String, property:String ) : Boolean.
+- Summary: The Element whose property may be tracked.
+- Main sections: InertiaPlugin.isTracking ( target:Element | String, property:String ) : Boolean.
+- Related docs terms: Inertia.
+
+### InertiaPlugin.track
+- Reference page for `InertiaPlugin.track` in Plugins / InertiaPlugin.
+- Signature/name: InertiaPlugin.track ( target:Element | String | Array, props:String ) : Array.
+- Summary: The Element(s) that should be tracked.
+- Main sections: InertiaPlugin.track ( target:Element | String | Array, props:String ) : Array, What kinds of properties can be tracked?.
+- Related docs terms: Inertia, untrack().
+
+### InertiaPlugin.untrack
+- Reference page for `InertiaPlugin.untrack` in Plugins / InertiaPlugin.
+- Signature/name: InertiaPlugin.untrack ( target:Element | String | Array, props:String ) ;.
+- Summary: The Element(s) whose properties should not be tracked anymore.
+- Main sections: InertiaPlugin.untrack ( target:Element | String | Array, props:String ) ;.
+- Related docs terms: Inertia.
+
+### VelocityTracker
+- Reference page for `VelocityTracker` in Plugins / InertiaPlugin.
+- Summary: Allows you to have the velocity of particular properties automatically tracked for you so that you can access them anytime using the VelocityTracker's getVelocity() method, like myTracker.getVelocity("y").
+- Main sections: What kinds of properties can be tracked?.
+- Related docs terms: Inertia.
+- Lookup keywords: velocitytracker, track, properties, velocity, inertiaplugin, tracked, getvelocity, then, tracking, start, tracker, rotation.
+
+### addProp
+- Reference page for `addProp` in Plugins / InertiaPlugin.
+- Summary: Adds a property to track.
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: addprop, plugins, inertia, velocitytracker, description, adds, track.
+
+### get
+- Reference page for `get` in Plugins / InertiaPlugin.
+- Summary: Returns the current velocity of the given property.
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: velocity, plugins, inertia, velocitytracker, details, given.
+
+### getByTarget
+- Reference page for `getByTarget` in Plugins / InertiaPlugin.
+- Summary: The VelocityTracker associated with the object (or null if none exists).
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: velocitytracker, getbytarget, associated, null, none, exists, plugins, inertia, details, particular, will, returned.
+
+### isTracking
+- Reference page for `isTracking` in Plugins / InertiaPlugin.
+- Summary: Returns true if the target is being tracked, false if not.
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: velocitytracker, istracking, target, tracked, plugins, inertia, details, allows, discern, whether, velocity, particular.
+
+### isTrackingProp
+- Reference page for `isTrackingProp` in Plugins / InertiaPlugin.
+- Summary: Returns true if the property is being tracked, false if not.
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: istrackingprop, tracked, plugins, inertia, velocitytracker, details, allows, discern, whether, velocity, particular.
+
+### removeProp
+- Reference page for `removeProp` in Plugins / InertiaPlugin.
+- Summary: Stops tracking a particular property.
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: removeprop, plugins, inertia, velocitytracker, details, stops, tracking, particular.
+
+### target
+- Reference page for `target` in Plugins / InertiaPlugin.
+- Summary: Returns the target object with which the VelocityTracker is associated.
+- Main sections: Returns: Object.
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: target, velocitytracker, plugins, inertia, properties, associated.
+
+### track
+- Reference page for `track` in Plugins / InertiaPlugin.
+- Summary: A VelocityTracker object that's responsible for doing the tracking.
+- Main sections: What kinds of properties can be tracked?.
+- Related docs terms: Inertia, VelocityTracker, untrack().
+- Lookup keywords: properties, track, tracked, throwprops, tracking, velocity, then, time, auto, velocitytracker, automatically, inertiaplugin.
+
+### untrack
+- Reference page for `untrack` in Plugins / InertiaPlugin.
+- Summary: Stops tracking the velocity of certain properties (or all properties of an object), like ones initiated with the track() method.
+- Related docs terms: Inertia, VelocityTracker.
+- Lookup keywords: untrack, tracking, stops, inertiaplugin, properties, track, plugins, inertia, velocitytracker, details, velocity, certain.
+
+## Plugins / MorphSVGPlugin
+
+### MorphSVG
+- Reference page for `MorphSVG` in Plugins / MorphSVGPlugin.
+- Summary: MorphSVG morphs an SVG <path> by animating the data inside the d attribute.
+- Parameters/properties: MorphSVGPlugin.defaultRender : Function: Sets the default function that should be called whenever a morphSVG tween updates, MorphSVGPlugin.defaultType : String: Sets the default "type" for all MorphSVG animations, MorphSVGPlugin.defaultUpdateTarget : Boolean: Sets the default updateTarget value for all MorphSVG animations; if true, the original tween target (typically an SVG <path> element) itself gets updated during the tween, MorphSVGPlugin.convertToPath ( shape:[Element | String], swap:Boolean ) : Array: Converts SVG shapes like <circle>, <rect>, <ellipse>, or <line> into <path>, MorphSVGPlugin.rawPathToString ( rawPath:Array ) : String: Converts a RawPath (array) into a string of path data, like "M0,0 C100,20 300,50 400,0..." which is what's typically found in the d attribute of a <path>, MorphSVGPlugin.stringToRawPath ( data:String ) : RawPath: Takes a string of path data (like "M0,0 C100,20 300,50 400,0...", what's typically found in the d attribute of a <path> ), parses it, converts it into cubic beziers, and returns it as a RawPath which is just an array containing an array for each segment (each M command starts a new segment).
+- Main sections: Features, Simple Examples, Configuration, Interactive comparison of linear and rotational morphs, Tips, Morph into multiple shapes, Converting SVG shapes to paths, findShapeIndex() utility, Maximizing performance, Define a shapeIndex in advance; +5 more.
+- Related docs terms: MorphSVGPlugin.defaultRender, MorphSVGPlugin.convertToPath(), precompile, Rendering to canvas, findShapeIndex() function, MorphSVGPlugin.defaultType, MorphSVGPlugin.defaultUpdateTarget, MorphSVGPlugin.convertToPath, MorphSVGPlugin.rawPathToString, MorphSVGPlugin.stringToRawPath.
+
+### MorphSVGPlugin.convertToPath
+- Reference page for `MorphSVGPlugin.convertToPath` in Plugins / MorphSVGPlugin.
+- Signature/name: MorphSVGPlugin.convertToPath ( shape:[Element | String], swap:Boolean ) : Array.
+- Summary: Converts SVG shapes like <circle>, <rect>, <ellipse>, or <line> into <path>
+- Main sections: MorphSVGPlugin.convertToPath ( shape:[Element | String], swap:Boolean ) : Array, Notes.
+- Related docs terms: MorphSVG.
+
+### MorphSVGPlugin.defaultRender
+- Reference page for `MorphSVGPlugin.defaultRender` in Plugins / MorphSVGPlugin.
+- Signature/name: MorphSVGPlugin.defaultRender : Function.
+- Summary: Sets the default function that should be called whenever a morphSVG tween updates.
+- Main sections: MorphSVGPlugin.defaultRender : Function, Video explanation, Demo: MorphSVG canvas rendering.
+- Related docs terms: MorphSVG.
+
+### MorphSVGPlugin.defaultType
+- Reference page for `MorphSVGPlugin.defaultType` in Plugins / MorphSVGPlugin.
+- Signature/name: MorphSVGPlugin.defaultType : String.
+- Summary: Sets the default "type" for all MorphSVG animations.
+- Main sections: MorphSVGPlugin.defaultType : String.
+- Related docs terms: MorphSVG.
+
+### MorphSVGPlugin.defaultUpdateTarget
+- Reference page for `MorphSVGPlugin.defaultUpdateTarget` in Plugins / MorphSVGPlugin.
+- Signature/name: MorphSVGPlugin.defaultUpdateTarget : Boolean.
+- Summary: Sets the default updateTarget value for all MorphSVG animations; if true, the original tween target (typically an SVG <path> element) itself gets updated during the tween.
+- Main sections: MorphSVGPlugin.defaultUpdateTarget : Boolean.
+- Related docs terms: MorphSVG.
+
+### MorphSVGPlugin.rawPathToString
+- Reference page for `MorphSVGPlugin.rawPathToString` in Plugins / MorphSVGPlugin.
+- Signature/name: MorphSVGPlugin.rawPathToString ( rawPath:Array ) : String.
+- Summary: Converts a RawPath (array) into a string of path data, like "M0,0 C100,20 300,50 400,0..." which is what's typically found in the d attribute of a <path>.
+- Main sections: MorphSVGPlugin.rawPathToString ( rawPath:Array ) : String.
+- Related docs terms: MorphSVG, MorphSVGPlugin.stringToRawPath().
+
+### MorphSVGPlugin.stringToRawPath
+- Reference page for `MorphSVGPlugin.stringToRawPath` in Plugins / MorphSVGPlugin.
+- Signature/name: MorphSVGPlugin.stringToRawPath ( data:String ) : RawPath.
+- Summary: Takes a string of path data (like "M0,0 C100,20 300,50 400,0...", what's typically found in the d attribute of a <path> ), parses it, converts it into cubic beziers, and returns it as a RawPath which is just an array containing an array for each segment (each M command starts a new segment).
+- Main sections: MorphSVGPlugin.stringToRawPath ( data:String ) : RawPath.
+- Related docs terms: MorphSVG, MorphSVGPlugin.rawPathToString().
+
+## Plugins / MotionPathHelper
+
+### MotionPathHelper
+- Reference page for `MotionPathHelper` in Plugins / MotionPathHelper.
+- Summary: MotionPathHelper lets you interactively edit a motion path directly in the browser by dragging its anchors and control points, adding/deleting them, or dragging the entire path!
+- Parameters/properties: kill ( ) ;: Kills the MotionPathHelper instance, removing the path editing elements and "Copy" button from the DOM, MotionPathHelper.editPath ( path:Element | String, config:Object ) : PathEditor: Makes an SVG <path> editable in the browser.
+- Main sections: Video, Usage, Config Object, Sample code, Demo, Editing tips, Methods.
+- Related docs terms: MotionPathPlugin, Tween, kill, MotionPathHelper.editPath.
+
+## Plugins / MotionPathPlugin
+
+### MotionPath
+- Reference page for `MotionPath` in Plugins / MotionPathPlugin.
+- Signature/name: Animating through other properties (not coordinates).
+- Summary: Animate any object along a path (or even through arbitrary property values).
+- Parameters/properties: MotionPathPlugin.arrayToRawPath ( values:Array, vars:Object ) : RawPath Array: Takes an Array of coordinates and plots a curve through them, returning a corresponding RawPath Array, MotionPathPlugin.convertCoordinates ( fromElement:Element | window, toElement:Element | window, point:Object ) : Object (point or Matrix2D): Converts a point from one element's local coordinates into where that point lines up in a different element's local coordinate system regardless of how many nested transforms are affecting the elements!, MotionPathPlugin.convertToPath ( shape:String | Element, swap:Boolean ) : Array: Converts SVG shapes like <circle>, <rect>, <ellipse>, or <line> into <path>, MotionPathPlugin.getAlignMatrix ( fromElement:Element | window, toElement:Element | window, fromOrigin:Array, toOrigin:Array | String ) : Matrix2D: Gets a Matrix2D for translating between coordinate spaces, typically so that you can move the fromElement to align it with the toElement while factoring in all transforms (even nested ones), MotionPathPlugin.getGlobalMatrix ( element:Element, inverse:Boolean, adjustGOffset:Boolean ) : Matrix2D: Gets the Matrix2D that would be used to convert the element's local coordinate space into the global coordinate space, MotionPathPlugin.getLength ( path:Element | String | RawPath ) : Number: Returns the length of a path, MotionPathPlugin.getPositionOnPath ( rawPath:Array, progress:Number, includeAngle:Boolean ) : Object: Calculates the x/y position (and optionally the angle) corresponding to a particular progress value along the RawPath, MotionPathPlugin.getRawPath ( value:String | Element ) : RawPath (Array): Gets the RawPath (Array) for the provided element or raw SVG <path> data, MotionPathPlugin.getRelativePosition ( fromElement:Element | window, toElement:Element | window, fromOrigin:Array | Object, toOrigin:Array | Object | String ) : Object: Gets the x and y distances between two elements regardless of nested transforms!, MotionPathPlugin.pointsToSegment ( points:Array, curviness:Number ) : Array: Plots a curved cubic bezier path through the provided x,y point coordinates, returning a segment Array that's typically dropped into a RawPath Array, MotionPathPlugin.sliceRawPath ( rawPath:Array, start:Number, end:Number ) : RawPath: Slices the provided RawPath Array at the designated start/end positions and returns the resulting (new, sliced) RawPath.
+- Main sections: Other features, Config Object, Demo, Animating through other properties (not coordinates), Video, Methods, Demos.
+
+### MotionPathPlugin.pointsToSegment
+- Reference page for `MotionPathPlugin.pointsToSegment` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.pointsToSegment ( points:Array, curviness:Number ) : Array.
+- Summary: Plots a curved cubic bezier path through the provided x,y point coordinates, returning a segment Array that's typically dropped into a RawPath Array
+- Main sections: MotionPathPlugin.pointsToSegment ( points:Array, curviness:Number ) : Array.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.arrayToRawPath
+- Reference page for `MotionPathPlugin.arrayToRawPath` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.arrayToRawPath ( values:Array, vars:Object ) : RawPath Array.
+- Summary: Takes an Array of coordinates and plots a curve through them, returning a corresponding RawPath Array.
+- Parameters/properties: curviness: Number - A number that sets the curviness of a path generated, type: String - There are two options for the type: "thru" and "cubic", relative: Boolean - If true, each successive value is interpreted as relative to the previous one, x: String - By default, "x" is used as the horizontal property value but you can set it to something else like "left" if you prefer, like {x: "left"}, y: String - By default, "y" is used as the vertical property value but you can set it to something else like "top" if you prefer, like {y: "top"}.
+- Main sections: MotionPathPlugin.arrayToRawPath ( values:Array, vars:Object ) : RawPath Array, Configuration, What's a RawPath?, Sample code, Demo.
+
+### MotionPathPlugin.convertCoordinates
+- Reference page for `MotionPathPlugin.convertCoordinates` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.convertCoordinates ( fromElement:Element | window, toElement:Element | window, point:Object ) : Object (point or Matrix2D).
+- Summary: Converts a point from one element's local coordinates into where that point lines up in a different element's local coordinate system regardless of how many nested transforms are affecting the elements!
+- Main sections: MotionPathPlugin.convertCoordinates ( fromElement:Element | window, toElement:Element | window, point:Object ) : Object (point or Matrix2D), Sample code, Video, Demo.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.convertToPath
+- Reference page for `MotionPathPlugin.convertToPath` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.convertToPath ( shape:String | Element, swap:Boolean ) : Array.
+- Summary: Converts SVG shapes like <circle>, <rect>, <ellipse>, or <line> into <path>
+- Main sections: MotionPathPlugin.convertToPath ( shape:String | Element, swap:Boolean ) : Array.
+- Related docs terms: MotionPath, MorphSVGPlugin.convertToPath(), documentation for that method.
+
+### MotionPathPlugin.getAlignMatrix
+- Reference page for `MotionPathPlugin.getAlignMatrix` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.getAlignMatrix ( fromElement:Element | window, toElement:Element | window, fromOrigin:Array, toOrigin:Array | String ) : Matrix2D.
+- Summary: Gets a Matrix2D for translating between coordinate spaces, typically so that you can move the fromElement to align it with the toElement while factoring in all transforms (even nested ones).
+- Main sections: MotionPathPlugin.getAlignMatrix ( fromElement:Element | window, toElement:Element | window, fromOrigin:Array, toOrigin:Array | String ) : Matrix2D, What's a Matrix2D?, Sample code, Demo.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.getGlobalMatrix
+- Reference page for `MotionPathPlugin.getGlobalMatrix` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.getGlobalMatrix ( element:Element, inverse:Boolean, adjustGOffset:Boolean ) : Matrix2D.
+- Summary: Gets the Matrix2D that would be used to convert the element's local coordinate space into the global coordinate space.
+- Main sections: MotionPathPlugin.getGlobalMatrix ( element:Element, inverse:Boolean, adjustGOffset:Boolean ) : Matrix2D, What's a Matrix2D?, Sample code, Demo.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.getLength
+- Reference page for `MotionPathPlugin.getLength` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.getLength ( path:Element | String | RawPath ) : Number.
+- Summary: Returns the length of a path
+- Main sections: MotionPathPlugin.getLength ( path:Element | String | RawPath ) : Number.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.getPositionOnPath
+- Reference page for `MotionPathPlugin.getPositionOnPath` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.getPositionOnPath ( rawPath:Array, progress:Number, includeAngle:Boolean ) : Object.
+- Summary: Calculates the x/y position (and optionally the angle) corresponding to a particular progress value along the RawPath
+- Main sections: MotionPathPlugin.getPositionOnPath ( rawPath:Array, progress:Number, includeAngle:Boolean ) : Object, Sample code.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.getRawPath
+- Reference page for `MotionPathPlugin.getRawPath` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.getRawPath ( value:String | Element ) : RawPath (Array).
+- Summary: Gets the RawPath (Array) for the provided element or raw SVG <path> data.
+- Main sections: MotionPathPlugin.getRawPath ( value:String | Element ) : RawPath (Array), What's a RawPath?.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.getRelativePosition
+- Reference page for `MotionPathPlugin.getRelativePosition` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.getRelativePosition ( fromElement:Element | window, toElement:Element | window, fromOrigin:Array | Object, toOrigin:Array | Object | String ) : Object.
+- Summary: Gets the x and y distances between two elements regardless of nested transforms!
+- Main sections: MotionPathPlugin.getRelativePosition ( fromElement:Element | window, toElement:Element | window, fromOrigin:Array | Object, toOrigin:Array | Object | String ) : Object, Sample code, Video, Demo 1, Demo 2.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.rawPathToString
+- Reference page for `MotionPathPlugin.rawPathToString` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.rawPathToString ( rawPath:Array ) : String.
+- Summary: The RawPath (array of arrays) to be converted into a string of cubic bezier path data instructions (what is typically in the "d" attribute of an SVG path)
+- Main sections: MotionPathPlugin.rawPathToString ( rawPath:Array ) : String.
+- Related docs terms: MotionPath, MotionPathPlugin.stringToRawPath().
+
+### MotionPathPlugin.sliceRawPath
+- Reference page for `MotionPathPlugin.sliceRawPath` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.sliceRawPath ( rawPath:Array, start:Number, end:Number ) : RawPath.
+- Summary: Slices the provided RawPath Array at the designated start/end positions and returns the resulting (new, sliced) RawPath
+- Main sections: MotionPathPlugin.sliceRawPath ( rawPath:Array, start:Number, end:Number ) : RawPath, What's a RawPath?.
+- Related docs terms: MotionPath.
+
+### MotionPathPlugin.stringToRawPath
+- Reference page for `MotionPathPlugin.stringToRawPath` in Plugins / MotionPathPlugin.
+- Signature/name: MotionPathPlugin.stringToRawPath ( data:String ) : RawPath.
+- Summary: The string-based path data that should be converted to a RawPath.
+- Main sections: MotionPathPlugin.stringToRawPath ( data:String ) : RawPath.
+- Related docs terms: MotionPath, MotionPathPlugin.rawPathToString().
+
+## Plugins / Observer
+
+### Observer
+- Reference page for `Observer` in Plugins / Observer.
+- Signature/name: Observer is included in ScrollTrigger too!.
+- Summary: Super-flexible, unified way to sense meaningful events across all (touch/mouse/pointer) devices without wrestling with all the implementation details.
+- Parameters/properties: deltaX : Number: The amount of change (in pixels) horizontally since the last time a callback was fired on that axis, deltaY : Number: The amount of change (in pixels) vertically since the last time a callback was fired on that axis, event : Event: The most recent Event object (could be a TouchEvent, PointerEvent, MouseEvent, WheelEvent, or ScrollEvent based on whatever type you define), isDragging : Boolean: When the user presses on the target and drags more than the dragMinimum (0 by default), isDragging is set to true until the touch/pointer is released (even if the user continues dragging outside the bounds of the target ), isEnabled : Boolean: Indicates whether or not the Observer is enabled, isPressed : Boolean: Set to true while the user presses on the target (only applies to type of "pointer" and "touch"), startX : Number: The clientX from the most recent onPress touch/pointer event, which refers to the horizontal distance from the left edge of the viewport, startY : Number: The clientY from the most recent onPress touch/pointer event, which refers to the vertical distance from the top edge of the viewport, Observer.isTouch : Number: A way to discern the touch capabilities of the current device - 0 is mouse/pointer only (no touch), 1 is touch-only, 2 accommodates both, target : Element: The target Element, vars : Object: The configuration object that was originally passed in to the Observer.create(), velocityX : Number: The horizontal velocity (in pixels per second); +9 more.
+- Main sections: Observer is included in ScrollTrigger too!, Demo, Config Object, Callback data, Showcase & how-to demos, Properties, Methods, FAQs, Demos.
+
+### deltaX
+- Reference page for `deltaX` in Plugins / Observer.
+- Signature/name: deltaX : Number.
+- Summary: The amount of change (in pixels) horizontally since the last time a callback was fired on that axis.
+- Main sections: deltaX : Number.
+- Related docs terms: Observer.
+
+### deltaY
+- Reference page for `deltaY` in Plugins / Observer.
+- Signature/name: deltaY : Number.
+- Summary: The amount of change (in pixels) vertically since the last time a callback was fired on that axis.
+- Main sections: deltaY : Number.
+- Related docs terms: Observer.
+
+### disable
+- Reference page for `disable` in Plugins / Observer.
+- Signature/name: disable ( ) : void.
+- Summary: Disables the Observer, removing the necessary event listeners and firing the onDisable callback if the Observer wasn't already disabled.
+- Main sections: disable ( ) : void.
+- Related docs terms: Observer.
+
+### enable
+- Reference page for `enable` in Plugins / Observer.
+- Signature/name: enable ( event:Event ) : Self.
+- Summary: Enables the Observer, adding the necessary event listeners and firing the onEnable callback if the Observer wasn't already enabled.
+- Main sections: enable ( event:Event ) : Self.
+- Related docs terms: Observer.
+
+### event
+- Reference page for `event` in Plugins / Observer.
+- Signature/name: event : Event.
+- Summary: The most recent Event object (could be a TouchEvent, PointerEvent, MouseEvent, WheelEvent, or ScrollEvent based on whatever type you define)
+- Main sections: event : Event.
+- Related docs terms: Observer.
+
+### isDragging
+- Reference page for `isDragging` in Plugins / Observer.
+- Signature/name: isDragging : Boolean.
+- Summary: When the user presses on the target and drags more than the dragMinimum (0 by default), isDragging is set to true until the touch/pointer is released (even if the user continues dragging outside the bounds of the target ).
+- Main sections: isDragging : Boolean.
+- Related docs terms: Observer.
+
+### isEnabled
+- Reference page for `isEnabled` in Plugins / Observer.
+- Signature/name: isEnabled : Boolean.
+- Summary: Indicates whether or not the Observer is enabled.
+- Main sections: isEnabled : Boolean.
+- Related docs terms: Observer.
+
+### isPressed
+- Reference page for `isPressed` in Plugins / Observer.
+- Signature/name: isPressed : Boolean.
+- Summary: Set to true while the user presses on the target (only applies to type of "pointer" and "touch")
+- Main sections: isPressed : Boolean.
+- Related docs terms: Observer.
+
+### kill
+- Reference page for `kill` in Plugins / Observer.
+- Signature/name: kill ( ) : void.
+- Summary: Kills the Observer instance, calling disable() and removing it from the internal Array so that it can no longer be found via.getAll() or.getById(), making it available for garbage collection.
+- Main sections: kill ( ) : void.
+- Related docs terms: Observer.
+
+### startX
+- Reference page for `startX` in Plugins / Observer.
+- Signature/name: startX : Number.
+- Summary: The clientX from the most recent onPress touch/pointer event, which refers to the horizontal distance from the left edge of the viewport.
+- Main sections: startX : Number.
+- Related docs terms: Observer.
+
+### startY
+- Reference page for `startY` in Plugins / Observer.
+- Signature/name: startY : Number.
+- Summary: The clientY from the most recent onPress touch/pointer event, which refers to the vertical distance from the top edge of the viewport.
+- Main sections: startY : Number.
+- Related docs terms: Observer.
+
+### Observer.create
+- Reference page for `Observer.create` in Plugins / Observer.
+- Signature/name: Observer.create ( vars:Object ) : Observer.
+- Summary: Creates a new Observer instance according to the configuration details provided.
+- Parameters/properties: axis: string - when lockAxis: true is set, the first drag movement (with type: "pointer" and/or "touch") after each press will set the axis property to "x" or "y", depending on which direction the user moved, capture: Boolean - if true, it will make the touch/pointer-related listeners use the capture phase, debounce: Boolean - by default, Observer will debounce events so that deltas are additive over the course of each requestAnimationFrame() tick in order to maximize performance, but you can disable that with debounce: false in which case it will check immediately on every event, dragMinimum: Number - the minimum distance (in pixels) necessary to be considered "dragging", id: String - an arbitrary string ID which an be used to get the Observer via Observer.getById(), ignore: Element | String | Array - elements that you'd like the observer to IGNORE, so that when a scroll/touch/pointer/mouse event is triggered by one of these elements, it gets ignored completely, lockAxis: Boolean - if true, the Observer will watch the direction of the very first drag move after each press (with type: "pointer" and/or "touch") and lock into that direction until the user releases the pointer/touch, onChange: Function - function to call when there is movement on either the y-axis (vertically) or the x-axis (horizontally), onChangeX: Function - function to call when there is movement on the x-axis (horizontally), onChangeY: Function - function to call when there is movement on the y-axis (vertically), onClick: Function - function to call when the target is clicked, onDown: Function - function to call when downward motion is detected, meaning the delta values increase (like dragging your finger/mouse DOWNWARD...which makes the y coordinate increase ); +22 more.
+- Main sections: Observer.create ( vars:Object ) : Observer, Demo, Configuration Properties, Callback data.
+
+### Observer.getAll
+- Reference page for `Observer.getAll` in Plugins / Observer.
+- Signature/name: Observer.getAll ( ) : Array.
+- Summary: Gets an Array of all Observers that have been created (and not killed).
+- Main sections: Observer.getAll ( ) : Array.
+- Related docs terms: Observer.
+
+### Observer.getById
+- Reference page for `Observer.getById` in Plugins / Observer.
+- Signature/name: Observer.getById ( id:String ) : Observer.
+- Summary: The Observer instance with the matching id that was defined in the configuration vars object (or undefined if no matching ScrollTriggers are found)
+- Main sections: Observer.getById ( id:String ) : Observer.
+- Related docs terms: Observer.
+
+### Observer.isTouch
+- Reference page for `Observer.isTouch` in Plugins / Observer.
+- Signature/name: Observer.isTouch : Number.
+- Summary: A way to discern the touch capabilities of the current device - 0 is mouse/pointer only (no touch), 1 is touch-only, 2 accommodates both.
+- Main sections: Observer.isTouch : Number.
+- Related docs terms: Observer.
+
+### target
+- Reference page for `target` in Plugins / Observer.
+- Signature/name: target : Element.
+- Main sections: target : Element.
+- Related docs terms: Observer.
+- Lookup keywords: target, element, plugins, observer, properties, details.
+
+### vars
+- Reference page for `vars` in Plugins / Observer.
+- Signature/name: vars : Object.
+- Summary: The configuration object that was originally passed in to the Observer.create().
+- Main sections: vars : Object.
+- Related docs terms: Observer.
+
+### velocityX
+- Reference page for `velocityX` in Plugins / Observer.
+- Signature/name: velocityX : Number.
+- Summary: The horizontal velocity (in pixels per second).
+- Main sections: velocityX : Number.
+- Related docs terms: Observer.
+
+### velocityY
+- Reference page for `velocityY` in Plugins / Observer.
+- Signature/name: velocityY : Number.
+- Summary: The vertical velocity (in pixels per second).
+- Main sections: velocityY : Number.
+- Related docs terms: Observer.
+
+### x
+- Reference page for `x` in Plugins / Observer.
+- Signature/name: x : Number.
+- Summary: the clientX from the most recent touch/pointer event, which refers to the horizontal distance from the left edge of the viewport.
+- Main sections: x : Number.
+- Related docs terms: Observer.
+
+### y
+- Reference page for `y` in Plugins / Observer.
+- Signature/name: y : Number.
+- Summary: the clientY from the most recent touch/pointer event, which refers to the vertical distance from the top edge of the viewport.
+- Main sections: y : Number.
+- Related docs terms: Observer.
+
+## Plugins / Physics2DPlugin
+
+### Physics2D
+- Reference page for `Physics2D` in Plugins / Physics2DPlugin.
+- Summary: Provides simple physics functionality for tweening an Object's x and y coordinates (or left and top ) based on a combination of velocity, angle, gravity, acceleration, accelerationAngle, and/or friction.
+- Parameters/properties: 0, velocity, angle, -60, gravity, acceleration, accelerationAngle, 90, null, 180, x, xProp; +6 more.
+- Main sections: Config Object, Usage, Demos.
+- Lookup keywords: acceleration, angle, gravity, accelerationangle, velocity, physics2d, friction, measured, applied, element, duration, physics.
+
+## Plugins / PhysicsPropsPlugin
+
+### PhysicsProps
+- Reference page for `PhysicsProps` in Plugins / PhysicsPropsPlugin.
+- Summary: Sometimes it's useful to tween a value at a particular velocity and/or acceleration without a specific end value in mind.
+- Parameters/properties: 0, 0.02.
+- Main sections: Config Object, Demos.
+- Lookup keywords: friction, velocity, acceleration, physicsprops, will, completely, physics, physicspropsplugin, description, mind, easing, define.
+
+## Plugins / PixiPlugin
+
+### Pixi
+- Reference page for `Pixi` in Plugins / PixiPlugin.
+- Signature/name: PixiJS examples.
+- Summary: PixiPlugin makes it much easier to animate things in PixiJS, a popular canvas library that's extremely performant.
+- Parameters/properties: PixiPlugin.registerPIXI ( PIXI:Object ) ;: Registers the main PIXI library object with the PixiPlugin so that it can find the necessary classes/objects.
+- Main sections: PixiJS examples, Colors, ColorMatrixFilter, BlurFilter, Directional rotation, Other properties, Methods.
+
+### PixiPlugin.registerPIXI
+- Reference page for `PixiPlugin.registerPIXI` in Plugins / PixiPlugin.
+- Signature/name: PixiPlugin.registerPIXI ( PIXI:Object ) ;.
+- Summary: Registers the main PIXI library object with the PixiPlugin so that it can find the necessary classes/objects.
+- Main sections: PixiPlugin.registerPIXI ( PIXI:Object ) ;.
+- Related docs terms: Pixi.
+
+## Plugins / ScrambleTextPlugin
+
+### ScrambleText
+- Reference page for `ScrambleText` in Plugins / ScrambleTextPlugin.
+- Summary: Scrambles the text in a DOM element with randomized characters (uppercase by default, but you can define lowercase or a set of custom characters), refreshing new randomized characters at regular intervals while gradually revealing your new text (or the original text) over the course of the tween (left to right by default).
+- Parameters/properties: scrambleText, "{original}", "upperCase", "lowerCase", "upperAndLowerCase", "XO", "TMOWACB", "jompaWB!^", tweenLength, false, true, revealDelay; +8 more.
+- Main sections: Config Object, Usage, Demos.
+- Lookup keywords: text, characters, scrambletext, original, element, duration, scrambled, revealdelay, uppercase, gradually, will, newclass.
+
+## Plugins / ScrollSmoother
+
+### ScrollSmoother
+- Reference page for `ScrollSmoother` in Plugins / ScrollSmoother.
+- Signature/name: Speed (parallax).
+- Summary: ScrollSmoother adds a vertical smooth-scrolling effect to a ScrollTrigger-based page.
+- Parameters/properties: progress : Number: The progress value of the overall page scroll where 0 is at the very top and 1 is at the very bottom and 0.5 is halfway scrolled, scrollTrigger : ScrollTrigger: The ScrollTrigger instance that ScrollSmoother created internally to manage the smooth scrolling effect of the page, vars : Object: The configuration object passed into the ScrollSmoother.create() initially, content ( element:String | Element ) : Element | self: Gets/Sets the content element, effects ( targets:String | Element | Array, config:Object | null ) : Array: Adds parallax elements that should be managed by the ScrollSmoother, getVelocity ( ) : Number: Returns the current velocity of the smoothed scroll in pixels-per-second, kill ( ) ;: Kills the entire ScrollSmoother as well as any effects that were applied, offset ( target:String | Element, position:String ) : Number: Calculates the numeric offset (scroll position in pixels) that corresponds to when a particular element reaches the specified position like:, paused ( pause:Boolean ) : Boolean | self: Gets/Sets the paused state - if true, nothing will scroll (except via scrollTop() or scrollTo() on this instance), scrollTo ( target:Number | String | Element, smooth:Boolean, position:String ) ;: Scrolls to a particular position or element, scrollTop ( position:Number ) : Number | void: Immediately gets/sets the scroll position (in pixels), smooth ( duration:Number ) : Number | self: Gets/Sets the number of seconds it takes to catch up to the scroll position (smoothing); +2 more.
+- Main sections: Feature Highlights, Setup, Example, Config Object, Speed (parallax), "auto" speed, clamp() speed effects, Lag (the delightful kind), Caveats, Properties; +2 more.
+
+### .content
+- Reference page for `.content` in Plugins / ScrollSmoother.
+- Signature/name: .content ( element:String | Element ) : Element | self.
+- Summary: Gets/Sets the content element.
+- Main sections: content ( element:String | Element ) : Element | self, Getter, Setter.
+- Related docs terms: ScrollSmoother.
+
+### .effects
+- Reference page for `.effects` in Plugins / ScrollSmoother.
+- Signature/name: .effects ( targets:String | Element | Array, config:Object | null ) : Array.
+- Summary: Adds parallax elements that should be managed by the ScrollSmoother
+- Main sections: effects ( targets:String | Element | Array, config:Object | null ) : Array, "auto" speed, data-speed alignment.
+- Related docs terms: ScrollSmoother, ScrollSmoother.create(), ScrollTrigger, ScrollTrigger.refresh().
+
+### .getVelocity
+- Reference page for `.getVelocity` in Plugins / ScrollSmoother.
+- Signature/name: .getVelocity ( ) : Number.
+- Summary: Returns the current velocity of the smoothed scroll in pixels-per-second
+- Main sections: getVelocity ( ) : Number.
+- Related docs terms: ScrollSmoother.
+
+### .kill
+- Reference page for `.kill` in Plugins / ScrollSmoother.
+- Signature/name: .kill ( ) ;.
+- Summary: Kills the entire ScrollSmoother as well as any effects that were applied.
+- Main sections: kill ( ) ;.
+- Related docs terms: ScrollSmoother.
+
+### .offset
+- Reference page for `.offset` in Plugins / ScrollSmoother.
+- Signature/name: .offset ( target:String | Element, position:String ) : Number.
+- Summary: Calculates the numeric offset (scroll position in pixels) that corresponds to when a particular element reaches the specified position like:
+- Main sections: offset ( target:String | Element, position:String ) : Number.
+- Related docs terms: ScrollSmoother.
+
+### .paused
+- Reference page for `.paused` in Plugins / ScrollSmoother.
+- Signature/name: .paused ( pause:Boolean ) : Boolean | self.
+- Summary: Gets/Sets the paused state - if true, nothing will scroll (except via scrollTop() or scrollTo() on this instance).
+- Main sections: paused ( pause:Boolean ) : Boolean | self.
+- Related docs terms: ScrollSmoother, scrollTop(), scrollTo().
+
+### .progress
+- Reference page for `.progress` in Plugins / ScrollSmoother.
+- Signature/name: .progress : Number.
+- Summary: The progress value of the overall page scroll where 0 is at the very top and 1 is at the very bottom and 0.5 is halfway scrolled.
+- Main sections: progress : Number.
+- Related docs terms: ScrollSmoother.
+
+### .scrollTo
+- Reference page for `.scrollTo` in Plugins / ScrollSmoother.
+- Signature/name: .scrollTo ( target:Number | String | Element, smooth:Boolean, position:String ) ;.
+- Summary: Scrolls to a particular position or element
+- Main sections: scrollTo ( target:Number | String | Element, smooth:Boolean, position:String ) ;, Examples, Want to jump straight to that point without animation?, Want to customize the animation to that scroll position?.
+- Related docs terms: ScrollSmoother, offset(), paused().
+
+### .scrollTop
+- Reference page for `.scrollTop` in Plugins / ScrollSmoother.
+- Signature/name: .scrollTop ( position:Number ) : Number | void.
+- Summary: Immediately gets/sets the scroll position (in pixels).
+- Main sections: scrollTop ( position:Number ) : Number | void, Getter, Setter.
+- Related docs terms: ScrollSmoother, scrollTo(), offset(), paused().
+
+### .scrollTrigger
+- Reference page for `.scrollTrigger` in Plugins / ScrollSmoother.
+- Signature/name: .scrollTrigger : ScrollTrigger.
+- Summary: The ScrollTrigger instance that ScrollSmoother created internally to manage the smooth scrolling effect of the page.
+- Main sections: scrollTrigger : ScrollTrigger.
+- Related docs terms: ScrollSmoother, ScrollTrigger.
+
+### .smooth
+- Reference page for `.smooth` in Plugins / ScrollSmoother.
+- Signature/name: .smooth ( duration:Number ) : Number | self.
+- Summary: Gets/Sets the number of seconds it takes to catch up to the scroll position (smoothing).
+- Main sections: smooth ( duration:Number ) : Number | self.
+- Related docs terms: ScrollSmoother.
+
+### ScrollSmoother.create
+- Reference page for `ScrollSmoother.create` in Plugins / ScrollSmoother.
+- Signature/name: ScrollSmoother.create ( ) ;.
+- Summary: Creates (and returns) a new ScrollSmoother instance.
+- Main sections: ScrollSmoother.create ( ) ;, Setup, Usage & special properties, Speed (parallax), "auto" speed, clamp() speed effects, Lag (the delightful kind).
+- Related docs terms: ScrollSmoother, kill(), ScrollSmoother.get(), ScrollTrigger, effects().
+
+### ScrollSmoother.get
+- Reference page for `ScrollSmoother.get` in Plugins / ScrollSmoother.
+- Signature/name: ScrollSmoother.get ( ) : ScrollSmoother.
+- Summary: Returns the ScrollSmoother instance (if one has been created).
+- Main sections: ScrollSmoother.get ( ) : ScrollSmoother.
+- Related docs terms: ScrollSmoother.
+
+### .vars
+- Reference page for `.vars` in Plugins / ScrollSmoother.
+- Signature/name: .vars : Object.
+- Summary: The configuration object passed into the ScrollSmoother.create() initially.
+- Main sections: vars : Object.
+- Related docs terms: ScrollSmoother, ScrollSmoother.create().
+
+### .wrapper
+- Reference page for `.wrapper` in Plugins / ScrollSmoother.
+- Signature/name: .wrapper ( element:String | Element ) : Element | self.
+- Summary: Gets/Sets the wrapper element.
+- Main sections: wrapper ( element:String | Element ) : Element | self, Getter, Setter.
+- Related docs terms: ScrollSmoother.
+
+## Plugins / ScrollToPlugin
+
+### ScrollTo
+- Reference page for `ScrollTo` in Plugins / ScrollToPlugin.
+- Summary: If you want to do scroll-driven animations where things get triggered at certain scrollbar positions, use the ScrollTrigger plugin.
+- Related docs terms: ScrollTrigger, ScrollToPlugin.config().
+- Lookup keywords: scrollto, scroll, duration, window, mydiv, autokill, pixels, scrolltoplugin, position, someid, down, want.
+
+### ScrollToPlugin.config
+- Reference page for `ScrollToPlugin.config` in Plugins / ScrollToPlugin.
+- Signature/name: ScrollToPlugin.config ( vars:Object ).
+- Summary: Allows you to configure the global behavior of ScrollToPlugin like autoKill
+- Main sections: ScrollToPlugin.config ( vars:Object ), Example.
+- Related docs terms: ScrollTo.
+
+## Plugins / ScrollTrigger
+
+### ScrollTrigger
+- Reference page for `ScrollTrigger` in Plugins / ScrollTrigger.
+- Summary: ScrollTrigger enables anyone to create jaw-dropping scroll-based animations with minimal code.
+- Parameters/properties: animation : Tween | Timeline | undefined: [read-only] The Tween or Timeline associated with the ScrollTrigger instance (if any), direction : Number: [read-only] Reflects the moment-by-moment direction of scrolling where 1 is forward and -1 is backward, end : Number: [read-only] The ScrollTrigger's ending scroll position (numeric, in pixels), isActive : Boolean: [read-only] Only true if the scroll position is between the start and end positions of the ScrollTrigger instance, ScrollTrigger.isTouch : Number: A way to discern the touch capabilities of the current device - 0 is mouse/pointer only (no touch), 1 is touch-only, 2 accommodates both, pin : Element | undefined: [read-only] The pin element (if one was defined), progress : Number: [read-only] The overall progress of the ScrollTrigger instance where 0 is at the start, 0.5 is in the middle, and 1 is at the end, scroller : Element | window: [read-only] The scroller element (or window) associated with the ScrollTrigger, start : Number: [read-only] The ScrollTrigger's starting scroll position (numeric, in pixels), trigger : Element | undefined: [read-only] The trigger element (if one was defined), vars : Object: [read-only] The vars configuration object used to create the ScrollTrigger instance, disable ( revert:boolean, allowAnimation:Boolean ): Disables the ScrollTrigger instance, immediately unpinning and restoring any pin-related changes made to the DOM by ScrollTrigger; +32 more.
+- Main sections: Simple example, Advanced example, Standalone/Custom example, Features, Config Object, Properties, Methods, FAQs, Demos.
+- Related docs terms: ScrollSmoother, matchMedia(), scrollerProxy(), Tween, Timeline, invalidate(), sort(), ease, animation, direction; +50 more.
+
+### .animation
+- Reference page for `.animation` in Plugins / ScrollTrigger.
+- Signature/name: .animation : Tween | Timeline | undefined.
+- Summary: [read-only] The Tween or Timeline associated with the ScrollTrigger instance (if any).
+- Main sections: animation : Tween | Timeline | undefined, Embedded example, Standalone example.
+- Related docs terms: ScrollTrigger, Tween, Timeline.
+
+### .direction
+- Reference page for `.direction` in Plugins / ScrollTrigger.
+- Signature/name: .direction : Number.
+- Summary: [read-only] Reflects the moment-by-moment direction of scrolling where 1 is forward and -1 is backward.
+- Main sections: direction : Number, Example.
+- Related docs terms: ScrollTrigger.
+
+### .disable
+- Reference page for `.disable` in Plugins / ScrollTrigger.
+- Signature/name: .disable ( revert:boolean, allowAnimation:Boolean ).
+- Summary: Disables the ScrollTrigger instance, immediately unpinning and restoring any pin-related changes made to the DOM by ScrollTrigger.
+- Main sections: disable ( revert:boolean, allowAnimation:Boolean ).
+- Related docs terms: ScrollTrigger.
+
+### .enable
+- Reference page for `.enable` in Plugins / ScrollTrigger.
+- Signature/name: .enable ( reset:Boolean ).
+- Summary: Enables the ScrollTrigger instance
+- Main sections: enable ( reset:Boolean ).
+- Related docs terms: ScrollTrigger.
+
+### .end
+- Reference page for `.end` in Plugins / ScrollTrigger.
+- Signature/name: .end : Number.
+- Summary: [read-only] The ScrollTrigger's ending scroll position (numeric, in pixels).
+- Main sections: end : Number.
+- Related docs terms: ScrollTrigger, vars.
+
+### .getTween
+- Reference page for `.getTween` in Plugins / ScrollTrigger.
+- Signature/name: .getTween ( snap:Boolean ) : Tween.
+- Summary: Returns the scrub tween (default) or the snapping tween ( getTween(true) )
+- Main sections: getTween ( snap:Boolean ) : Tween.
+- Related docs terms: ScrollTrigger.
+
+### .getVelocity
+- Reference page for `.getVelocity` in Plugins / ScrollTrigger.
+- Signature/name: .getVelocity ( ) : Number.
+- Summary: Gets the scroll velocity in pixels-per-second
+- Main sections: getVelocity ( ) : Number, Example.
+- Related docs terms: ScrollTrigger.
+
+### .isActive
+- Reference page for `.isActive` in Plugins / ScrollTrigger.
+- Signature/name: .isActive : Boolean.
+- Summary: [read-only] Only true if the scroll position is between the start and end positions of the ScrollTrigger instance.
+- Main sections: isActive : Boolean, Example.
+- Related docs terms: ScrollTrigger.
+
+### .kill
+- Reference page for `.kill` in Plugins / ScrollTrigger.
+- Signature/name: .kill ( revert:boolean, allowAnimation:Boolean ).
+- Summary: Kills the ScrollTrigger instance, immediately unpinning and restoring any pin-related changes made to the DOM by ScrollTrigger and removing all scroll-related listeners, etc.
+- Main sections: kill ( revert:boolean, allowAnimation:Boolean ).
+- Related docs terms: ScrollTrigger, disable().
+
+### .labelToScroll
+- Reference page for `.labelToScroll` in Plugins / ScrollTrigger.
+- Signature/name: .labelToScroll ( label:String ) : Number.
+- Summary: Converts a timeline label into the associated scroll position (only applicable to ScrollTriggers whose "animation" is a timeline)
+- Main sections: labelToScroll ( label:String ) : Number.
+- Related docs terms: ScrollTrigger.
+
+### .next
+- Reference page for `.next` in Plugins / ScrollTrigger.
+- Signature/name: .next ( ) : ScrollTrigger instance.
+- Summary: Returns the next ScrollTrigger in the refresh order.
+- Main sections: next ( ) : ScrollTrigger instance.
+- Related docs terms: ScrollTrigger.
+
+### .pin
+- Reference page for `.pin` in Plugins / ScrollTrigger.
+- Signature/name: .pin : Element | undefined.
+- Summary: [read-only] The pin element (if one was defined).
+- Main sections: pin : Element | undefined, Example.
+- Related docs terms: ScrollTrigger.
+
+### .previous
+- Reference page for `.previous` in Plugins / ScrollTrigger.
+- Signature/name: .previous ( ) : ScrollTrigger instance.
+- Summary: Returns the previous ScrollTrigger in the refresh order.
+- Main sections: previous ( ) : ScrollTrigger instance.
+- Related docs terms: ScrollTrigger.
+
+### progress
+- Reference page for `progress` in Plugins / ScrollTrigger.
+- Signature/name: progress : Number.
+- Summary: [read-only] The overall progress of the ScrollTrigger instance where 0 is at the start, 0.5 is in the middle, and 1 is at the end.
+- Main sections: progress : Number, Example.
+- Related docs terms: ScrollTrigger.
+
+### .refresh
+- Reference page for `.refresh` in Plugins / ScrollTrigger.
+- Signature/name: .refresh ().
+- Summary: Forces the ScrollTrigger instance to re-calculate its start and end values (the scroll positions where it'll be activated).
+- Main sections: refresh ().
+- Related docs terms: ScrollTrigger, ScrollTrigger.refresh().
+
+### .scroll
+- Reference page for `.scroll` in Plugins / ScrollTrigger.
+- Signature/name: .scroll ( position:Number ) : Number | null.
+- Summary: Gets/Sets the scroll position of the associated scroller (numeric).
+- Main sections: scroll ( position:Number ) : Number | null, Example.
+- Related docs terms: ScrollTrigger.
+
+### scroller
+- Reference page for `scroller` in Plugins / ScrollTrigger.
+- Signature/name: scroller : Element | window.
+- Summary: [read-only] The scroller element (or window) associated with the ScrollTrigger.
+- Main sections: scroller : Element | window.
+- Related docs terms: ScrollTrigger.
+
+### start
+- Reference page for `start` in Plugins / ScrollTrigger.
+- Signature/name: start : Number.
+- Summary: [read-only] The ScrollTrigger's starting scroll position (numeric, in pixels).
+- Main sections: start : Number.
+- Related docs terms: ScrollTrigger, vars.
+
+### ScrollTrigger.addEventListener
+- Reference page for `ScrollTrigger.addEventListener` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.addEventListener ( type:String, callback:Function ) : null.
+- Summary: Add a listener for any of the following events: "scrollStart", "scrollEnd", "refreshInit", "revert", "matchMedia", or"refresh" which get dispatched globally when any such ScrollTrigger-related event occurs (it is not tied to a particular instance).
+- Main sections: ScrollTrigger.addEventListener ( type:String, callback:Function ) : null, Example.
+- Related docs terms: ScrollTrigger, ScrollTrigger.refresh().
+
+### ScrollTrigger.batch
+- Reference page for `ScrollTrigger.batch` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.batch ( triggers:Selector text | Array, vars:Object ) : Array.
+- Summary: Creates a coordinated group of ScrollTriggers (one for each target element) that batch their callbacks (onEnter, onLeave, etc.) within a certain interval, delivering a neat Array so that you can easily do something like create a staggered animation of all the elements that enter the viewport around the same time.
+- Main sections: ScrollTrigger.batch ( triggers:Selector text | Array, vars:Object ) : Array, The problem it solves, How it works, Callback parameters, Configuration, Simple example, Advanced example, Simple Demo, Advanced Demo.
+- Usage note identifiers from examples: set.
+
+### ScrollTrigger.clearMatchMedia
+- Reference page for `ScrollTrigger.clearMatchMedia` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.clearMatchMedia ( query:String ).
+- Summary: Shift to gsap.matchMedia() functionality in version 3.11.0+
+- Main sections: ScrollTrigger.clearMatchMedia ( query:String ).
+- Related docs terms: ScrollTrigger, gsap.matchMedia(), ScrollTrigger.matchMedia().
+
+### ScrollTrigger.clearScrollMemory
+- Reference page for `ScrollTrigger.clearScrollMemory` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.clearScrollMemory ( scrollRestoration:String ).
+- Summary: Clears any recorded scroll positions in ScrollTrigger so that no scroll positions get restored after a refresh().
+- Main sections: ScrollTrigger.clearScrollMemory ( scrollRestoration:String ).
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.config
+- Reference page for `ScrollTrigger.config` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.config ( vars:Object ).
+- Summary: Allows you to configure certain global behaviors of ScrollTrigger like limitCallbacks
+- Main sections: ScrollTrigger.config ( vars:Object ), Example.
+- Related docs terms: ScrollTrigger, ScrollTrigger.refresh().
+
+### ScrollTrigger.create
+- Reference page for `ScrollTrigger.create` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.create ( vars:Object ) : ScrollTrigger.
+- Summary: Creates a standalone ScrollTrigger instance
+- Main sections: ScrollTrigger.create ( vars:Object ) : ScrollTrigger, Example, Configuration.
+- Related docs terms: ScrollTrigger, see the main ScrollTrigger page.
+
+### ScrollTrigger.defaults
+- Reference page for `ScrollTrigger.defaults` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.defaults ( config:Object ) : null.
+- Summary: Allows you to set the default values that apply to every ScrollTrigger upon creation, like toggleActions, markers, etc.
+- Main sections: ScrollTrigger.defaults ( config:Object ) : null, Example.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.getAll
+- Reference page for `ScrollTrigger.getAll` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.getAll ( ) : Array.
+- Summary: Returns an Array of all ScrollTrigger instances
+- Main sections: ScrollTrigger.getAll ( ) : Array.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.getById
+- Reference page for `ScrollTrigger.getById` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.getById ( id:String ) : ScrollTrigger.
+- Summary: Returns the ScrollTrigger that was assigned the corresponding id
+- Main sections: ScrollTrigger.getById ( id:String ) : ScrollTrigger.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.isInViewport
+- Reference page for `ScrollTrigger.isInViewport` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.isInViewport ( Element:Element | String, proportion:Number, horizontal:Boolean ) : Boolean.
+- Summary: Returns true if the element is in the viewport.
+- Main sections: ScrollTrigger.isInViewport ( Element:Element | String, proportion:Number, horizontal:Boolean ) : Boolean, Demo.
+- Related docs terms: ScrollTrigger, ScrollTrigger.positionInViewport().
+
+### ScrollTrigger.isScrolling
+- Reference page for `ScrollTrigger.isScrolling` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.isScrolling ( ) : Boolean.
+- Summary: Indicates whether or not any ScrollTrigger-related scroller is in the process of scrolling.
+- Main sections: ScrollTrigger.isScrolling ( ) : Boolean, Example.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.isTouch
+- Reference page for `ScrollTrigger.isTouch` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.isTouch : Number.
+- Summary: A way to discern the touch capabilities of the current device - 0 is mouse/pointer only (no touch), 1 is touch-only, 2 accommodates both.
+- Main sections: ScrollTrigger.isTouch : Number.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.killAll
+- Reference page for `ScrollTrigger.killAll` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.killAll ( ) ;.
+- Summary: Immediately calls kill() on all ScrollTriggers (except the main ScrollSmoother one if it exists).
+- Main sections: ScrollTrigger.killAll ( ) ;.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.matchMedia
+- Reference page for `ScrollTrigger.matchMedia` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.matchMedia ( vars:Object ).
+- Summary: in favor of gsap.matchMedia() in 3.11.0+
+- Main sections: ScrollTrigger.matchMedia ( vars:Object ), Simple structure, Demo, Example code, Teardown function, Mobile device doesn't seem to work?.
+- Usage note identifiers from examples: ScrollTrigger.saveStyles, saveStyles.
+
+### ScrollTrigger.maxScroll
+- Reference page for `ScrollTrigger.maxScroll` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.maxScroll ( scroller:Element | window, horizontal:Boolean ) : Number.
+- Summary: A utility function for getting the maximum scroll value for a particular element/scroller.
+- Main sections: ScrollTrigger.maxScroll ( scroller:Element | window, horizontal:Boolean ) : Number.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.normalizeScroll
+- Reference page for `ScrollTrigger.normalizeScroll` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.normalizeScroll ( normalize:Boolean | Object ) : ScrollObserver | null.
+- Summary: Forces scrolling to be done on the JavaScript thread, ensuring screen updates are synchronized and the address bar doesn't show/hide on [most] mobile devices.
+- Main sections: ScrollTrigger.normalizeScroll ( normalize:Boolean | Object ) : ScrollObserver | null, Solution, Basic Usage, Advanced Configuration, Example, Caveats, Why doesn't ScrollTrigger always normalize scroll by default?, What's with the iOS browser bugs?.
+- Related docs terms: ScrollTrigger, config(), Observer.
+
+### ScrollTrigger.observe
+- Reference page for `ScrollTrigger.observe` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.observe ( config:Object ) : Observer.
+- Summary: Super-flexible, unified way to sense meaningful events across all (touch/mouse/pointer) devices without wrestling with all the implementation details.
+- Main sections: ScrollTrigger.observe ( config:Object ) : Observer, Demo, Configuration and Usage Details.
+- Related docs terms: ScrollTrigger, Observer.create(), Observer docs, ScrollTrigger.normalizeScroll().
+
+### ScrollTrigger.positionInViewport
+- Reference page for `ScrollTrigger.positionInViewport` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.positionInViewport ( element:Element | String, referencePoint:String | Number, horizontal:Boolean ) : Number.
+- Summary: Returns a normalized value representing the element's position in relation to the viewport where 0 is at the top of the viewport, 0.5 is in the center, and 1 is at the bottom.
+- Main sections: ScrollTrigger.positionInViewport ( element:Element | String, referencePoint:String | Number, horizontal:Boolean ) : Number, Demo.
+- Related docs terms: ScrollTrigger, ScrollTrigger.isInViewport().
+
+### ScrollTrigger.refresh
+- Reference page for `ScrollTrigger.refresh` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.refresh ( safe:Boolean ).
+- Summary: Recalculates the positioning of all of the ScrollTriggers on the page; this typically happens automatically when the window/scroller resizes but you can force it by calling ScrollTrigger.refresh()
+- Main sections: ScrollTrigger.refresh ( safe:Boolean ), What happens when you refresh?, Advanced: listening for refresh/refreshInit events, What's the difference between refresh() and update()?.
+- Related docs terms: ScrollTrigger, add a listener, ScrollTrigger.removeEventListener().
+
+### ScrollTrigger.removeEventListener
+- Reference page for `ScrollTrigger.removeEventListener` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.removeEventListener ( type:String, callback:Function ) : null.
+- Summary: Removes an event listener
+- Main sections: ScrollTrigger.removeEventListener ( type:String, callback:Function ) : null, Example.
+- Related docs terms: ScrollTrigger, ScrollTrigger.refresh().
+
+### ScrollTrigger.saveStyles
+- Reference page for `ScrollTrigger.saveStyles` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.saveStyles ( targets:String | Element | Array ).
+- Summary: Internally records the current inline CSS styles for the given elements so that when ScrollTrigger reverts (typically for a refresh() or matchMedia() change) those elements will be reverted accordingly even if they had animations that added/changed inline styles.
+- Main sections: ScrollTrigger.saveStyles ( targets:String | Element | Array ), Example.
+- Related docs terms: ScrollTrigger, refresh(), matchMedia().
+
+### ScrollTrigger.scrollerProxy
+- Reference page for `ScrollTrigger.scrollerProxy` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.scrollerProxy ( scroller:String | Element, vars:Object ).
+- Summary: Allows you to hijack the scrollTop and/or scrollLeft getters/setters for a particular scroller element so that you can implement things like smooth scrolling or other custom effects.
+- Parameters/properties: scrollTop: Function - A method that can serve as a getter AND setter; if it receives an argument, it should be treated as a setter, scrollLeft: Function - A method that can serve as a getter AND setter; if it receives an argument, it should be treated as a setter, fixedMarkers: Boolean - If true, it treat the markers as if they're position: fixed, getBoundingClientRect: Function - A method that returns an object with top, left, width, and height properties indicating the bounding rect of the proxied scroller, scrollWidth: Function - A method that can serve as a getter AND setter; if it receives an argument, it should be treated as a setter, scrollHeight: Function - A method that can serve as a getter AND setter; if it receives an argument, it should be treated as a setter, pinType: "fixed" | "transform" - Determines the manner in which elements get pinned when they're associated with this proxied scroller (if the ScrollTrigger has a pin defined).
+- Main sections: ScrollTrigger.scrollerProxy ( scroller:String | Element, vars:Object ), How does it work?, Special properties, Demo ( Locomotive Scroll ), Demo ( smooth-scrollbar ).
+
+### ScrollTrigger.snapDirectional
+- Reference page for `ScrollTrigger.snapDirectional` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.snapDirectional ( incrementOrArray:Number | Array ) : Function.
+- Summary: Returns a snapping function to which you can feed any value to snap, along with a direction where 1 is forward (greater than) and -1 is backward (less than).
+- Main sections: ScrollTrigger.snapDirectional ( incrementOrArray:Number | Array ) : Function.
+- Related docs terms: ScrollTrigger.
+
+### ScrollTrigger.sort
+- Reference page for `ScrollTrigger.sort` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.sort ( func:Function ) : Array.
+- Summary: Sorts the internal Array of ScrollTrigger instances to control the order in which they refresh() (calculate their start/end values).
+- Main sections: ScrollTrigger.sort ( func:Function ) : Array, Example.
+- Related docs terms: ScrollTrigger, refresh().
+
+### ScrollTrigger.update
+- Reference page for `ScrollTrigger.update` in Plugins / ScrollTrigger.
+- Signature/name: ScrollTrigger.update ( ).
+- Summary: Checks where the scrollbar is and updates all ScrollTrigger instances' progress and direction values accordingly, controls the animation (if necessary) and fires the appropriate callbacks.
+- Main sections: ScrollTrigger.update ( ), When should I use ScrollTrigger.update()?.
+- Related docs terms: ScrollTrigger, ScrollTrigger.refresh().
+
+### .trigger
+- Reference page for `.trigger` in Plugins / ScrollTrigger.
+- Signature/name: .trigger : Element | undefined.
+- Summary: [read-only] The trigger element (if one was defined).
+- Main sections: trigger : Element | undefined, Example.
+- Related docs terms: ScrollTrigger.
+
+### .vars
+- Reference page for `.vars` in Plugins / ScrollTrigger.
+- Signature/name: .vars : Object.
+- Summary: [read-only] The vars configuration object used to create the ScrollTrigger instance
+- Main sections: vars : Object, Example.
+- Related docs terms: ScrollTrigger.
+
+## Plugins / SplitText
+
+### SplitText
+- Reference page for `SplitText` in Plugins / SplitText.
+- Summary: Or use the new onSplit() syntax available in v3.13.0+:
+- Parameters/properties: aria, "auto", textContent, aria: "hidden", "hidden", "none", true, "lines", console.warn(), autoSplit: true, onSplit(), return; +48 more.
+- Main sections: Features, Splitting, Basic Usage, Configuration, Config Object, Animating, Responsive Line Splitting*, Masking*, Screen Reader Accessibility, Built-in Aria*; +4 more.
+- Related docs terms: context(), matchMedia(), tween, timeline.
+
+### chars
+- Reference page for `chars` in Plugins / SplitText.
+- Signature/name: chars : Array.
+- Summary: An array containing all of the characters' raw DOM elements that were split apart.
+- Main sections: chars : Array.
+- Related docs terms: SplitText.
+
+### isSplit
+- Reference page for `isSplit` in Plugins / SplitText.
+- Signature/name: isSplit : Boolean.
+- Summary: Whether the text is currently split.
+- Main sections: isSplit : Boolean.
+- Related docs terms: SplitText.
+
+### kill
+- Reference page for `kill` in Plugins / SplitText.
+- Signature/name: kill ( ) ;.
+- Summary: Stops any autoSplit behavior.
+- Main sections: kill ( ) ;.
+- Related docs terms: SplitText, revert().
+
+### lines
+- Reference page for `lines` in Plugins / SplitText.
+- Signature/name: lines : Array.
+- Summary: An array containing all of the lines' raw DOM element that were split apart.
+- Main sections: lines : Array.
+- Related docs terms: SplitText.
+
+### masks
+- Reference page for `masks` in Plugins / SplitText.
+- Signature/name: masks : Array<Element>.
+- Summary: Wrapper elements created when using mask: "lines", "words" or "chars".
+- Main sections: masks : Array<Element>.
+- Related docs terms: SplitText.
+
+### revert
+- Reference page for `revert` in Plugins / SplitText.
+- Signature/name: revert ( ) ;.
+- Summary: Reverts to the original content (the innerHTML before the split).
+- Main sections: revert ( ) ;.
+- Related docs terms: SplitText.
+
+### split
+- Reference page for `split` in Plugins / SplitText.
+- Signature/name: split ( vars:Object ) ;.
+- Summary: [static] Splits the text in the target element(s) according to the provided config properties.
+- Main sections: split ( vars:Object ) ;.
+- Related docs terms: SplitText.
+
+### SplitText.create
+- Reference page for `SplitText.create` in Plugins / SplitText.
+- Signature/name: SplitText.create ( target: Element | String | Array, vars:Object ) : SplitText.
+- Summary: Creates and returns a standalone SplitText instance
+- Main sections: SplitText.create ( target: Element | String | Array, vars:Object ) : SplitText, Example, Configuration.
+- Related docs terms: SplitText, see the main SplitText page.
+
+### .vars
+- Reference page for `.vars` in Plugins / SplitText.
+- Signature/name: .vars : Object.
+- Summary: [read-only] The vars configuration object used to create the SplitText instance
+- Main sections: vars : Object, Example.
+- Related docs terms: SplitText.
+
+### words
+- Reference page for `words` in Plugins / SplitText.
+- Signature/name: words : Array.
+- Summary: An array containing all of the words' raw DOM elements that were split apart.
+- Main sections: words : Array.
+- Related docs terms: SplitText.
+
+## Plugins / TextPlugin
+
+### Text
+- Reference page for `Text` in Plugins / TextPlugin.
+- Summary: Replaces the text content of a DOM element one character at a time (or one word at a time if you set delimiter: " " ).
+- Parameters/properties: text, text:{...}, "", padSpace: true, true, 1, 20, speed, type: "diff", "This is the new text", <br>.
+- Main sections: Config Object, Demos.
+- Lookup keywords: text, duration, yourelement, delimiter, character, replaces, ease, element, time, will, space, newclass.
+
+## Skipped Pages
+
+- None.

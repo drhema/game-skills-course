@@ -1,0 +1,18 @@
+# Interface shim for the OpenAI agent surface.
+# SKILL.md (in the parent directory) remains the single source of behavior:
+# the question flow, the GDD template, and the plan-before-code guardrails all
+# live there. Keep this file thin; do not duplicate that behavior here (it drifts).
+interface:
+  display_name: "Game Idea to GDD"
+  short_description: "Plan a game idea into a clear, right-sized Game Design Document before coding"
+  description: >
+    Turns rough game ideas, reference games, or "think before coding" requests
+    into a clear Game Design Document. Adapts depth to the user — a light plan plus
+    a concrete first project for beginners and solo devs, a full production GDD for
+    teams. Use for planning a game, asking for a GDD, identifying missing game
+    systems, or a scope/risk review before implementation.
+  default_prompt: "Turn the user's game idea into a clear Game Design Document before any coding: intake what they already gave, ask only about the gaps, then draft a right-sized GDD."
+  examples:
+    - "I have an idea for a mobile endless runner — help me plan it before I build."
+    - "Turn this concept into a game design document."
+    - "What systems am I missing for my puzzle game?"

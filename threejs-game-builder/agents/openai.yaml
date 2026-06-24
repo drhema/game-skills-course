@@ -1,0 +1,20 @@
+# Interface shim for the OpenAI agent surface.
+# SKILL.md (in the parent directory) is the single source of behavior:
+# the "five words" model, the build workflow, the single-file HTML output
+# contract, and the bundled resources all live there. Keep this file thin.
+interface:
+  display_name: "Three.js Game Builder"
+  short_description: "Build real 3D browser games with Three.js by choosing the right words"
+  description: >
+    Builds real 3D games that run in the browser with Three.js. Resolves a game
+    request across five word-categories — visual style (low poly, voxel, cell-shaded…),
+    Three.js concepts, genre, instancing (for many objects), and physics (gravity,
+    collisions) — then generates a working single-file HTML game. Also clones a game
+    from a screenshot. Use for any 3D/WebGL browser game, prototype, or specific-style
+    scene.
+  default_prompt: "Build a 3D browser game with Three.js: pick the visual-style, genre, and engine words that fit the request, then generate a working single-file HTML game."
+  examples:
+    - "Make me a low-poly endless runner in the browser."
+    - "Build a Three.js scene with a huge instanced grass field."
+    - "Clone this game from a screenshot as a 3D web game."
+    - "I want a domino game with real physics."

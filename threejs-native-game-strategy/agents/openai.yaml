@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three.js Native Game Strategy"
+  short_description: "Plan Three.js web games with native mobile ports"
+  default_prompt: "Use $threejs-native-game-strategy to plan a Three.js web game with native iOS and Android versions."
